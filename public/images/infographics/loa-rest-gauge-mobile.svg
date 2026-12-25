@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 560" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="420" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#081629" />
+      <stop offset="100%" stop-color="#113158" />
+    </linearGradient>
+  </defs>
+  <rect width="420" height="560" rx="18" fill="url(#bg)" />
+  <rect x="10" y="10" width="400" height="540" rx="14" stroke="#38bdf8" stroke-opacity="0.32" stroke-width="1.5" />
+  <g font-family="Pretendard, Malgun Gothic, sans-serif">
+    <text x="24" y="42" fill="#7dd3fc" font-size="13" font-weight="700">LARIMAR ARCHIVE · REST BONUS</text>
+    <text x="24" y="74" fill="#ffffff" font-size="22" font-weight="800">휴식 게이지 2배 보상 공식</text>
+
+    <rect x="24" y="96" width="372" height="172" rx="14" fill="#0f2748" stroke="#38bdf8" stroke-width="1.5" />
+    <text x="40" y="128" fill="#ffffff" font-size="19" font-weight="800">쿠르잔 전선 (1일 1회)</text>
+    <text x="40" y="158" fill="#bae6fd" font-size="15">미완료 시 충전: <tspan fill="#38bdf8" font-weight="800">+20</tspan> (최대 100)</text>
+    <text x="40" y="184" fill="#bae6fd" font-size="15">2배 보상 발동: <tspan fill="#34d399" font-weight="800">40 이상</tspan> 소모 시</text>
+    <rect x="40" y="206" width="340" height="28" rx="14" fill="#08162a" stroke="#1e3a5f" />
+    <rect x="42" y="208" width="136" height="24" rx="12" fill="#38bdf8" />
+    <text x="210" y="225" text-anchor="middle" fill="#e0f2fe" font-size="13" font-weight="800">40 / 100 (2일 쉬면 2배!)</text>
+
+    <rect x="24" y="284" width="372" height="172" rx="14" fill="#0f2748" stroke="#60a5fa" stroke-width="1.5" />
+    <text x="40" y="316" fill="#ffffff" font-size="19" font-weight="800">가디언 토벌 (1일 1회)</text>
+    <text x="40" y="346" fill="#bae6fd" font-size="15">미완료 시 충전: <tspan fill="#60a5fa" font-weight="800">+10</tspan> (최대 100)</text>
+    <text x="40" y="372" fill="#bae6fd" font-size="15">2배 보상 발동: <tspan fill="#34d399" font-weight="800">20 이상</tspan> 소모 시</text>
+    <rect x="40" y="394" width="340" height="28" rx="14" fill="#08162a" stroke="#1e3a5f" />
+    <rect x="42" y="396" width="68" height="24" rx="12" fill="#60a5fa" />
+    <text x="210" y="413" text-anchor="middle" fill="#e0f2fe" font-size="13" font-weight="800">20 / 100 (2일 쉬면 2배!)</text>
+
+    <rect x="24" y="472" width="372" height="62" rx="12" fill="#102c48" stroke="#34d399" stroke-opacity="0.55" />
+    <text x="38" y="497" fill="#a7f3d0" font-size="14" font-weight="800">추천 루틴: 본캐 매일 · 부캐 3일 1회(휴게)</text>
+    <text x="38" y="519" fill="#cfe9ff" font-size="13.5">시간은 1/3로 줄고, 보상은 약 67% 회수!</text>
+  </g>
+</svg>

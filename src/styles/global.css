@@ -663,6 +663,79 @@ main {
   margin-bottom: 0.42em;
 }
 
+/* Replace ugly bullet + disabled checkbox with clean Larimar check list */
+.prose ul.contains-task-list {
+  list-style: none;
+  padding-left: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.prose li.task-list-item {
+  list-style: none;
+  position: relative;
+  margin-bottom: 0;
+  padding: 10px 13px 10px 36px;
+  border-radius: 11px;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+  line-height: 1.58;
+}
+
+.prose li.task-list-item::before {
+  content: '✓';
+  position: absolute;
+  left: 12px;
+  top: 11px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--brand);
+  color: #ffffff;
+  font-size: 0.72rem;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.prose li.task-list-item > input[type='checkbox'] {
+  display: none !important;
+}
+
+/* Tap-to-zoom Image Lightbox */
+.img-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 120;
+  background: rgba(4, 10, 20, 0.92);
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 16px;
+  cursor: zoom-out;
+}
+
+.img-lightbox.open {
+  display: flex;
+}
+
+.img-lightbox img {
+  max-width: 100%;
+  max-height: 86vh;
+  border-radius: 14px;
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.6);
+}
+
+.img-lightbox-hint {
+  color: #bae6fd;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
 .prose strong {
   color: var(--text);
   font-weight: 700;
@@ -1165,20 +1238,73 @@ main {
     font-size: 1rem;
   }
 
-  /* Swipeable Tables inside Contained Box (never expands parent!) */
+  /* Mobile Stacked Card Tables — ZERO horizontal scroll! */
   .prose table {
     display: block;
     width: 100%;
     max-width: 100%;
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
-    font-size: 0.82rem;
+    border: none;
+    background: transparent;
+    overflow: visible;
+    font-size: 0.86rem;
+    margin: 1.1em 0;
   }
 
-  .prose th,
-  .prose td {
-    padding: 8px 10px;
-    white-space: nowrap;
+  .prose thead {
+    display: none;
+  }
+
+  .prose tbody {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+  }
+
+  .prose tbody tr {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    width: 100%;
+    padding: 12px 13px;
+    border-radius: 12px;
+    background: var(--bg-subtle);
+    border: 1px solid var(--border);
+  }
+
+  .prose tbody td {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    width: 100%;
+    padding: 0 0 6px;
+    border-bottom: 1px dashed var(--border);
+    white-space: normal;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+  }
+
+  .prose tbody td:last-child {
+    padding-bottom: 0;
+    border-bottom: none;
+  }
+
+  .prose tbody td::before {
+    content: attr(data-label);
+    font-size: 0.72rem;
+    font-weight: 800;
+    color: var(--brand-ink);
+    letter-spacing: 0.01em;
+  }
+
+  .post-meta {
+    gap: 6px;
+  }
+
+  .post-date {
+    margin-left: 0;
+    flex-basis: 100%;
+    font-size: 0.74rem;
   }
 
   .prose img {

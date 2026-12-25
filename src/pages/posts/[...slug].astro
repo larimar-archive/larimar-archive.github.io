@@ -134,4 +134,71 @@ const relatedPosts = (
       </div>
     </section>
   )}
+
+  <div id="img-lightbox" class="img-lightbox" role="dialog" aria-modal="true" aria-label="이미지 크게 보기">
+    <img id="img-lightbox-target" src="" alt="" />
+    <span class="img-lightbox-hint">화면을 터치하면 닫힙니다</span>
+  </div>
+
+  <script is:inline>
+    (function () {
+      // 1. Add column labels to every table cell for mobile stacked card view
+      document.querySelectorAll('.prose table').forEach((table) => {
+        const headers = Array.from(table.querySelectorAll('thead th')).map((th) =>
+          (th.textContent || '').trim()
+        );
+        table.querySelectorAll('tbody tr').forEach((tr) => {
+          Array.from(tr.children).forEach((td, i) => {
+            if (headers[i]) td.setAttribute('data-label', headers[i]);
+          });
+        });
+      });
+
+      // 2. Auto-swap desktop infographics -> mobile portrait infographics (<= 768px)
+      const mq = window.matchMedia('(max-width: 768px)');
+      const infoImgs = Array.from(document.querySelectorAll('.prose img')).filter((img) => {
+        const s = img.getAttribute('src') || '';
+        return s.includes('/images/infographics/') && s.endsWith('.svg');
+      });
+
+      function syncInfographics() {
+        infoImgs.forEach((img) => {
+          if (!img.dataset.desktopSrc) {
+            img.dataset.desktopSrc = img.getAttribute('src') || '';
+          }
+          const desktopSrc = img.dataset.desktopSrc;
+          const mobileSrc = desktopSrc.replace(/\.svg$/, '-mobile.svg');
+          if (mq.matches) {
+            if (img.dataset.mobileMissing === '1') return;
+            img.onerror = () => {
+              img.dataset.mobileMissing = '1';
+              img.onerror = null;
+              img.setAttribute('src', desktopSrc);
+            };
+            img.setAttribute('src', mobileSrc);
+          } else {
+            img.onerror = null;
+            img.setAttribute('src', desktopSrc);
+          }
+        });
+      }
+
+      syncInfographics();
+      mq.addEventListener?.('change', syncInfographics);
+
+      // 3. Tap-to-zoom lightbox for all article images
+      const lb = document.getElementById('img-lightbox');
+      const lbImg = document.getElementById('img-lightbox-target');
+      document.querySelectorAll('.prose img').forEach((img) => {
+        img.style.cursor = 'zoom-in';
+        img.addEventListener('click', () => {
+          if (!lb || !lbImg) return;
+          lbImg.setAttribute('src', img.getAttribute('src') || '');
+          lbImg.setAttribute('alt', img.getAttribute('alt') || '');
+          lb.classList.add('open');
+        });
+      });
+      lb?.addEventListener('click', () => lb.classList.remove('open'));
+    })();
+  </script>
 </BaseLayout>

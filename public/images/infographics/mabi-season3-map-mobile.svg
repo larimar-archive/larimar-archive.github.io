@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 680" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="420" y2="680" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#08182b" />
+      <stop offset="100%" stop-color="#0c3a5c" />
+    </linearGradient>
+  </defs>
+  <rect width="420" height="680" rx="18" fill="url(#bg)" />
+  <rect x="10" y="10" width="400" height="660" rx="14" stroke="#38bdf8" stroke-opacity="0.32" stroke-width="1.5" />
+  <g font-family="Pretendard, Malgun Gothic, sans-serif">
+    <text x="24" y="42" fill="#7dd3fc" font-size="13" font-weight="700">LARIMAR ARCHIVE · MABINOGI MOBILE</text>
+    <text x="24" y="74" fill="#ffffff" font-size="22" font-weight="800">시즌 3 '용의 피' 핵심 구조도</text>
+
+    <rect x="24" y="96" width="372" height="128" rx="14" fill="#0f2744" stroke="#38bdf8" stroke-opacity="0.5" />
+    <text x="40" y="124" fill="#7dd3fc" font-size="13" font-weight="800">01 스토리 · 신규 지역</text>
+    <text x="40" y="152" fill="#ffffff" font-size="19" font-weight="800">여신강림 6장 &amp; 설원의 마을 '글란'</text>
+    <text x="40" y="180" fill="#cfe9ff" font-size="15">• 거인의 무덤 · 서리 계곡 사냥터</text>
+    <text x="40" y="204" fill="#cfe9ff" font-size="15">• 페론 고분 심층 던전 추가</text>
+
+    <rect x="24" y="238" width="372" height="128" rx="14" fill="#0f2744" stroke="#22d3ee" stroke-opacity="0.5" />
+    <text x="40" y="266" fill="#67e8f9" font-size="13" font-weight="800">02 상위 전투 · 레이드</text>
+    <text x="40" y="294" fill="#ffffff" font-size="19" font-weight="800">신규 레이드 '크라테야' &amp; 룬다 어비스</text>
+    <text x="40" y="322" fill="#cfe9ff" font-size="15">• 전장 지배 보스 '크라테야' 레이드</text>
+    <text x="40" y="346" fill="#cfe9ff" font-size="15">• 어비스 신규 보스: 에릴라크·루피나·샤일리스</text>
+
+    <rect x="24" y="380" width="372" height="128" rx="14" fill="#0f2744" stroke="#60a5fa" stroke-opacity="0.5" />
+    <text x="40" y="408" fill="#93c5fd" font-size="13" font-weight="800">03 성장 시스템 확장</text>
+    <text x="40" y="436" fill="#ffffff" font-size="19" font-weight="800">고대 룬 · 장신구 룬 · 시즌 스킬</text>
+    <text x="40" y="464" fill="#cfe9ff" font-size="15">• 신규 고대 룬 &amp; 클래스별 장신구 룬</text>
+    <text x="40" y="488" fill="#cfe9ff" font-size="15">• 시즌 스킬 조합으로 세팅 메타 확장</text>
+
+    <rect x="24" y="522" width="372" height="128" rx="14" fill="#0f2744" stroke="#34d399" stroke-opacity="0.55" />
+    <text x="40" y="550" fill="#6ee7b7" font-size="13" font-weight="800">04 복귀 · 신규 지원</text>
+    <text x="40" y="578" fill="#ffffff" font-size="19" font-weight="800">에린 버닝 챌린지 &amp; 점핑업</text>
+    <text x="40" y="606" fill="#cfe9ff" font-size="15">• 빠른 육성 &amp; 시즌 3 진입 재화 지원</text>
+    <text x="40" y="630" fill="#cfe9ff" font-size="15">• 공식 홈페이지 쿠폰·이벤트 필수 확인</text>
+  </g>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 650" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="420" y2="650" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#081226" />
+      <stop offset="100%" stop-color="#172c58" />
+    </linearGradient>
+  </defs>
+  <rect width="420" height="650" rx="18" fill="url(#bg)" />
+  <rect x="10" y="10" width="400" height="630" rx="14" stroke="#60a5fa" stroke-opacity="0.34" stroke-width="1.5" />
+  <g font-family="Pretendard, Malgun Gothic, sans-serif">
+    <text x="24" y="42" fill="#93c5fd" font-size="13" font-weight="700">LARIMAR ARCHIVE · LOST ARK PART 2</text>
+    <text x="24" y="74" fill="#ffffff" font-size="22" font-weight="800">로아 2부 핵심 요약 &amp; 쿠폰 3종</text>
+
+    <!-- Coupons First on Mobile! -->
+    <rect x="24" y="96" width="372" height="226" rx="14" fill="#132952" stroke="#fbbf24" stroke-width="1.6" />
+    <text x="40" y="126" fill="#fbbf24" font-size="15" font-weight="800">◆ 접속 직후 입력할 연장 쿠폰 3종</text>
+
+    <rect x="40" y="142" width="340" height="46" rx="10" fill="#09162e" stroke="#38bdf8" stroke-opacity="0.5" />
+    <text x="210" y="171" text-anchor="middle" fill="#e0f2fe" font-size="17" font-weight="800">26윈터쇼케이스감사선물</text>
+
+    <rect x="40" y="198" width="340" height="46" rx="10" fill="#09162e" stroke="#38bdf8" stroke-opacity="0.5" />
+    <text x="210" y="227" text-anchor="middle" fill="#e0f2fe" font-size="17" font-weight="800">8주년감사의선물</text>
+
+    <rect x="40" y="254" width="340" height="46" rx="10" fill="#09162e" stroke="#38bdf8" stroke-opacity="0.5" />
+    <text x="210" y="283" text-anchor="middle" fill="#e0f2fe" font-size="17" font-weight="800">1029라이브방송보상</text>
+
+    <!-- 3 Key Updates -->
+    <rect x="24" y="338" width="372" height="84" rx="12" fill="#102246" stroke="#38bdf8" stroke-opacity="0.55" />
+    <text x="40" y="366" fill="#38bdf8" font-size="13" font-weight="800">NEW CLASS &amp; STORY</text>
+    <text x="40" y="396" fill="#ffffff" font-size="17" font-weight="800">신규 클래스 '트레이서' · 세이크리아</text>
+
+    <rect x="24" y="436" width="372" height="84" rx="12" fill="#102246" stroke="#60a5fa" stroke-opacity="0.55" />
+    <text x="40" y="464" fill="#60a5fa" font-size="13" font-weight="800">SYSTEM OVERHAUL</text>
+    <text x="40" y="494" fill="#ffffff" font-size="17" font-weight="800">16부위 장비 · 슬롯 재련 · 밸런스 개편</text>
+
+    <rect x="24" y="534" width="372" height="86" rx="12" fill="#102246" stroke="#34d399" stroke-opacity="0.55" />
+    <text x="40" y="562" fill="#34d399" font-size="13" font-weight="800">WINTER EVENTS</text>
+    <text x="40" y="592" fill="#ffffff" font-size="17" font-weight="800">아크 부스터 · 눈꽃 페스타 · 핫타임</text>
+  </g>
+</svg>

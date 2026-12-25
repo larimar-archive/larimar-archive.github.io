@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 620" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="420" y2="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071a2f" />
+      <stop offset="100%" stop-color="#0b3654" />
+    </linearGradient>
+  </defs>
+  <rect width="420" height="620" rx="18" fill="url(#bg)" />
+  <rect x="10" y="10" width="400" height="600" rx="14" stroke="#38bdf8" stroke-opacity="0.32" stroke-width="1.5" />
+  <g font-family="Pretendard, Malgun Gothic, sans-serif">
+    <text x="24" y="42" fill="#7dd3fc" font-size="13" font-weight="700">LARIMAR ARCHIVE · DAILY &amp; WEEKLY</text>
+    <text x="24" y="74" fill="#ffffff" font-size="22" font-weight="800">마비노기 모바일 숙제 순환 루틴</text>
+
+    <rect x="24" y="96" width="372" height="148" rx="14" fill="#0e2948" stroke="#38bdf8" stroke-width="1.5" />
+    <text x="40" y="124" fill="#38bdf8" font-size="13" font-weight="800">STEP 1 · 매일 접속 직후</text>
+    <text x="40" y="152" fill="#ffffff" font-size="19" font-weight="800">일일 핵심 숙제</text>
+    <text x="40" y="180" fill="#d8eeff" font-size="15">• 데카·캐시샵 무료 &amp; 은동전 상품 구매</text>
+    <text x="40" y="204" fill="#d8eeff" font-size="15">• 검은 구멍(최고 난도) · 소환의 결계(열쇠)</text>
+    <text x="40" y="228" fill="#d8eeff" font-size="15">• 요일 던전 · 망령의 탑 · 일일 아르바이트</text>
+
+    <text x="210" y="268" text-anchor="middle" fill="#7dd3fc" font-size="20" font-weight="800">↓</text>
+
+    <rect x="24" y="278" width="372" height="136" rx="14" fill="#0e2948" stroke="#22d3ee" stroke-width="1.5" />
+    <text x="40" y="306" fill="#22d3ee" font-size="13" font-weight="800">STEP 2 · 재화 집중 투자</text>
+    <text x="40" y="334" fill="#ffffff" font-size="19" font-weight="800">은동전 · 마족 공물 효율 소모</text>
+    <text x="40" y="362" fill="#d8eeff" font-size="15">• 상점 필수 육성 재료 먼저 확보</text>
+    <text x="40" y="388" fill="#d8eeff" font-size="15">• 부족한 룬·부위 최고 단계 던전에 집중</text>
+
+    <text x="210" y="438" text-anchor="middle" fill="#7dd3fc" font-size="20" font-weight="800">↓</text>
+
+    <rect x="24" y="448" width="372" height="146" rx="14" fill="#0e2948" stroke="#34d399" stroke-width="1.5" />
+    <text x="40" y="476" fill="#34d399" font-size="13" font-weight="800">STEP 3 · 주간 마무리</text>
+    <text x="40" y="504" fill="#ffffff" font-size="19" font-weight="800">어비스 &amp; 주간 물물교환</text>
+    <text x="40" y="532" fill="#d8eeff" font-size="15">• 어비스 주간 전리품 횟수 빠짐없이 소진</text>
+    <text x="40" y="556" fill="#d8eeff" font-size="15">• 마을별 주간 물물교환 · 초기화 상점 털기</text>
+    <text x="40" y="580" fill="#a7f3d0" font-size="14.5" font-weight="700">TIP: 부캐는 일요일 하루에 몰아서 처리!</text>
+  </g>
+</svg>

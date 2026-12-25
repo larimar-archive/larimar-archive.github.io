@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 740" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="420" y2="740" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#061428" />
+      <stop offset="100%" stop-color="#0b2f52" />
+    </linearGradient>
+  </defs>
+  <rect width="420" height="740" rx="18" fill="url(#bg)" />
+  <rect x="10" y="10" width="400" height="720" rx="14" stroke="#38bdf8" stroke-opacity="0.34" stroke-width="1.5" />
+  <g font-family="Pretendard, Malgun Gothic, sans-serif">
+    <text x="24" y="42" fill="#7dd3fc" font-size="13" font-weight="700">LARIMAR ARCHIVE · RUNDA ABYSS S3</text>
+    <text x="24" y="74" fill="#ffffff" font-size="22" font-weight="800">신규 룬다 어비스 10초 치트시트</text>
+
+    <!-- Boss 1 -->
+    <rect x="24" y="96" width="372" height="176" rx="14" fill="#0d2545" stroke="#38bdf8" stroke-width="1.5" />
+    <text x="40" y="124" fill="#7dd3fc" font-size="13" font-weight="800">1구역 · 해저에 버려진 신전</text>
+    <text x="40" y="152" fill="#ffffff" font-size="20" font-weight="800">에릴라크 — 룬 매칭 &amp; 석판 밀기</text>
+    <text x="40" y="182" fill="#d8eeff" font-size="15">• 골렘 타겟 → 보라색 룬으로 유인 파괴</text>
+    <text x="40" y="206" fill="#d8eeff" font-size="15">• 사슬 구체 → 보스 방패에 충돌(극딜)</text>
+    <text x="40" y="230" fill="#d8eeff" font-size="15">• 머리 위 낙인 = 같은 바닥 문양 정화</text>
+    <text x="40" y="256" fill="#fecaca" font-size="15" font-weight="800">★ 룬의 석판 → 즉시 절벽 밖으로 밀기!</text>
+
+    <!-- Boss 2 -->
+    <rect x="24" y="286" width="372" height="176" rx="14" fill="#0d2545" stroke="#f87171" stroke-width="1.5" />
+    <text x="40" y="314" fill="#fca5a5" font-size="13" font-weight="800">2구역 · 환영의 닻</text>
+    <text x="40" y="342" fill="#ffffff" font-size="20" font-weight="800">루피나 — 흰색(진실) vs 빨강(거짓)</text>
+    <text x="40" y="372" fill="#d8eeff" font-size="15">• 변이 마법 해초 최우선 점사</text>
+    <text x="40" y="396" fill="#fef08a" font-size="15" font-weight="800">• 탐욕의 조각 최대 3개 (4개 기절!)</text>
+    <text x="40" y="420" fill="#ffffff" font-size="15">• 흰색 문구 → 안내 지시 그대로 실행</text>
+    <text x="40" y="446" fill="#fca5a5" font-size="15" font-weight="800">★ 빨간 문구 → 거짓! 무시하고 보스 딜!</text>
+
+    <!-- Boss 3 -->
+    <rect x="24" y="476" width="372" height="174" rx="14" fill="#0d2545" stroke="#a78bfa" stroke-width="1.5" />
+    <text x="40" y="504" fill="#ddd6fe" font-size="13" font-weight="800">3구역 · 진홍의 요람</text>
+    <text x="40" y="532" fill="#ffffff" font-size="20" font-weight="800">샤일리스 — 내면의 문 &amp; 석상 탈출</text>
+    <text x="40" y="562" fill="#d8eeff" font-size="15">• 문 개방 시 지정 인원(보통 2명) 입장</text>
+    <text x="40" y="586" fill="#d8eeff" font-size="15">• 내부 잡몹·환영 신속 정리</text>
+    <text x="40" y="610" fill="#a7f3d0" font-size="15">• 내부 조각 획득 → 공속·이속 버프</text>
+    <text x="40" y="636" fill="#ddd6fe" font-size="15" font-weight="800">★ 정리 완료 후 석상 상호작용 탈출!</text>
+
+    <rect x="24" y="664" width="372" height="50" rx="10" fill="#0c2c4a" stroke="#34d399" stroke-opacity="0.55" />
+    <text x="38" y="686" fill="#a7f3d0" font-size="13.5" font-weight="800">공통: 마도 저항 충족 필수</text>
+    <text x="38" y="705" fill="#cfe9ff" font-size="13">여신상 뒤 붉은 결계 선진입 금지 (즉시 타임어택)</text>
+  </g>
+</svg>
