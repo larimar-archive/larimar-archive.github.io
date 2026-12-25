@@ -39,7 +39,7 @@ export const SITE = {
     },
   },
   // Google Analytics 4 측정 ID (예: G-XXXXXXXXXX)
-  ga4Id: '',
+  ga4Id: 'G-5RQT4GJEFW',
   // Google Search Console / Naver Search Advisor 소유권 확인 메타태그 값
   verification: {
     google: 'QHRI8L28tr6Vi89laJ4wPUyMX43WvHO0wpko7WyVZD0',
