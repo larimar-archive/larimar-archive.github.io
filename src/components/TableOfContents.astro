@@ -10,14 +10,32 @@ const tocItems = headings.filter((h) => h.depth === 2 || h.depth === 3);
 ---
 
 {tocItems.length > 0 && (
-  <aside class="toc-box" aria-label="목차">
-    <h2 class="toc-title">목차</h2>
-    <ul class="toc-list">
-      {tocItems.map((heading) => (
-        <li class={`toc-item depth-${heading.depth}`}>
-          <a href={`#${heading.slug}`}>{heading.text}</a>
-        </li>
-      ))}
-    </ul>
-  </aside>
+  <>
+    <!-- Desktop Sticky TOC -->
+    <aside class="toc-box desktop-toc" aria-label="목차">
+      <h2 class="toc-title">목차</h2>
+      <ul class="toc-list">
+        {tocItems.map((heading) => (
+          <li class={`toc-item depth-${heading.depth}`}>
+            <a href={`#${heading.slug}`}>{heading.text}</a>
+          </li>
+        ))}
+      </ul>
+    </aside>
+
+    <!-- Mobile Collapsible TOC -->
+    <details class="toc-box mobile-toc">
+      <summary class="toc-summary">
+        <span>목차 바로가기 ({tocItems.length})</span>
+        <span class="toc-chevron" aria-hidden="true">▾</span>
+      </summary>
+      <ul class="toc-list" style="margin-top: 10px;">
+        {tocItems.map((heading) => (
+          <li class={`toc-item depth-${heading.depth}`}>
+            <a href={`#${heading.slug}`}>{heading.text}</a>
+          </li>
+        ))}
+      </ul>
+    </details>
+  </>
 )}
