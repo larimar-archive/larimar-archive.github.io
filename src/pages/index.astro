@@ -16,24 +16,30 @@ const countByGame = (gameId: string) =>
 <BaseLayout>
   <section class="hero-card">
     <div class="hero-grid">
-      <div class="hero-avatar-wrap">
-        <img
-          src={SITE.author.avatar}
-          alt={SITE.author.name}
-          class="hero-avatar"
-          width="118"
-          height="118"
-        />
+      <div class="hero-identity">
+        <div class="hero-avatar-wrap">
+          <img
+            src={SITE.author.avatar}
+            alt={SITE.author.name}
+            class="hero-avatar"
+            width="118"
+            height="118"
+          />
+        </div>
+        <div class="hero-mobile-heading mobile-only-block">
+          <div class="hero-eyebrow">◆ {SITE.englishTitle}</div>
+          <h1 class="hero-title">{SITE.title}</h1>
+        </div>
       </div>
 
-      <div>
-        <div class="hero-eyebrow">◆ {SITE.englishTitle} · {SITE.author.role}</div>
-        <h1 class="hero-title">하늘빛 기록실, {SITE.title}에 오신 걸 환영해요</h1>
+      <div class="hero-content">
+        <div class="hero-eyebrow desktop-only-inline">◆ {SITE.englishTitle} · {SITE.author.role}</div>
+        <h1 class="hero-title desktop-only-block">하늘빛 기록실, {SITE.title}에 오신 걸 환영해요</h1>
         <p class="hero-desc">{SITE.author.greeting}</p>
         <div class="hero-actions">
-          <a href="/mabinogi-mobile/" class="pill-btn primary">마비노기 모바일 보기</a>
-          <a href="/lostark/" class="pill-btn">로스트아크 보기</a>
-          <a href="/about/" class="pill-btn">라리마 소개</a>
+          <a href="/mabinogi-mobile/" class="pill-btn primary">마비노기 모바일</a>
+          <a href="/lostark/" class="pill-btn">로스트아크</a>
+          <a href="/about/" class="pill-btn desktop-only-inline">라리마 소개</a>
         </div>
       </div>
     </div>
@@ -42,7 +48,7 @@ const countByGame = (gameId: string) =>
   <section aria-labelledby="games-heading">
     <div class="section-head">
       <h2 id="games-heading" class="section-title">아카이브 섹션</h2>
-      <span class="section-sub">관심 있는 게임 기록만 모아볼 수 있어요</span>
+      <span class="section-sub desktop-only-inline">관심 있는 게임 기록만 모아볼 수 있어요</span>
     </div>
 
     <div class="game-grid">
@@ -50,7 +56,7 @@ const countByGame = (gameId: string) =>
         <a href={`/${game.id}/`} class="game-card">
           <div class="game-card-top">
             <span class={`badge badge-${game.id}`}>{game.name}</span>
-            <span class="section-sub">기록 {countByGame(game.id)}편 →</span>
+            <span class="game-count">{countByGame(game.id)}편 →</span>
           </div>
           <h3>{game.tagline}</h3>
           <p>{game.description}</p>
