@@ -13,6 +13,8 @@ const posts = (await getCollection('posts', ({ data }) => !data.draft))
     gameName: GAMES[post.data.game].name,
     postType: post.data.postType,
     tags: post.data.tags,
+    heroImage: post.data.heroImage ?? '',
+    heroAlt: post.data.heroAlt ?? post.data.title,
     date: post.data.pubDate.toLocaleDateString('ko-KR', {
       year: 'numeric',
       month: '2-digit',
@@ -22,32 +24,75 @@ const posts = (await getCollection('posts', ({ data }) => !data.draft))
 ---
 
 <BaseLayout title="기록 검색" description="라리마 아카이브의 마비노기 모바일 · 로스트아크 글을 검색하세요.">
-  <h1 class="article-title">아카이브 검색</h1>
-  <p class="article-lead" style="margin-bottom: 20px;">
-    게임 이름, 패치 키워드, 쿠폰, 보스 이름 등으로 바로 찾아볼 수 있어요.
-  </p>
+  <div class="search-header">
+    <h1 class="article-title" style="margin-top: 0;">아카이브 검색</h1>
+    <p class="article-lead" style="margin-bottom: 18px;">
+      게임 이름, 패치 키워드, 쿠폰, 보스 이름 등으로 바로 찾아볼 수 있어요.
+    </p>
 
-  <input
-    id="archive-search"
-    class="search-input"
-    type="search"
-    placeholder="예: 용의 피, 트레이서, 쿠폰, 레이드, 룬..."
-    aria-label="글 검색"
-  />
+    <input
+      id="archive-search"
+      class="search-input"
+      type="search"
+      placeholder="예: 용의 피, 룬다 어비스, 트레이서, 쿠폰, 휴식 게이지..."
+      aria-label="글 검색"
+      style="margin-bottom: 14px;"
+    />
 
-  <div id="search-count" class="section-sub" style="margin-bottom: 14px;">
-    총 {posts.length}개의 기록
+    <div class="filter-bar" role="group" aria-label="게임 필터">
+      <button type="button" class="filter-btn active" data-game="all">전체</button>
+      <button type="button" class="filter-btn" data-game="mabinogi-mobile">마비노기 모바일</button>
+      <button type="button" class="filter-btn" data-game="lostark">로스트아크</button>
+    </div>
+  </div>
+
+  <div id="search-count" class="section-sub" style="margin-bottom: 16px;">
+    검색 결과 {posts.length}건
   </div>
 
   <div id="search-results" class="post-grid"></div>
+
+  <style>
+    .search-header {
+      margin-bottom: 18px;
+    }
+    .filter-bar {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .filter-btn {
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-elevated);
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 0.86rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .filter-btn:hover {
+      border-color: var(--brand);
+      color: var(--brand-ink);
+    }
+    .filter-btn.active {
+      background: var(--brand);
+      border-color: var(--brand);
+      color: #ffffff;
+    }
+  </style>
 
   <script is:inline define:vars={{ posts }}>
     const input = document.getElementById('archive-search');
     const resultsEl = document.getElementById('search-results');
     const countEl = document.getElementById('search-count');
+    const filterBtns = Array.from(document.querySelectorAll('.filter-btn'));
+    let activeGame = 'all';
 
     function escapeHtml(value) {
-      return value
+      return String(value ?? '')
         .replaceAll('&', '&amp;')
         .replaceAll('<', '&lt;')
         .replaceAll('>', '&gt;')
@@ -62,42 +107,58 @@ const posts = (await getCollection('posts', ({ data }) => !data.draft))
         return;
       }
       resultsEl.innerHTML = items
-        .map(
-          (p) => `
-          <article class="post-card">
-            <div>
-              <div class="post-meta">
-                <span class="badge badge-${p.game}">${escapeHtml(p.gameName)}</span>
-                <span class="badge badge-type">${escapeHtml(p.postType)}</span>
-                <span class="post-date">${escapeHtml(p.date)}</span>
+        .map((p) => {
+          const href = `/posts/${p.id.split('/').map(encodeURIComponent).join('/')}/`;
+          const thumbHtml = p.heroImage
+            ? `<a href="${href}" class="post-thumb-link" tabindex="-1" aria-hidden="true">
+                 <img src="${escapeHtml(p.heroImage)}" alt="${escapeHtml(p.heroAlt)}" class="post-thumb" loading="lazy" />
+               </a>`
+            : '';
+          return `
+            <article class="post-card">
+              ${thumbHtml}
+              <div class="post-card-body">
+                <div>
+                  <div class="post-meta">
+                    <span class="badge badge-${escapeHtml(p.game)}">${escapeHtml(p.gameName)}</span>
+                    <span class="badge badge-type">${escapeHtml(p.postType)}</span>
+                    <span class="post-date">${escapeHtml(p.date)}</span>
+                  </div>
+                  <h3 class="post-card-title">
+                    <a href="${href}">${escapeHtml(p.title)}</a>
+                  </h3>
+                  <p class="post-card-desc">${escapeHtml(p.description)}</p>
+                </div>
+                <div class="tag-list">
+                  ${p.tags.slice(0, 4).map((t) => `<span class="tag-chip">#${escapeHtml(t)}</span>`).join('')}
+                </div>
               </div>
-              <h3 class="post-card-title">
-                <a href="/posts/${p.id.split('/').map(encodeURIComponent).join('/')}/">${escapeHtml(p.title)}</a>
-              </h3>
-              <p class="post-card-desc">${escapeHtml(p.description)}</p>
-            </div>
-            <div class="tag-list">
-              ${p.tags.slice(0, 4).map((t) => `<span class="tag-chip">#${escapeHtml(t)}</span>`).join('')}
-            </div>
-          </article>
-        `
-        )
+            </article>
+          `;
+        })
         .join('');
     }
 
-    render(posts);
-
-    input?.addEventListener('input', (e) => {
-      const q = e.target.value.trim().toLowerCase();
-      if (!q) {
-        render(posts);
-        return;
-      }
+    function applyFilters() {
+      const q = (input?.value || '').trim().toLowerCase();
       const filtered = posts.filter((p) => {
+        if (activeGame !== 'all' && p.game !== activeGame) return false;
+        if (!q) return true;
         const hay = `${p.title} ${p.description} ${p.gameName} ${p.postType} ${p.tags.join(' ')}`.toLowerCase();
         return hay.includes(q);
       });
       render(filtered);
+    }
+
+    filterBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeGame = btn.dataset.game || 'all';
+        filterBtns.forEach((b) => b.classList.toggle('active', b === btn));
+        applyFilters();
+      });
     });
+
+    input?.addEventListener('input', applyFilters);
+    applyFilters();
   </script>
 </BaseLayout>
