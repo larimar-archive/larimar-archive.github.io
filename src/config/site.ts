@@ -43,7 +43,7 @@ export const SITE = {
   // Google Search Console / Naver Search Advisor 소유권 확인 메타태그 값
   verification: {
     google: '',
-    naver: '',
+    naver: '364c1626d7068bc73baf9f8cadc88da9e49728e9',
   },
   social: {
     github: 'https://github.com/larimar-archive',
