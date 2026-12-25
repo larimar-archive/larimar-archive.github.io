@@ -42,7 +42,7 @@ export const SITE = {
   ga4Id: '',
   // Google Search Console / Naver Search Advisor 소유권 확인 메타태그 값
   verification: {
-    google: '',
+    google: 'QHRI8L28tr6Vi89laJ4wPUyMX43WvHO0wpko7WyVZD0',
     naver: '364c1626d7068bc73baf9f8cadc88da9e49728e9',
   },
   social: {
