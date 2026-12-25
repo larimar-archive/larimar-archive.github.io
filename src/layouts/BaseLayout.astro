@@ -6,6 +6,7 @@ interface Props {
   title?: string;
   description?: string;
   ogType?: 'website' | 'article';
+  ogImage?: string;
   pubDate?: Date;
   updatedDate?: Date;
   canonicalPath?: string;
@@ -15,6 +16,7 @@ const {
   title,
   description = SITE.description,
   ogType = 'website',
+  ogImage,
   pubDate,
   updatedDate,
   canonicalPath,
@@ -22,7 +24,7 @@ const {
 
 const pageTitle = title ? `${title} | ${SITE.title}` : `${SITE.title} — ${SITE.englishTitle}`;
 const canonicalURL = new URL(canonicalPath ?? Astro.url.pathname, SITE.url);
-const ogImageURL = new URL(SITE.author.avatar, SITE.url);
+const ogImageURL = new URL(ogImage ?? SITE.author.avatar, SITE.url);
 const pathname = Astro.url.pathname;
 
 const navItems = [

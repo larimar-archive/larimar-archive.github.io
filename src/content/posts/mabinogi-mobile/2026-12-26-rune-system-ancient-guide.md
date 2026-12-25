@@ -5,6 +5,8 @@ pubDate: 2026-12-26
 game: mabinogi-mobile
 postType: 꿀팁·가이드
 tags: ["마비노기모바일", "룬시스템", "룬각인", "고대룬", "원형룬", "장신구룬"]
+heroImage: "/images/covers/cover-mabi-rune.jpg"
+heroAlt: "별빛 초원의 캠프파이어와 빛나는 고대 룬스톤 판타지 일러스트"
 larimarNote: "마비노기 모바일에서 전투력 차이가 가장 크게 벌어지는 곳이 바로 룬 세팅이에요. 특히 각인 실패 시 장비 저주와 원형룬·고대룬의 차이만 제대로 알아두셔도 재화 낭비를 크게 줄일 수 있어요!"
 officialSourceName: "마비노기 모바일 공식 홈페이지 (게임 가이드)"
 officialSourceUrl: "https://mabinogimobile.nexon.com"
@@ -12,6 +14,8 @@ draft: false
 ---
 
 ## 1. 룬 시스템 3줄 핵심 요약
+
+![마비노기 모바일 룬 성장 단계 및 각인 주의점 인포그래픽](/images/infographics/mabi-rune-tier.svg)
 
 1. 무기·방어구·장신구·엠블럼에 룬을 각인해 전투 능력치와 스킬 강화 효과를 부여합니다.
 2. **각인 실패 시 장비에 '저주'**가 걸려 능력치 하락·수리/분해 제한이 생기므로 반드시 주의해야 합니다.

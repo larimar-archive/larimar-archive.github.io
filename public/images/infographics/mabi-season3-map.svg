@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="960" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#08182b" />
+      <stop offset="100%" stop-color="#0c3a5c" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#22d3ee" />
+    </linearGradient>
+  </defs>
+  <rect width="960" height="420" rx="20" fill="url(#bg)" />
+  <rect x="16" y="16" width="928" height="388" rx="14" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="1.5" />
+  <text x="48" y="64" fill="#7dd3fc" font-family="Pretendard, Malgun Gothic, sans-serif" font-size="16" font-weight="700">LARIMAR ARCHIVE · MABINOGI MOBILE</text>
+  <text x="48" y="102" fill="#ffffff" font-family="Pretendard, Malgun Gothic, sans-serif" font-size="30" font-weight="800">시즌 3 '용의 피' 핵심 콘텐츠 구조도</text>
+  <rect x="48" y="118" width="120" height="4" rx="2" fill="url(#accent)" />
+
+  <!-- 4 Cards -->
+  <g font-family="Pretendard, Malgun Gothic, sans-serif">
+    <rect x="48" y="148" width="204" height="220" rx="14" fill="#0f2744" stroke="#38bdf8" stroke-opacity="0.4" />
+    <rect x="64" y="166" width="76" height="24" rx="12" fill="#0ea5e9" fill-opacity="0.25" />
+    <text x="102" y="183" text-anchor="middle" fill="#7dd3fc" font-size="13" font-weight="700">01 스토리</text>
+    <text x="64" y="222" fill="#ffffff" font-size="20" font-weight="800">여신강림 6장</text>
+    <text x="64" y="252" fill="#bae6fd" font-size="14">• 설원의 마을 '글란'</text>
+    <text x="64" y="278" fill="#bae6fd" font-size="14">• 거인의 무덤</text>
+    <text x="64" y="304" fill="#bae6fd" font-size="14">• 서리 계곡</text>
+    <text x="64" y="330" fill="#bae6fd" font-size="14">• 페론 고분 심층</text>
+
+    <rect x="268" y="148" width="204" height="220" rx="14" fill="#0f2744" stroke="#22d3ee" stroke-opacity="0.4" />
+    <rect x="284" y="166" width="76" height="24" rx="12" fill="#06b6d4" fill-opacity="0.25" />
+    <text x="322" y="183" text-anchor="middle" fill="#67e8f9" font-size="13" font-weight="700">02 레이드</text>
+    <text x="284" y="222" fill="#ffffff" font-size="20" font-weight="800">크라테야 &amp; 어비스</text>
+    <text x="284" y="252" fill="#bae6fd" font-size="14">• 신규 레이드 크라테야</text>
+    <text x="284" y="278" fill="#bae6fd" font-size="14">• 룬다 어비스 심해</text>
+    <text x="284" y="304" fill="#bae6fd" font-size="14">• 에릴라크 · 루피나</text>
+    <text x="284" y="330" fill="#bae6fd" font-size="14">• 샤일리스 신규 보스</text>
+
+    <rect x="488" y="148" width="204" height="220" rx="14" fill="#0f2744" stroke="#60a5fa" stroke-opacity="0.4" />
+    <rect x="504" y="166" width="76" height="24" rx="12" fill="#3b82f6" fill-opacity="0.25" />
+    <text x="542" y="183" text-anchor="middle" fill="#93c5fd" font-size="13" font-weight="700">03 성장</text>
+    <text x="504" y="222" fill="#ffffff" font-size="20" font-weight="800">룬 &amp; 스킬 확장</text>
+    <text x="504" y="252" fill="#bae6fd" font-size="14">• 신규 고대 룬 추가</text>
+    <text x="504" y="278" fill="#bae6fd" font-size="14">• 클래스별 장신구 룬</text>
+    <text x="504" y="304" fill="#bae6fd" font-size="14">• 시즌 스킬 조합</text>
+    <text x="504" y="330" fill="#bae6fd" font-size="14">• 마도 저항 세팅 강화</text>
+
+    <rect x="708" y="148" width="204" height="220" rx="14" fill="#0f2744" stroke="#34d399" stroke-opacity="0.45" />
+    <rect x="724" y="166" width="76" height="24" rx="12" fill="#10b981" fill-opacity="0.25" />
+    <text x="762" y="183" text-anchor="middle" fill="#6ee7b7" font-size="13" font-weight="700">04 지원</text>
+    <text x="724" y="222" fill="#ffffff" font-size="20" font-weight="800">복귀·신규 혜택</text>
+    <text x="724" y="252" fill="#bae6fd" font-size="14">• 에린 버닝 챌린지</text>
+    <text x="724" y="278" fill="#bae6fd" font-size="14">• 레벨 점핑업 지원</text>
+    <text x="724" y="304" fill="#bae6fd" font-size="14">• 시즌 3 테마 보상</text>
+    <text x="724" y="330" fill="#bae6fd" font-size="14">• 공식 쿠폰 확인 필수</text>
+  </g>
+</svg>

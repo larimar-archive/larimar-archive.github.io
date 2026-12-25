@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 390" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="960" y2="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071a2f" />
+      <stop offset="100%" stop-color="#0b3654" />
+    </linearGradient>
+  </defs>
+  <rect width="960" height="390" rx="20" fill="url(#bg)" />
+  <rect x="16" y="16" width="928" height="358" rx="14" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="1.5" />
+  <g font-family="Pretendard, Malgun Gothic, sans-serif">
+    <text x="48" y="62" fill="#7dd3fc" font-size="15" font-weight="700">LARIMAR ARCHIVE · DAILY &amp; WEEKLY FLOW</text>
+    <text x="48" y="98" fill="#ffffff" font-size="28" font-weight="800">마비노기 모바일 숙제 · 재화 순환 루틴</text>
+
+    <!-- Step 1 -->
+    <rect x="48" y="132" width="262" height="205" rx="16" fill="#0e2948" stroke="#38bdf8" stroke-width="1.5" />
+    <text x="70" y="166" fill="#38bdf8" font-size="14" font-weight="800">STEP 1 · 매일 접속 직후</text>
+    <text x="70" y="198" fill="#ffffff" font-size="20" font-weight="800">일일 핵심 숙제</text>
+    <text x="70" y="232" fill="#cfe9ff" font-size="14">✓ 데카·캐시샵 무료/은동전 상품</text>
+    <text x="70" y="258" fill="#cfe9ff" font-size="14">✓ 검은 구멍 (최고 난도)</text>
+    <text x="70" y="284" fill="#cfe9ff" font-size="14">✓ 불길한 소환의 결계 (열쇠)</text>
+    <text x="70" y="310" fill="#cfe9ff" font-size="14">✓ 요일 던전 · 망령의 탑 · 알바</text>
+
+    <!-- Arrow 1 -->
+    <path d="M318 235 H342 M334 227 L344 235 L334 243" stroke="#7dd3fc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Step 2 -->
+    <rect x="350" y="132" width="262" height="205" rx="16" fill="#0e2948" stroke="#22d3ee" stroke-width="1.5" />
+    <text x="372" y="166" fill="#22d3ee" font-size="14" font-weight="800">STEP 2 · 재화 집중 투자</text>
+    <text x="372" y="198" fill="#ffffff" font-size="20" font-weight="800">은동전 · 마족 공물</text>
+    <text x="372" y="232" fill="#cfe9ff" font-size="14">✓ 상점 필수 육성 재료 먼저 구매</text>
+    <text x="372" y="258" fill="#cfe9ff" font-size="14">✓ 필요한 룬·부위 목표 설정</text>
+    <text x="372" y="284" fill="#cfe9ff" font-size="14">✓ 도달 가능한 최고 단계 투입</text>
+    <text x="372" y="310" fill="#cfe9ff" font-size="14">✓ 무계획 소모 방지로 효율 극대화</text>
+
+    <!-- Arrow 2 -->
+    <path d="M620 235 H644 M636 227 L646 235 L636 243" stroke="#7dd3fc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Step 3 -->
+    <rect x="652" y="132" width="260" height="205" rx="16" fill="#0e2948" stroke="#34d399" stroke-width="1.5" />
+    <text x="674" y="166" fill="#34d399" font-size="14" font-weight="800">STEP 3 · 주간 마무리</text>
+    <text x="674" y="198" fill="#ffffff" font-size="20" font-weight="800">어비스 &amp; 주간 상점</text>
+    <text x="674" y="232" fill="#cfe9ff" font-size="14">✓ 어비스 주간 클리어 횟수 소진</text>
+    <text x="674" y="258" fill="#cfe9ff" font-size="14">✓ 버프 엘리트·기믹 최우선 처리</text>
+    <text x="674" y="284" fill="#cfe9ff" font-size="14">✓ 마을별 주간 물물교환 털기</text>
+    <text x="674" y="310" fill="#cfe9ff" font-size="14">✓ 부캐는 일요일 몰아 처리 추천</text>
+  </g>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="960" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#081226" />
+      <stop offset="100%" stop-color="#172c58" />
+    </linearGradient>
+  </defs>
+  <rect width="960" height="400" rx="20" fill="url(#bg)" />
+  <rect x="16" y="16" width="928" height="368" rx="14" stroke="#60a5fa" stroke-opacity="0.32" stroke-width="1.5" />
+  <g font-family="Pretendard, Malgun Gothic, sans-serif">
+    <text x="48" y="60" fill="#93c5fd" font-size="15" font-weight="700">LARIMAR ARCHIVE · LOST ARK WINTER &amp; PART 2</text>
+    <text x="48" y="96" fill="#ffffff" font-size="28" font-weight="800">로스트아크 2부 핵심 요약 &amp; 스페셜 쿠폰 3종</text>
+
+    <!-- Left 3 Highlights -->
+    <rect x="48" y="126" width="470" height="68" rx="12" fill="#102246" stroke="#38bdf8" stroke-opacity="0.5" />
+    <text x="70" y="154" fill="#38bdf8" font-size="13" font-weight="800">NEW CLASS &amp; STORY</text>
+    <text x="70" y="179" fill="#ffffff" font-size="17" font-weight="700">신규 클래스 '트레이서' · 신성제국 세이크리아 오픈</text>
+
+    <rect x="48" y="208" width="470" height="68" rx="12" fill="#102246" stroke="#60a5fa" stroke-opacity="0.5" />
+    <text x="70" y="236" fill="#60a5fa" font-size="13" font-weight="800">SYSTEM OVERHAUL</text>
+    <text x="70" y="261" fill="#ffffff" font-size="17" font-weight="700">16부위 장비 · 슬롯 재련 · 이동기/아크패시브 개편</text>
+
+    <rect x="48" y="290" width="470" height="68" rx="12" fill="#102246" stroke="#34d399" stroke-opacity="0.5" />
+    <text x="70" y="318" fill="#34d399" font-size="13" font-weight="800">WINTER EVENTS</text>
+    <text x="70" y="343" fill="#ffffff" font-size="17" font-weight="700">아크 부스터 · 눈꽃 페스타 룰렛 · 핫타임 · 페이토 축제</text>
+
+    <!-- Right Coupon Ticket Box -->
+    <rect x="542" y="126" width="370" height="232" rx="16" fill="#132952" stroke="#fbbf24" stroke-width="1.6" />
+    <text x="566" y="160" fill="#fbbf24" font-size="15" font-weight="800">◆ 접속 직후 입력할 연장 쿠폰 3종</text>
+
+    <rect x="566" y="178" width="322" height="44" rx="10" fill="#09162e" stroke="#38bdf8" stroke-opacity="0.45" />
+    <text x="727" y="206" text-anchor="middle" fill="#e0f2fe" font-size="16" font-weight="800">26윈터쇼케이스감사선물</text>
+
+    <rect x="566" y="234" width="322" height="44" rx="10" fill="#09162e" stroke="#38bdf8" stroke-opacity="0.45" />
+    <text x="727" y="262" text-anchor="middle" fill="#e0f2fe" font-size="16" font-weight="800">8주년감사의선물</text>
+
+    <rect x="566" y="290" width="322" height="44" rx="10" fill="#09162e" stroke="#38bdf8" stroke-opacity="0.45" />
+    <text x="727" y="318" text-anchor="middle" fill="#e0f2fe" font-size="16" font-weight="800">1029라이브방송보상</text>
+  </g>
+</svg>

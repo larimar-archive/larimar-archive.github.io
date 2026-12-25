@@ -44,6 +44,7 @@ const relatedPosts = (
   title={post.data.title}
   description={post.data.description}
   ogType="article"
+  ogImage={post.data.heroImage}
   pubDate={post.data.pubDate}
   updatedDate={post.data.updatedDate}
 >
@@ -63,6 +64,16 @@ const relatedPosts = (
 
         <h1 class="article-title">{post.data.title}</h1>
         <p class="article-lead">{post.data.description}</p>
+
+        {post.data.heroImage && (
+          <figure class="article-hero-wrap">
+            <img
+              src={post.data.heroImage}
+              alt={post.data.heroAlt ?? post.data.title}
+              class="article-hero-img"
+            />
+          </figure>
+        )}
       </header>
 
       {post.data.larimarNote && (

@@ -11,6 +11,8 @@ const posts = defineCollection({
     game: z.enum(['mabinogi-mobile', 'lostark']),
     postType: z.enum(['패치요약', '꿀팁·가이드', '이벤트·쿠폰', '체크리스트']),
     tags: z.array(z.string()).default([]),
+    heroImage: z.string().optional(),
+    heroAlt: z.string().optional(),
     larimarNote: z.string().optional(),
     officialSourceName: z.string().optional(),
     officialSourceUrl: z.string().url().optional(),

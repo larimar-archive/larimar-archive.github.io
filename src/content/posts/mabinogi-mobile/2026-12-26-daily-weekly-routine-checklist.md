@@ -5,6 +5,8 @@ pubDate: 2026-12-26
 game: mabinogi-mobile
 postType: 체크리스트
 tags: ["마비노기모바일", "일일숙제", "주간숙제", "은동전", "마족공물", "어비스"]
+heroImage: "/images/covers/cover-mabi-snow.jpg"
+heroAlt: "설원 마을과 수정 등불이 빛나는 모험가 거점 일러스트"
 larimarNote: "마비노기 모바일은 숙제 종류가 다양해서 순서 없이 돌면 은동전과 시간이 금방 빠져나가요. 매일 꼭 챙길 핵심 루틴과 주간 초기화 항목만 딱 묶어두었으니 접속할 때마다 체크해 보세요!"
 officialSourceName: "마비노기 모바일 공식 홈페이지 (가이드 & 에린 소식)"
 officialSourceUrl: "https://mabinogimobile.nexon.com"
@@ -12,6 +14,8 @@ draft: false
 ---
 
 ## 1. 한눈에 보는 숙제 주기 요약
+
+![마비노기 모바일 일일 및 주간 숙제 재화 순환 루틴](/images/infographics/mabi-routine-flow.svg)
 
 | 주기 | 핵심 콘텐츠 | 챙길 주요 보상 |
 | --- | --- | --- |
