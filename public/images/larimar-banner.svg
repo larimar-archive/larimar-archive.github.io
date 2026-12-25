@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071526" />
+      <stop offset="48%" stop-color="#0d2847" />
+      <stop offset="100%" stop-color="#0c4a6e" />
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.22" cy="0.25" r="0.55">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.82" cy="0.72" r="0.5">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="crystal1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e0f2fe" stop-opacity="0.9" />
+      <stop offset="45%" stop-color="#38bdf8" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#0369a1" stop-opacity="0.2" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)" />
+  <rect width="1200" height="630" fill="url(#glow1)" />
+  <rect width="1200" height="630" fill="url(#glow2)" />
+  <g stroke="#bae6fd" stroke-opacity="0.12" stroke-width="1">
+    <line x1="0" y1="126" x2="1200" y2="126" />
+    <line x1="0" y1="252" x2="1200" y2="252" />
+    <line x1="0" y1="378" x2="1200" y2="378" />
+    <line x1="0" y1="504" x2="1200" y2="504" />
+    <line x1="200" y1="0" x2="200" y2="630" />
+    <line x1="400" y1="0" x2="400" y2="630" />
+    <line x1="600" y1="0" x2="600" y2="630" />
+    <line x1="800" y1="0" x2="800" y2="630" />
+    <line x1="1000" y1="0" x2="1000" y2="630" />
+  </g>
+  <g stroke="#7dd3fc" stroke-opacity="0.26" stroke-width="1.5">
+    <line x1="140" y1="160" x2="310" y2="95" />
+    <line x1="310" y1="95" x2="455" y2="205" />
+    <line x1="880" y1="130" x2="1030" y2="230" />
+    <line x1="1030" y1="230" x2="960" y2="395" />
+  </g>
+  <g fill="#e0f2fe">
+    <circle cx="140" cy="160" r="4" opacity="0.85" />
+    <circle cx="310" cy="95" r="5" opacity="0.95" />
+    <circle cx="455" cy="205" r="3.5" opacity="0.7" />
+    <circle cx="880" cy="130" r="4.5" opacity="0.85" />
+    <circle cx="1030" cy="230" r="5" opacity="0.9" />
+    <circle cx="960" cy="395" r="3.5" opacity="0.75" />
+    <circle cx="240" cy="480" r="3" opacity="0.6" />
+    <circle cx="720" cy="110" r="3" opacity="0.55" />
+    <circle cx="640" cy="510" r="4" opacity="0.65" />
+  </g>
+  <polygon points="980,82 1068,185 980,320 892,185" fill="url(#crystal1)" stroke="#bae6fd" stroke-opacity="0.45" stroke-width="1.5" />
+  <polygon points="170,350 230,425 170,530 110,425" fill="url(#crystal1)" opacity="0.65" stroke="#bae6fd" stroke-opacity="0.35" stroke-width="1.2" />
+  <polygon points="1075,380 1125,445 1075,535 1025,445" fill="url(#crystal1)" opacity="0.5" stroke="#bae6fd" stroke-opacity="0.3" stroke-width="1" />
+</svg>

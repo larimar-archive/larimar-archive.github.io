@@ -1,0 +1,126 @@
+---
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import LarimarNote from '../../components/LarimarNote.astro';
+import TableOfContents from '../../components/TableOfContents.astro';
+import AdSlot from '../../components/AdSlot.astro';
+import PostCard from '../../components/PostCard.astro';
+import { GAMES } from '../../config/site';
+
+export async function getStaticPaths() {
+  const posts = await getCollection('posts', ({ data }) => !data.draft);
+  return posts.map((post) => ({
+    params: { slug: post.id },
+    props: { post },
+  }));
+}
+
+const { post } = Astro.props;
+const { Content, headings } = await render(post);
+const game = GAMES[post.data.game];
+
+const formattedPub = post.data.pubDate.toLocaleDateString('ko-KR', {
+  year: 'numeric',
+  month: 'long',
+  day: 'numeric',
+});
+const formattedUpdated = post.data.updatedDate?.toLocaleDateString('ko-KR', {
+  year: 'numeric',
+  month: 'long',
+  day: 'numeric',
+});
+
+const relatedPosts = (
+  await getCollection(
+    'posts',
+    ({ data, id }) => !data.draft && id !== post.id && data.game === post.data.game
+  )
+)
+  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
+  .slice(0, 2);
+---
+
+<BaseLayout
+  title={post.data.title}
+  description={post.data.description}
+  ogType="article"
+  pubDate={post.data.pubDate}
+  updatedDate={post.data.updatedDate}
+>
+  <div class="article-layout">
+    <article class="article-card">
+      <header class="article-header">
+        <div class="post-meta">
+          <a href={`/${post.data.game}/`} class={`badge badge-${post.data.game}`}>
+            {game.name}
+          </a>
+          <span class="badge badge-type">{post.data.postType}</span>
+          <time class="post-date" datetime={post.data.pubDate.toISOString()}>
+            {formattedPub}
+            {formattedUpdated && ` (수정 ${formattedUpdated})`}
+          </time>
+        </div>
+
+        <h1 class="article-title">{post.data.title}</h1>
+        <p class="article-lead">{post.data.description}</p>
+      </header>
+
+      {post.data.larimarNote && (
+        <LarimarNote label="라리마의 핵심 요약" text={post.data.larimarNote} />
+      )}
+
+      <AdSlot slotKey="inArticle" />
+
+      <div class="prose">
+        <Content />
+      </div>
+
+      <section class="source-box" aria-label="공식 출처 안내">
+        <strong>공식 참고 출처:</strong>{' '}
+        <a
+          href={post.data.officialSourceUrl ?? game.officialUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          {post.data.officialSourceName ?? game.officialName} ↗
+        </a>
+        <div style="margin-top: 6px; font-size: 0.84rem;">
+          라리마 아카이브의 모든 정리 글은 게임사 공식 공지·패치노트의 사실 정보를 바탕으로
+          독자 관점에서 직접 재구성했습니다. 세부 수치나 긴급 패치 변동 사항은 공식 홈페이지에서
+          함께 확인해 주세요.
+        </div>
+      </section>
+
+      {post.data.tags.length > 0 && (
+        <div class="tag-list" style="margin-top: 20px;">
+          {post.data.tags.map((tag) => (
+            <span class="tag-chip">#{tag}</span>
+          ))}
+        </div>
+      )}
+
+      <AdSlot slotKey="bottom" />
+
+      <LarimarNote
+        label="라리마의 한마디"
+        text="오늘 기록이 에린과 아크라시아 모험에 도움이 되었으면 좋겠어요. 다음 패치 때도 핵심만 빠르게 정리해서 남겨둘게요!"
+      />
+    </article>
+
+    <TableOfContents headings={headings} />
+  </div>
+
+  {relatedPosts.length > 0 && (
+    <section style="margin-top: 38px;" aria-labelledby="related-heading">
+      <div class="section-head">
+        <h2 id="related-heading" class="section-title">같은 게임의 다른 기록</h2>
+        <a href={`/${post.data.game}/`} class="section-sub">{game.name} 전체 보기 →</a>
+      </div>
+      <div class="post-grid">
+        {relatedPosts.map((related) => (
+          <PostCard post={related} />
+        ))}
+      </div>
+    </section>
+  )}
+</BaseLayout>

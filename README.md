@@ -1,0 +1,29 @@
+# 라리마 아카이브 (Larimar Archive)
+
+하늘빛 기록관 **라리마(Larimar)**가 운영하는 **마비노기 모바일 · 로스트아크** 게임 정보 아카이브 블로그입니다.  
+Astro 정적 사이트 기반으로 구축되었으며, GitHub Pages(`https://larimar-archive.github.io`)로 자동 배포됩니다.
+
+## 주요 기능
+- **게임별 전용 아카이브:** `/mabinogi-mobile/`, `/lostark/` 카테고리 분리
+- **버튜버/기록관 페르소나 UI:** 라리마 프로필 아바타, 다크/라이트 모드, `<LarimarNote />` 요약 박스
+- **SEO & 검색 최적화:** 사이트맵(`/sitemap-index.xml`), RSS(`/rss.xml`), JSON-LD 구조화 데이터, Open Graph, 클라이언트 즉시 검색(`/search/`)
+- **수익화 & 앱 출시 확장 준비:**
+  - `src/config/site.ts`에서 Google AdSense / GA4 / 서치콘솔·서치어드바이저 메타태그 원클릭 활성화
+  - `/privacy/` 개인정보처리방침 기본 제공
+  - 추후 개인 도메인 연결 시 `public/CNAME`, `public/ads.txt`, `public/app-ads.txt` 추가 가능
+
+## 로컬 실행 및 새 글 작성
+```bash
+npm install
+npm run dev      # 로컬 개발 서버 실행
+npm run build    # 정적 사이트 빌드 (dist/)
+
+# 새 글 초안 생성
+npm run new-post -- mabinogi-mobile patch-note-slug "글 제목"
+npm run new-post -- lostark winter-event-slug "글 제목"
+```
+
+## 추후 개인 도메인 연결 방법
+1. `astro.config.mjs`와 `src/config/site.ts`, `public/robots.txt`의 `https://larimar-archive.github.io`를 새 도메인으로 변경합니다.
+2. `public/CNAME` 파일에 새 도메인(예: `larimar-archive.com`)을 한 줄로 적어 푸시합니다.
+3. 도메인 등록기관 DNS 설정 후 GitHub Repository → Settings → Pages에서 Custom domain을 저장합니다.

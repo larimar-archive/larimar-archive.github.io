@@ -1,0 +1,33 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PostCard from '../../components/PostCard.astro';
+import LarimarNote from '../../components/LarimarNote.astro';
+import { GAMES } from '../../config/site';
+
+const game = GAMES.lostark;
+const posts = (
+  await getCollection('posts', ({ data }) => !data.draft && data.game === 'lostark')
+).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+---
+
+<BaseLayout title={game.name} description={game.description}>
+  <div class="section-head" style="margin-bottom: 10px;">
+    <div>
+      <span class="badge badge-lostark" style="margin-bottom: 8px;">{game.name}</span>
+      <h1 class="article-title" style="margin-top: 6px;">{game.name} 아카이브</h1>
+      <p class="article-lead">{game.description}</p>
+    </div>
+  </div>
+
+  <LarimarNote
+    label="라리마의 아크라시아 안내"
+    text="정기 업데이트 핵심 요약, 신규 클래스·시스템 개편 포인트, 놓치기 쉬운 쿠폰과 이벤트 일정을 공식 출처 기준으로 정리해 드려요."
+  />
+
+  <div class="post-grid">
+    {posts.map((post) => (
+      <PostCard post={post} />
+    ))}
+  </div>
+</BaseLayout>

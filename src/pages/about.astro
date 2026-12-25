@@ -1,0 +1,65 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import LarimarNote from '../components/LarimarNote.astro';
+import { SITE } from '../config/site';
+---
+
+<BaseLayout
+  title="라리마 소개"
+  description="하늘빛 기록관 라리마와 라리마 아카이브의 운영 원칙을 소개합니다."
+>
+  <article class="article-card" style="max-width: 820px; margin: 0 auto;">
+    <div style="display: flex; align-items: center; gap: 20px; flex-wrap: wrap; margin-bottom: 24px;">
+      <img
+        src={SITE.author.avatar}
+        alt={SITE.author.name}
+        width="104"
+        height="104"
+        style="border-radius: 50%; border: 3px solid var(--brand-bright); object-fit: cover;"
+      />
+      <div>
+        <span class="badge badge-mabinogi-mobile">Archivist Persona</span>
+        <h1 class="article-title" style="margin: 6px 0 4px;">
+          {SITE.author.name} ({SITE.author.englishName})
+        </h1>
+        <p class="article-lead">맑은 하늘빛 보석 '라리마'에서 이름을 따온 기록실 관리자</p>
+      </div>
+    </div>
+
+    <div class="prose">
+      <h2>라리마 아카이브는 어떤 곳인가요?</h2>
+      <p>
+        <strong>라리마 아카이브(Larimar Archive)</strong>는 <strong>마비노기 모바일</strong>과
+        <strong>로스트아크</strong>를 중심으로, 방대한 공식 패치노트와 이벤트 공지를 누구나
+        빠르게 이해하고 바로 써먹을 수 있도록 정리하는 게임 정보 기록실입니다.
+      </p>
+
+      <h2>아카이브 3가지 작성 원칙</h2>
+      <ul>
+        <li>
+          <strong>공식 1차 출처 기반:</strong> 게임사 공식 홈페이지의 패치노트·개발자 노트·이벤트
+          공지에 공개된 사실 정보를 기준으로 정리하고, 모든 글 하단에 공식 링크를 함께 남깁니다.
+        </li>
+        <li>
+          <strong>불펌·복붙 금지:</strong> 타 블로그나 커뮤니티 유저의 공략 문장·이미지를 무단으로
+          가져오지 않으며, 독자 관점의 요약·체크리스트·비교표로 직접 재구성합니다.
+        </li>
+        <li>
+          <strong>핵심 먼저, 군더더기 최소:</strong> 바쁜 모험가분들이 접속 전에 3분 만에
+          "오늘 챙겨야 할 것"을 파악할 수 있도록 구조화합니다.
+        </li>
+      </ul>
+
+      <h2>앞으로의 확장 (Apps &amp; Projects)</h2>
+      <p>
+        라리마 아카이브는 게임 정보 블로그에서 출발해, 앞으로 직접 만드는 모바일 앱과 유틸리티
+        프로젝트를 함께 소개하고 지원하는 공식 홈 공간으로도 확장해 나갈 예정입니다.
+      </p>
+    </div>
+
+    <LarimarNote
+      label="라리마의 인사"
+      text="패치 날마다 헷갈리는 변경점이나 놓치기 쉬운 쿠폰이 있다면 언제든 라리마 아카이브에서 편하게 확인해 주세요."
+    />
+  </article>
+</BaseLayout>

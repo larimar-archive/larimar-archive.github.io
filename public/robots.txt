@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://larimar-archive.github.io/sitemap-index.xml

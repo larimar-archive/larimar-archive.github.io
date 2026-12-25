@@ -1,0 +1,76 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PostCard from '../components/PostCard.astro';
+import AdSlot from '../components/AdSlot.astro';
+import { SITE, GAME_LIST } from '../config/site';
+
+const allPosts = (await getCollection('posts', ({ data }) => !data.draft)).sort(
+  (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
+);
+
+const countByGame = (gameId: string) =>
+  allPosts.filter((post) => post.data.game === gameId).length;
+---
+
+<BaseLayout>
+  <section class="hero-card">
+    <div class="hero-grid">
+      <div class="hero-avatar-wrap">
+        <img
+          src={SITE.author.avatar}
+          alt={SITE.author.name}
+          class="hero-avatar"
+          width="118"
+          height="118"
+        />
+      </div>
+
+      <div>
+        <div class="hero-eyebrow">◆ {SITE.englishTitle} · {SITE.author.role}</div>
+        <h1 class="hero-title">하늘빛 기록실, {SITE.title}에 오신 걸 환영해요</h1>
+        <p class="hero-desc">{SITE.author.greeting}</p>
+        <div class="hero-actions">
+          <a href="/mabinogi-mobile/" class="pill-btn primary">마비노기 모바일 보기</a>
+          <a href="/lostark/" class="pill-btn">로스트아크 보기</a>
+          <a href="/about/" class="pill-btn">라리마 소개</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="games-heading">
+    <div class="section-head">
+      <h2 id="games-heading" class="section-title">아카이브 섹션</h2>
+      <span class="section-sub">관심 있는 게임 기록만 모아볼 수 있어요</span>
+    </div>
+
+    <div class="game-grid">
+      {GAME_LIST.map((game) => (
+        <a href={`/${game.id}/`} class="game-card">
+          <div class="game-card-top">
+            <span class={`badge badge-${game.id}`}>{game.name}</span>
+            <span class="section-sub">기록 {countByGame(game.id)}편 →</span>
+          </div>
+          <h3>{game.tagline}</h3>
+          <p>{game.description}</p>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <AdSlot slotKey="top" />
+
+  <section aria-labelledby="latest-heading">
+    <div class="section-head">
+      <h2 id="latest-heading" class="section-title">최신 아카이브 기록</h2>
+      <a href="/search/" class="section-sub">전체 검색 →</a>
+    </div>
+
+    <div class="post-grid">
+      {allPosts.map((post) => (
+        <PostCard post={post} />
+      ))}
+    </div>
+  </section>
+</BaseLayout>

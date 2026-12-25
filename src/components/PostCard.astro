@@ -1,0 +1,42 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { GAMES } from '../config/site';
+
+interface Props {
+  post: CollectionEntry<'posts'>;
+}
+
+const { post } = Astro.props;
+const game = GAMES[post.data.game];
+const formattedDate = post.data.pubDate.toLocaleDateString('ko-KR', {
+  year: 'numeric',
+  month: '2-digit',
+  day: '2-digit',
+});
+---
+
+<article class="post-card">
+  <div>
+    <div class="post-meta">
+      <span class={`badge badge-${post.data.game}`}>{game.shortName}</span>
+      <span class="badge badge-type">{post.data.postType}</span>
+      <time class="post-date" datetime={post.data.pubDate.toISOString()}>
+        {formattedDate}
+      </time>
+    </div>
+
+    <h3 class="post-card-title">
+      <a href={`/posts/${post.id}/`}>{post.data.title}</a>
+    </h3>
+
+    <p class="post-card-desc">{post.data.description}</p>
+  </div>
+
+  {post.data.tags.length > 0 && (
+    <div class="tag-list">
+      {post.data.tags.slice(0, 4).map((tag) => (
+        <span class="tag-chip">#{tag}</span>
+      ))}
+    </div>
+  )}
+</article>

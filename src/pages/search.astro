@@ -1,0 +1,103 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { GAMES } from '../config/site';
+
+const posts = (await getCollection('posts', ({ data }) => !data.draft))
+  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
+  .map((post) => ({
+    id: post.id,
+    title: post.data.title,
+    description: post.data.description,
+    game: post.data.game,
+    gameName: GAMES[post.data.game].name,
+    postType: post.data.postType,
+    tags: post.data.tags,
+    date: post.data.pubDate.toLocaleDateString('ko-KR', {
+      year: 'numeric',
+      month: '2-digit',
+      day: '2-digit',
+    }),
+  }));
+---
+
+<BaseLayout title="기록 검색" description="라리마 아카이브의 마비노기 모바일 · 로스트아크 글을 검색하세요.">
+  <h1 class="article-title">아카이브 검색</h1>
+  <p class="article-lead" style="margin-bottom: 20px;">
+    게임 이름, 패치 키워드, 쿠폰, 보스 이름 등으로 바로 찾아볼 수 있어요.
+  </p>
+
+  <input
+    id="archive-search"
+    class="search-input"
+    type="search"
+    placeholder="예: 용의 피, 트레이서, 쿠폰, 레이드, 룬..."
+    aria-label="글 검색"
+  />
+
+  <div id="search-count" class="section-sub" style="margin-bottom: 14px;">
+    총 {posts.length}개의 기록
+  </div>
+
+  <div id="search-results" class="post-grid"></div>
+
+  <script is:inline define:vars={{ posts }}>
+    const input = document.getElementById('archive-search');
+    const resultsEl = document.getElementById('search-results');
+    const countEl = document.getElementById('search-count');
+
+    function escapeHtml(value) {
+      return value
+        .replaceAll('&', '&amp;')
+        .replaceAll('<', '&lt;')
+        .replaceAll('>', '&gt;')
+        .replaceAll('"', '&quot;');
+    }
+
+    function render(items) {
+      countEl.textContent = `검색 결과 ${items.length}건`;
+      if (items.length === 0) {
+        resultsEl.innerHTML =
+          '<p style="color: var(--text-muted);">일치하는 기록이 없어요. 다른 키워드로 찾아보세요.</p>';
+        return;
+      }
+      resultsEl.innerHTML = items
+        .map(
+          (p) => `
+          <article class="post-card">
+            <div>
+              <div class="post-meta">
+                <span class="badge badge-${p.game}">${escapeHtml(p.gameName)}</span>
+                <span class="badge badge-type">${escapeHtml(p.postType)}</span>
+                <span class="post-date">${escapeHtml(p.date)}</span>
+              </div>
+              <h3 class="post-card-title">
+                <a href="/posts/${p.id.split('/').map(encodeURIComponent).join('/')}/">${escapeHtml(p.title)}</a>
+              </h3>
+              <p class="post-card-desc">${escapeHtml(p.description)}</p>
+            </div>
+            <div class="tag-list">
+              ${p.tags.slice(0, 4).map((t) => `<span class="tag-chip">#${escapeHtml(t)}</span>`).join('')}
+            </div>
+          </article>
+        `
+        )
+        .join('');
+    }
+
+    render(posts);
+
+    input?.addEventListener('input', (e) => {
+      const q = e.target.value.trim().toLowerCase();
+      if (!q) {
+        render(posts);
+        return;
+      }
+      const filtered = posts.filter((p) => {
+        const hay = `${p.title} ${p.description} ${p.gameName} ${p.postType} ${p.tags.join(' ')}`.toLowerCase();
+        return hay.includes(q);
+      });
+      render(filtered);
+    });
+  </script>
+</BaseLayout>

@@ -1,0 +1,25 @@
+---
+import { SITE } from '../config/site';
+
+interface Props {
+  label?: string;
+  text?: string;
+}
+
+const { label = '라리마의 아카이브 노트', text } = Astro.props;
+---
+
+<aside class="larimar-note" aria-label={label}>
+  <img
+    src={SITE.author.avatar}
+    alt={SITE.author.name}
+    class="larimar-note-avatar"
+    width="52"
+    height="52"
+    loading="lazy"
+  />
+  <div>
+    <div class="larimar-note-label">◆ {label}</div>
+    {text ? <p class="larimar-note-body">{text}</p> : <div class="larimar-note-body"><slot /></div>}
+  </div>
+</aside>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="larimarGrad" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#bae6fd" />
+      <stop offset="50%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+    <linearGradient id="facetGrad" x1="32" y1="6" x2="54" y2="34" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#e0f2fe" stop-opacity="0.1" />
+    </linearGradient>
+  </defs>
+  <polygon points="32,4 56,26 32,60 8,26" fill="url(#larimarGrad)" stroke="#0369a1" stroke-width="2" stroke-linejoin="round" />
+  <polygon points="32,4 56,26 32,26" fill="url(#facetGrad)" />
+  <polygon points="32,4 8,26 32,26" fill="#ffffff" fill-opacity="0.32" />
+  <polygon points="32,26 56,26 32,60" fill="#0369a1" fill-opacity="0.22" />
+</svg>

@@ -1,0 +1,27 @@
+---
+import { SITE } from '../config/site';
+
+interface Props {
+  slotKey: 'top' | 'inArticle' | 'bottom';
+}
+
+const { slotKey } = Astro.props;
+const slotId = SITE.adsense.slots[slotKey];
+const showAd = SITE.adsense.enabled && Boolean(slotId);
+---
+
+{showAd && (
+  <div class="ad-slot" style="margin: 24px 0; text-align: center;">
+    <ins
+      class="adsbygoogle"
+      style="display:block"
+      data-ad-client={SITE.adsense.clientId}
+      data-ad-slot={slotId}
+      data-ad-format="auto"
+      data-full-width-responsive="true"
+    />
+    <script is:inline>
+      (adsbygoogle = window.adsbygoogle || []).push({});
+    </script>
+  </div>
+)}
