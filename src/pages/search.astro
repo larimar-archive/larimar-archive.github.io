@@ -16,6 +16,7 @@ const posts = (await getCollection('posts', ({ data }) => !data.draft))
     heroImage: post.data.heroImage ?? '',
     heroAlt: post.data.heroAlt ?? post.data.title,
     date: post.data.pubDate.toLocaleDateString('ko-KR', {
+      timeZone: 'Asia/Seoul',
       year: 'numeric',
       month: '2-digit',
       day: '2-digit',

@@ -62,7 +62,7 @@
 
 ## 5. SEO & 글 구성 포맷
 - **파일명:** `YYYY-MM-DD-english-kebab-slug.md`
-- **필수 프론트매터:** `title`, `description`(80~140자), `pubDate`, `game`, `postType`(`패치요약` | `꿀팁·가이드` | `이벤트·쿠폰` | `체크리스트`), `tags`(4~6개), `heroImage`(예: `/images/covers/cover-mabi-snow.jpg` 등 저작권 안전한 자체 커버 이미지), `heroAlt`, `larimarNote`, `officialSourceName`, `officialSourceUrl`, `draft: false`
+- **필수 프론트매터:** `title`, `description`(80~140자), `pubDate`(반드시 **시:분+09:00 포함**, 예: `2026-12-26T15:00:00+09:00` — 같은 날 여러 편 올려도 최근 등록순으로 정확히 정렬되도록 유지. 수정 시 `pubDate`는 건드리지 않고 `updatedDate`만 기록), `game`, `postType`(`패치요약` | `꿀팁·가이드` | `이벤트·쿠폰` | `체크리스트`), `tags`(4~6개), `heroImage`(예: `/images/covers/cover-mabi-snow.jpg` 등 저작권 안전한 자체 커버 이미지), `heroAlt`, `larimarNote`, `officialSourceName`, `officialSourceUrl`, `draft: false`
 - **시각 자료 규칙 (삭막한 텍스트 금지 & 모바일 최적화):** 타 사이트/공식 홈페이지 이미지를 무단 복붙하지 않고, `public/images/covers/`의 자체 제작 커버 이미지를 `heroImage`로 지정하며, 글당 1개 이상의 자체 요약 인포그래픽 SVG를 **PC 가로형(`YYYY-MM-DD-<slug>.svg`, `viewBox="0 0 960 ..."`)과 모바일 세로형(`YYYY-MM-DD-<slug>-mobile.svg`, `viewBox="0 0 420 ..."`, 큰 한글 폰트 15~22px)** 쌍으로 생성해 본문에 삽입합니다. (모바일 접속 시 자동으로 `-mobile.svg`가 표시됩니다.)
 - **본문 구조:**
   1. `## 1. 한눈에 보는 핵심 요약` (3줄 요약 또는 핵심 표)

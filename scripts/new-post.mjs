@@ -10,7 +10,10 @@ if (!game || !slug || !['mabinogi-mobile', 'lostark'].includes(game)) {
 }
 
 const title = titleParts.join(' ') || '새 아카이브 기록';
-const today = new Date().toISOString().slice(0, 10);
+const now = new Date();
+const kst = new Date(now.getTime() + 9 * 60 * 60 * 1000);
+const today = kst.toISOString().slice(0, 10);
+const pubTimestamp = `${kst.toISOString().slice(0, 19)}+09:00`;
 const outDir = path.resolve('src/content/posts', game);
 fs.mkdirSync(outDir, { recursive: true });
 
@@ -28,7 +31,7 @@ const official =
 const content = `---
 title: "${title}"
 description: "핵심 변경점과 체크리스트를 3분 만에 확인하세요."
-pubDate: ${today}
+pubDate: ${pubTimestamp}
 game: ${game}
 postType: 패치요약
 tags: ["업데이트", "패치요약"]

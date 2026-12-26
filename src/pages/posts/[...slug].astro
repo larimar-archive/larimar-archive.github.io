@@ -20,11 +20,13 @@ const { Content, headings } = await render(post);
 const game = GAMES[post.data.game];
 
 const formattedPub = post.data.pubDate.toLocaleDateString('ko-KR', {
+  timeZone: 'Asia/Seoul',
   year: 'numeric',
   month: 'long',
   day: 'numeric',
 });
 const formattedUpdated = post.data.updatedDate?.toLocaleDateString('ko-KR', {
+  timeZone: 'Asia/Seoul',
   year: 'numeric',
   month: 'long',
   day: 'numeric',
