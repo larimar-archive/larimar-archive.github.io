@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 740" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="420" y2="740" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14111f" />
+      <stop offset="100%" stop-color="#221b36" />
+    </linearGradient>
+  </defs>
+  <rect width="420" height="740" rx="18" fill="url(#bg)" />
+  <rect x="10" y="10" width="400" height="720" rx="14" stroke="#fbbf24" stroke-opacity="0.38" stroke-width="1.5" />
+  <g font-family="Pretendard, Malgun Gothic, sans-serif">
+    <text x="24" y="42" fill="#fcd34d" font-size="13.5" font-weight="700">LARIMAR ARCHIVE · LOST ARK PART 2</text>
+    <text x="24" y="74" fill="#ffffff" font-size="21" font-weight="800">2부 '성장 관리(=)' 5대 핵심</text>
+
+    <!-- Card 1 -->
+    <rect x="24" y="96" width="372" height="174" rx="14" fill="#1c1830" stroke="#fbbf24" stroke-width="1.5" />
+    <text x="40" y="124" fill="#fbbf24" font-size="14" font-weight="800">1. 장비 연마 vs 슬롯 재련</text>
+    <text x="40" y="152" fill="#fde047" font-size="16" font-weight="800">• 장비 연마: 최대 5단계 · 100% 성공</text>
+    <text x="40" y="178" fill="#e2e8f0" font-size="14.5">  동일 부위·등급 재료 / 템렙 상승</text>
+    <text x="40" y="206" fill="#38bdf8" font-size="16" font-weight="800">• 슬롯 재련: 무기2·방어구6 (~25)</text>
+    <text x="40" y="232" fill="#e2e8f0" font-size="14.5">  장비 교체 시 유지 / 전투력 상승</text>
+    <text x="40" y="256" fill="#94a3b8" font-size="13.5">  ※ T4 고대 이상 분해 → 조율석 획득</text>
+
+    <!-- Card 2 -->
+    <rect x="24" y="282" width="372" height="164" rx="14" fill="#1c1830" stroke="#a78bfa" stroke-width="1.5" />
+    <text x="40" y="310" fill="#c4b5fd" font-size="14" font-weight="800">2. 보구·장신구 마력 주입 &amp; 변성</text>
+    <text x="40" y="340" fill="#ffffff" font-size="16" font-weight="800">• 보구 2 + 장신구 6 슬롯 전용</text>
+    <text x="40" y="366" fill="#e2e8f0" font-size="15">• 저장 전 마력 변성 최대 3회 가능</text>
+    <text x="40" y="392" fill="#86efac" font-size="14.5">• 주입·변성으로 위상 단계 동반 상승</text>
+    <text x="40" y="424" fill="#fca5a5" font-size="14" font-weight="800">⚠ 저장 클릭 시 남은 변성 횟수 소멸!</text>
+
+    <!-- Card 3 -->
+    <rect x="24" y="458" width="372" height="176" rx="14" fill="#1c1830" stroke="#38bdf8" stroke-width="1.5" />
+    <text x="40" y="486" fill="#38bdf8" font-size="14" font-weight="800">3. 각인 슬롯 &amp; 원정대 보석 공유</text>
+    <text x="40" y="514" fill="#86efac" font-size="16" font-weight="800">• 각인 슬롯 5개: 실패 없이 100%</text>
+    <text x="40" y="542" fill="#7dd3fc" font-size="16" font-weight="800">• 원정대 보석: 전 캐릭터 공유 장착</text>
+    <text x="40" y="568" fill="#e2e8f0" font-size="14.5">  피해 · 가속 · 기본 공격력 3종 효과</text>
+    <text x="40" y="594" fill="#fde047" font-size="15" font-weight="700">• 광휘(1~10) 3개 / 성휘(11~12) 2개 합성</text>
+    <text x="40" y="618" fill="#94a3b8" font-size="13.5">  ※ 캐릭터 보석은 [캐릭터 보석] 탭 장착</text>
+
+    <!-- Bottom Bar -->
+    <rect x="24" y="646" width="372" height="68" rx="12" fill="#251f3d" stroke="#fbbf24" stroke-opacity="0.6" />
+    <text x="38" y="672" fill="#fde68a" font-size="15" font-weight="800">★ 라리마 꿀팁: 단축키 '=' 통합 관리!</text>
+    <text x="38" y="696" fill="#fef3c7" font-size="14">확정 성장(연마·각인) → 마력 변성 후 저장</text>
+  </g>
+</svg>
