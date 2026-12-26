@@ -5,8 +5,8 @@ pubDate: 2026-12-26T15:00:00+09:00
 game: mabinogi-mobile
 postType: 이벤트·쿠폰
 tags: ["마비노기모바일", "시즌3", "겨울축제", "스노우상점", "의상제작", "온타임"]
-heroImage: "/images/covers/cover-mabi-snow.jpg"
-heroAlt: "마비노기 모바일 시즌 3 겨울 축제 눈 덮인 에린 배경 공식 보정 커버"
+heroImage: "/images/covers/post-mabi-winter-festival.jpg"
+heroAlt: "마비노기 모바일 시즌 3 겨울 축제 눈사람과 선물 상자 공식 아트 보정 커버"
 larimarNote: "겨울 축제 스노우 상점과 신규 의상 제작 클래스가 열렸어요! 스노우 상점 마감은 1월 7일이니 '강화 재연소 촉매'와 '룬 재설정 프리즘'을 최우선으로 교환하고, 양털 미션으로 예쁜 겨울 패션 장비도 챙겨보세요."
 officialSourceName: "마비노기 모바일 공식 홈페이지 (이벤트 공지사항)"
 officialSourceUrl: "https://mabinogimobile.nexon.com"

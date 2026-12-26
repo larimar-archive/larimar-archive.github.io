@@ -5,8 +5,8 @@ pubDate: 2026-12-26T16:05:00+09:00
 game: lostark
 postType: 패치요약
 tags: ["로스트아크", "로아2부", "디렉터의편지", "임시점검", "가디언프론티어", "마래바바"]
-heroImage: "/images/covers/cover-loa-citadel.jpg"
-heroAlt: "구름 위 황금빛 돔과 별빛이 흐르는 로스트아크 2부 신성한 성채 일러스트 커버"
+heroImage: "/images/covers/post-loa-director-letter.jpg"
+heroAlt: "로스트아크 2부 디렉터의 편지 및 12/25~26 긴급 패치 공식 아트 보정 커버"
 larimarNote: "로스트아크 2부 첫 크리스마스를 맞아 이병탁 디렉터의 편지와 12/25·26 연속 긴급 패치가 적용되었어요! 다음 주부터는 레이드 입장이 전투력 단일 기준으로 바뀌고, 지금 바로 큐브·모래시계·가디언 프론티어가 훨씬 가벼워졌으니 핵심 변경점을 꼭 확인해 보세요."
 officialSourceName: "로스트아크 공식 홈페이지 (디렉터의 편지 & 12/25·26 임시 점검 공지)"
 officialSourceUrl: "https://lostark.game.onstove.com/News/Notice/Views/13633"

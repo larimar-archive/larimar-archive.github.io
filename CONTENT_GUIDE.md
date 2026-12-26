@@ -62,8 +62,20 @@
 
 ## 5. SEO & 글 구성 포맷
 - **파일명:** `YYYY-MM-DD-english-kebab-slug.md`
-- **필수 프론트매터:** `title`, `description`(80~140자), `pubDate`(반드시 **시:분+09:00 포함**, 예: `2026-12-26T15:00:00+09:00` — 같은 날 여러 편 올려도 최근 등록순으로 정확히 정렬되도록 유지. 수정 시 `pubDate`는 건드리지 않고 `updatedDate`만 기록), `game`, `postType`(`패치요약` | `꿀팁·가이드` | `이벤트·쿠폰` | `체크리스트`), `tags`(4~6개), `heroImage`(예: `/images/covers/cover-mabi-snow.jpg` 등 저작권 안전한 자체 커버 이미지), `heroAlt`, `larimarNote`, `officialSourceName`, `officialSourceUrl`, `draft: false`
-- **시각 자료 규칙 (삭막한 텍스트 금지 & 모바일 최적화):** 타 사이트/공식 홈페이지 이미지를 무단 복붙하지 않고, `public/images/covers/`의 자체 제작 커버 이미지를 `heroImage`로 지정하며, 글당 1개 이상의 자체 요약 인포그래픽 SVG를 **PC 가로형(`YYYY-MM-DD-<slug>.svg`, `viewBox="0 0 960 ..."`)과 모바일 세로형(`YYYY-MM-DD-<slug>-mobile.svg`, `viewBox="0 0 420 ..."`, 큰 한글 폰트 15~22px)** 쌍으로 생성해 본문에 삽입합니다. (모바일 접속 시 자동으로 `-mobile.svg`가 표시됩니다.)
+- **필수 프론트매터:** `title`, `description`(80~140자), `pubDate`(반드시 **시:분+09:00 포함**, 예: `2026-12-26T15:00:00+09:00` — 같은 날 여러 편 올려도 최근 등록순으로 정확히 정렬되도록 유지. 수정 시 `pubDate`는 건드리지 않고 `updatedDate`만 기록), `game`, `postType`(`패치요약` | `꿀팁·가이드` | `이벤트·쿠폰` | `체크리스트`), `tags`(4~6개), `heroImage`(아래 자동 커버 생성기로 매 글마다 고유하게 생성한 `/images/covers/YYYY-MM-DD-<slug>.jpg` 또는 `.svg`), `heroAlt`, `larimarNote`, `officialSourceName`, `officialSourceUrl`, `draft: false`
+- **전용 커버 자동 생성 규칙 (커버 중복 재탕 금지!):**
+  - 기존 글에서 이미 사용 중인 `public/images/covers/` 파일을 그대로 재사용하지 말고, 매 글마다 저장소 내 `scripts/generate_cover.py`로 해당 글 전용 웹진 커버를 새로 생성하세요!
+  - 실행 예시:
+    ```bash
+    python3 scripts/generate_cover.py \
+      --game <mabinogi-mobile|lostark> \
+      --badge "<짧은 영문 배지, 예: WINTER FESTIVAL>" \
+      --title "<짧은 한글 커버 제목 (10~20자)>" \
+      --subtitle "<핵심 키워드 한 줄>" \
+      --out "public/images/covers/YYYY-MM-DD-<slug>.jpg"
+    ```
+  - 해당 패치/이벤트의 공식 이미지 파일이나 URL이 확보되면 `--source <파일경로 또는 URL>`을 함께 넘겨 새 공식 아트로 보정·합성할 수 있으며, 원격 환경에서 외부 이미지 다운로드가 막혀 있으면 `--backdrop auto`가 `scripts/cover-backdrops/<game>/`에서 주제에 맞는 고화질 배경을 자동 선택해 새 제목·배지·색상으로 전용 커버를 생성합니다. (리눅스 원격 VM에 한글 폰트나 Pillow가 없으면 스크립트가 자동으로 고해상도 `.svg` 커버를 생성하고 `GENERATED_COVER: /images/covers/...` 경로를 출력하므로, 출력된 실제 경로를 그대로 `heroImage`에 넣으세요!)
+- **시각 자료 규칙 (삭막한 텍스트 금지 & 모바일 최적화):** 글당 1개 이상의 자체 요약 인포그래픽 SVG를 **PC 가로형(`YYYY-MM-DD-<slug>.svg`, `viewBox="0 0 960 ..."`)과 모바일 세로형(`YYYY-MM-DD-<slug>-mobile.svg`, `viewBox="0 0 420 ..."`, 큰 한글 폰트 15~22px)** 쌍으로 생성해 본문에 삽입합니다. (모바일 접속 시 자동으로 `-mobile.svg`가 표시됩니다.)
 - **본문 구조:**
   1. `## 1. 한눈에 보는 핵심 요약` (3줄 요약 또는 핵심 표)
   2. `## 2~3. 세부 항목별 알기 쉬운 정리` (표·불릿·소제목 활용, 1,200자 이상 충실한 정보)
