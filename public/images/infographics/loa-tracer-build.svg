@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 410" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="960" y2="410" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071324" />
+      <stop offset="100%" stop-color="#102c4d" />
+    </linearGradient>
+  </defs>
+  <rect width="960" height="410" rx="20" fill="url(#bg)" />
+  <rect x="16" y="16" width="928" height="378" rx="14" stroke="#22d3ee" stroke-opacity="0.32" stroke-width="1.5" />
+  <g font-family="Pretendard, Malgun Gothic, sans-serif">
+    <text x="48" y="58" fill="#67e8f9" font-size="14.5" font-weight="700">LARIMAR ARCHIVE · LOST ARK TRACER BUILD</text>
+    <text x="48" y="94" fill="#ffffff" font-size="27" font-weight="800">신규 클래스 '트레이서' 2대 스타일 완벽 비교</text>
+
+    <!-- Left: Celestial Bow -->
+    <rect x="48" y="122" width="420" height="214" rx="16" fill="#0e2242" stroke="#38bdf8" stroke-width="1.6" />
+    <text x="70" y="152" fill="#38bdf8" font-size="13.5" font-weight="800">STYLE 1 · 롱보우 한 방 폭딜형</text>
+    <text x="70" y="182" fill="#ffffff" font-size="21" font-weight="800">셀레스티얼 보우</text>
+    <text x="70" y="214" fill="#d8eeff" font-size="14">• 핵심: 집중 5중첩 + 실버 게이지 → '궁니르' 오버드로우</text>
+    <text x="70" y="240" fill="#d8eeff" font-size="14">• 아크 그리드: 신궁(해) / 헤비 보우스트링(달) / 최후의 한 발(별)</text>
+    <text x="70" y="266" fill="#d8eeff" font-size="14">• 주요 각인: 원한 · 속전속결 · 예리한 둔기 · 타대 · 저받</text>
+    <text x="70" y="294" fill="#7dd3fc" font-size="13.5" font-weight="700">★ 추천: 묵직한 한 방 · 패턴 읽는 재미를 좋아하는 모험가</text>
+
+    <!-- Right: Quasar Protocol -->
+    <rect x="492" y="122" width="420" height="214" rx="16" fill="#0e2242" stroke="#34d399" stroke-width="1.6" />
+    <text x="514" y="152" fill="#34d399" font-size="13.5" font-weight="800">STYLE 2 · 크로스보우 고속 난사형</text>
+    <text x="514" y="182" fill="#ffffff" font-size="21" font-weight="800">퀘이사 프로토콜</text>
+    <text x="514" y="214" fill="#d8eeff" font-size="14">• 핵심: 롱보우↔크로스보우 연계 → 퀘이사 스탠스 진입</text>
+    <text x="514" y="240" fill="#d8eeff" font-size="14">• 아크 그리드: 광자 가속 · 미라지 워커 · 애프터버너 계열</text>
+    <text x="514" y="266" fill="#d8eeff" font-size="14">• 전투 특성: 신속 / 치명 중심 (평타 적중 시 쿨타임 감소)</text>
+    <text x="514" y="294" fill="#6ee7b7" font-size="13.5" font-weight="700">★ 추천: 빠른 기동성 · 직관적인 난사와 안정적 저점 선호</text>
+
+    <rect x="48" y="348" width="864" height="36" rx="10" fill="#102c48" stroke="#fbbf24" stroke-opacity="0.5" />
+    <text x="70" y="371" fill="#fde68a" font-size="13.5" font-weight="700">꿀팁: 셀레스티얼 보우는 보스가 사라진 틈에 허공에 롱보우 스킬을 미리 써서 '집중 5중첩'을 예열해 둘 수 있어요!</text>
+  </g>
+</svg>
