@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="960" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#140b1c" />
+      <stop offset="55%" stop-color="#1b1b3a" />
+      <stop offset="100%" stop-color="#0b2f52" />
+    </linearGradient>
+  </defs>
+  <rect width="960" height="420" rx="20" fill="url(#bg)" />
+  <rect x="16" y="16" width="928" height="388" rx="14" stroke="#38bdf8" stroke-opacity="0.32" stroke-width="1.5" />
+  <g font-family="Pretendard, Malgun Gothic, sans-serif">
+    <text x="48" y="58" fill="#7dd3fc" font-size="14.5" font-weight="700">LARIMAR ARCHIVE · SEASON 3 RAID CHEAT SHEET</text>
+    <text x="48" y="94" fill="#ffffff" font-size="27" font-weight="800">신규 레이드 [적염의 군주: 크라테야] 핵심 공략</text>
+
+    <!-- Card 1: Spec -->
+    <rect x="48" y="122" width="276" height="220" rx="16" fill="#132242" stroke="#38bdf8" stroke-width="1.5" />
+    <text x="68" y="152" fill="#38bdf8" font-size="13.5" font-weight="800">01 입장 스펙 (Lv.100+)</text>
+    <text x="68" y="182" fill="#ffffff" font-size="18" font-weight="800">입문 / 어려움 기준</text>
+    <text x="68" y="214" fill="#cfe9ff" font-size="13.5">• 입문: 전투력 85,500 (권장 9만)</text>
+    <text x="68" y="238" fill="#cfe9ff" font-size="13.5">  마도 저항 2,000 / 압력 3,000</text>
+    <text x="68" y="270" fill="#fde68a" font-size="13.5">• 어려움: 전투력 112,000 (권장 11.8만)</text>
+    <text x="68" y="294" fill="#fde68a" font-size="13.5">  마도 저항 2,900 / 압력 3,900</text>
+
+    <!-- Card 2: Parry -->
+    <rect x="342" y="122" width="276" height="220" rx="16" fill="#132242" stroke="#60a5fa" stroke-width="1.5" />
+    <text x="362" y="152" fill="#93c5fd" font-size="13.5" font-weight="800">02 메인 기믹 · 패링</text>
+    <text x="362" y="182" fill="#ffffff" font-size="18" font-weight="800">천지를 베어가르는 왕의 기세</text>
+    <text x="362" y="214" fill="#cfe9ff" font-size="13.5">• "강한 투지가 느껴진다" 대사 확인</text>
+    <text x="362" y="242" fill="#38bdf8" font-size="13.5" font-weight="800">• 내 '진한 파란 장판'으로 이동!</text>
+    <text x="362" y="270" fill="#fca5a5" font-size="13.5">• 남의 연한 장판 밟으면 실패</text>
+    <text x="362" y="298" fill="#a7f3d0" font-size="13.5">• 패링 성공 → 브레이크 게이지 대폭↓</text>
+
+    <!-- Card 3: Maze -->
+    <rect x="636" y="122" width="276" height="220" rx="16" fill="#132242" stroke="#f87171" stroke-width="1.5" />
+    <text x="656" y="152" fill="#fca5a5" font-size="13.5" font-weight="800">03 HP 50% · 불길 미로</text>
+    <text x="656" y="182" fill="#ffffff" font-size="18" font-weight="800">적염 소광: 밤을 불사르는 태양</text>
+    <text x="656" y="214" fill="#cfe9ff" font-size="13.5">• 외곽 회전 불길 방향 먼저 확인</text>
+    <text x="656" y="242" fill="#fef08a" font-size="13.5" font-weight="800">• 회전하는 '반대 방향'으로 진입!</text>
+    <text x="656" y="270" fill="#fca5a5" font-size="13.5">• 불길 접촉 시 기절(스턴) 주의</text>
+    <text x="656" y="298" fill="#a7f3d0" font-size="13.5">• 중앙 접근 후 브레이크 스킬 집중!</text>
+
+    <!-- Hidden Title Footer -->
+    <rect x="48" y="356" width="864" height="40" rx="10" fill="#1e2948" stroke="#fbbf24" stroke-opacity="0.6" />
+    <text x="70" y="381" fill="#fde68a" font-size="14" font-weight="800">★ 히든 칭호 [불꽃보다 뜨거운]: 가방에 [허브 크러스트 생선구이] 챙겨가서 클리어 직후 크라테야에게 나눠주기!</text>
+  </g>
+</svg>

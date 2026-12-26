@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 710" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="420" y2="710" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#140b1c" />
+      <stop offset="55%" stop-color="#1b1b3a" />
+      <stop offset="100%" stop-color="#0b2f52" />
+    </linearGradient>
+  </defs>
+  <rect width="420" height="710" rx="18" fill="url(#bg)" />
+  <rect x="10" y="10" width="400" height="690" rx="14" stroke="#38bdf8" stroke-opacity="0.34" stroke-width="1.5" />
+  <g font-family="Pretendard, Malgun Gothic, sans-serif">
+    <text x="24" y="42" fill="#7dd3fc" font-size="13" font-weight="700">LARIMAR ARCHIVE · SEASON 3 RAID</text>
+    <text x="24" y="74" fill="#ffffff" font-size="22" font-weight="800">크라테야 레이드 핵심 치트시트</text>
+
+    <rect x="24" y="96" width="372" height="148" rx="14" fill="#132242" stroke="#38bdf8" stroke-width="1.5" />
+    <text x="40" y="124" fill="#38bdf8" font-size="13.5" font-weight="800">01 입장 스펙 (Lv.100+ · 4인/1인)</text>
+    <text x="40" y="154" fill="#ffffff" font-size="16" font-weight="800">입문: 전투력 85,500 (권장 90,000)</text>
+    <text x="40" y="178" fill="#bae6fd" font-size="14.5">→ 필요 마도 저항 2,000 / 마도 압력 3,000</text>
+    <text x="40" y="206" fill="#fde68a" font-size="16" font-weight="800">어려움: 전투력 112,000 (권장 118,000)</text>
+    <text x="40" y="230" fill="#fef3c7" font-size="14.5">→ 필요 마도 저항 2,900 / 마도 압력 3,900</text>
+
+    <rect x="24" y="258" width="372" height="162" rx="14" fill="#132242" stroke="#60a5fa" stroke-width="1.5" />
+    <text x="40" y="286" fill="#93c5fd" font-size="13.5" font-weight="800">02 메인 기믹 · 패링</text>
+    <text x="40" y="314" fill="#ffffff" font-size="19" font-weight="800">천지를 베어가르는 왕의 기세</text>
+    <text x="40" y="344" fill="#d8eeff" font-size="15">• "강한 투지가 느껴진다" 대사 + 붉은 장판</text>
+    <text x="40" y="370" fill="#38bdf8" font-size="15" font-weight="800">★ 내 '진한 파란 장판'에서 타이밍 패링!</text>
+    <text x="40" y="396" fill="#fca5a5" font-size="14.5">• 남의 연한 장판 금지 · 성공 시 브레이크 대폭↓</text>
+
+    <rect x="24" y="434" width="372" height="162" rx="14" fill="#132242" stroke="#f87171" stroke-width="1.5" />
+    <text x="40" y="462" fill="#fca5a5" font-size="13.5" font-weight="800">03 체력 50% · 회전 불길 미로</text>
+    <text x="40" y="490" fill="#ffffff" font-size="19" font-weight="800">적염 소광: 밤을 불사르는 태양</text>
+    <text x="40" y="520" fill="#d8eeff" font-size="15">• 회전하는 불길의 방향을 먼저 파악</text>
+    <text x="40" y="546" fill="#fef08a" font-size="15" font-weight="800">★ 불길이 도는 '반대 방향'으로 진입!</text>
+    <text x="40" y="572" fill="#a7f3d0" font-size="14.5">• 불길 닿으면 스턴 · 중앙에서 브레이크 집중!</text>
+
+    <rect x="24" y="610" width="372" height="74" rx="12" fill="#1e2948" stroke="#fbbf24" stroke-opacity="0.7" />
+    <text x="38" y="636" fill="#fde68a" font-size="14.5" font-weight="800">★ 히든 칭호 [불꽃보다 뜨거운] 챙기기</text>
+    <text x="38" y="660" fill="#fef3c7" font-size="13.5">가방에 [허브 크러스트 생선구이] 챙겨가서</text>
+    <text x="38" y="678" fill="#fef3c7" font-size="13.5">클리어 직후 크라테야 상호작용 시 나눠주기!</text>
+  </g>
+</svg>
