@@ -5,8 +5,8 @@ pubDate: 2026-12-26
 game: mabinogi-mobile
 postType: 꿀팁·가이드
 tags: ["마비노기모바일", "크라테야", "시즌3레이드", "패링공략", "마도저항", "히든칭호"]
-heroImage: "/images/covers/cover-mabi-snow.jpg"
-heroAlt: "시즌 3 설원과 고대 용의 유적이 빛나는 판타지 일러스트"
+heroImage: "/images/covers/post-mabi-krataea.jpg"
+heroAlt: "마비노기 모바일 시즌 3 적염의 군주 크라테야 레이드 공식 일러스트 보정 커버"
 larimarNote: "크라테야 레이드는 두 가지 대형 기믹만 알면 클리어 확률이 확 올라가요! '진한 파란 장판 패링'과 '체력 50% 회전 불길 반대 방향 진입', 그리고 출발 전 가방에 [허브 크러스트 생선구이] 챙기는 것도 잊지 마세요!"
 officialSourceName: "마비노기 모바일 공식 홈페이지 (시즌 3 '용의 피' 레이드 안내)"
 officialSourceUrl: "https://mabinogimobile.nexon.com"

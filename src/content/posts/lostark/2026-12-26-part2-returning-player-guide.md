@@ -5,8 +5,8 @@ pubDate: 2026-12-26
 game: lostark
 postType: 꿀팁·가이드
 tags: ["로스트아크", "로아2부", "복귀가이드", "아크부스터", "슬롯재련", "16부위"]
-heroImage: "/images/covers/cover-loa-forge.jpg"
-heroAlt: "푸른 별빛 무기고와 룬 고리가 빛나는 판타지 전당 일러스트"
+heroImage: "/images/covers/post-loa-part2.jpg"
+heroAlt: "로스트아크 2부 신성제국 세이크리아 공식 아트워크 보정 커버"
 larimarNote: "오랜만에 아크라시아로 돌아오셨다면 1부 시절 기억은 잠시 내려놓으셔도 좋아요! 2부에서는 장비 교체할 때마다 다시 재련하던 부담이 사라졌고, 어빌리티 스톤·스킬 룬까지 대거 정리되어 훨씬 직관적으로 바뀌었어요."
 officialSourceName: "로스트아크 공식 홈페이지 (2부 가이드 & 공지)"
 officialSourceUrl: "https://lostark.game.onstove.com"

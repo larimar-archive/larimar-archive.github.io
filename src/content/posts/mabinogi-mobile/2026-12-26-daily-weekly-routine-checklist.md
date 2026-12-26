@@ -6,8 +6,8 @@ updatedDate: 2026-12-26
 game: mabinogi-mobile
 postType: 체크리스트
 tags: ["마비노기모바일", "시즌3", "3.0숙제", "주간숙제", "키우기모드", "휴게보너스"]
-heroImage: "/images/covers/cover-mabi-snow.jpg"
-heroAlt: "설원 마을과 수정 등불이 빛나는 시즌 3 모험가 거점 일러스트"
+heroImage: "/images/covers/post-mabi-routine.jpg"
+heroAlt: "마비노기 모바일 3.0 일일 주간 숙제 루틴 공식 캐릭터 보정 커버"
 larimarNote: "3.0 '용의 피' 업데이트로 숙제 구조가 예전과 완전히 달라졌어요! 데카로 매일 사던 은동전·공물 상품이 없어졌고, 검은 구멍과 소환의 결계도 '주간 누적'으로 바뀌어 원하는 날 몰아서 돌 수 있게 편해졌습니다."
 officialSourceName: "마비노기 모바일 공식 홈페이지 (시즌 3 '용의 피' 3.0 패치노트)"
 officialSourceUrl: "https://mabinogimobile.nexon.com"

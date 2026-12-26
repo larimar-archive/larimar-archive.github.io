@@ -5,8 +5,8 @@ pubDate: 2026-12-26
 game: mabinogi-mobile
 postType: 꿀팁·가이드
 tags: ["마비노기모바일", "룬다어비스", "신규어비스", "에릴라크", "루피나", "샤일리스"]
-heroImage: "/images/covers/cover-mabi-rune.jpg"
-heroAlt: "심해의 룬과 고대 성소가 빛나는 판타지 일러스트"
+heroImage: "/images/covers/post-mabi-abyss.jpg"
+heroAlt: "마비노기 모바일 시즌 3 신규 룬다 어비스 3구역 보스 에릴라크 루피나 샤일리스 커버"
 larimarNote: "신규 룬다 어비스는 딜보다 '기믹 실수 안 하기'가 클리어의 전부예요! 입장 전에 에릴라크(석판 밀기), 루피나(빨간 글씨는 거짓말!), 샤일리스(내면의 문 2인 입장) 딱 세 가지만 머릿속에 넣고 출발하세요."
 officialSourceName: "마비노기 모바일 공식 홈페이지 (시즌 3 '용의 피' 안내)"
 officialSourceUrl: "https://mabinogimobile.nexon.com"

@@ -5,8 +5,8 @@ pubDate: 2026-12-25
 game: mabinogi-mobile
 postType: 패치요약
 tags: ["마비노기모바일", "시즌3", "용의피", "크라테야", "글란", "업데이트요약"]
-heroImage: "/images/covers/cover-mabi-snow.jpg"
-heroAlt: "오로라가 빛나는 설원의 요새 마을과 수정 등불 판타지 일러스트"
+heroImage: "/images/covers/post-mabi-season3.jpg"
+heroAlt: "마비노기 모바일 시즌 3 용의 피 설원의 마을 글란 공식 일러스트 보정 커버"
 larimarNote: "시즌 3 '용의 피'는 신규 설원 지역 '글란'과 레이드 '크라테야', 신규 고대 룬까지 성장 축이 크게 넓어진 대형 패치예요. 복귀·신규 모험가라면 에린 버닝 챌린지와 점핑업 혜택부터 먼저 확인하고 출발하세요!"
 officialSourceName: "마비노기 모바일 공식 홈페이지 (에린 소식)"
 officialSourceUrl: "https://mabinogimobile.nexon.com"

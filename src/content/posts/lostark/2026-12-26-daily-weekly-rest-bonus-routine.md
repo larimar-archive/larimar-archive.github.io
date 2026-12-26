@@ -5,8 +5,8 @@ pubDate: 2026-12-26
 game: lostark
 postType: 체크리스트
 tags: ["로스트아크", "일일숙제", "쿠르잔전선", "가디언토벌", "휴식게이지", "부캐관리"]
-heroImage: "/images/covers/cover-loa-citadel.jpg"
-heroAlt: "황혼 구름 위 빛나는 판타지 성채 일러스트"
+heroImage: "/images/covers/post-loa-routine.jpg"
+heroAlt: "로스트아크 겨울 눈꽃 페스타 공식 일러스트 기반 숙제 가이드 커버"
 larimarNote: "로스트아크를 오래 즐기는 비결은 '숙제에 치이지 않는 것'이에요. 본캐는 매일 돌고, 부캐는 휴식 게이지를 모아 3일마다 한 번씩 2배 보상으로 털어내는 루틴만 잡아도 피로도가 확 줄어듭니다!"
 officialSourceName: "로스트아크 공식 홈페이지 (게임 가이드)"
 officialSourceUrl: "https://lostark.game.onstove.com"

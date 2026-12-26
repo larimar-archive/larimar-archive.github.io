@@ -5,8 +5,8 @@ pubDate: 2026-12-25
 game: lostark
 postType: 이벤트·쿠폰
 tags: ["로스트아크", "로아2부", "트레이서", "세이크리아", "쿠폰", "아크부스터"]
-heroImage: "/images/covers/cover-loa-citadel.jpg"
-heroAlt: "빛나는 성채와 하늘빛 화살 광선이 교차하는 판타지 일러스트"
+heroImage: "/images/covers/post-loa-tracer.jpg"
+heroAlt: "로스트아크 신규 클래스 트레이서 공식 아트워크 보정 커버"
 larimarNote: "로스트아크 2부는 장비·성장 구조 자체가 바뀐 대형 전환점이에요. 접속하자마자 연장된 스페셜 쿠폰 3종부터 입력하고, 아크 부스터 적용 캐릭터를 신중하게 고르는 게 핵심입니다!"
 officialSourceName: "로스트아크 공식 홈페이지 (업데이트 & 이벤트)"
 officialSourceUrl: "https://lostark.game.onstove.com"
