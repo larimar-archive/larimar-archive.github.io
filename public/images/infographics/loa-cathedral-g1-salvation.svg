@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 370" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="960" y2="370" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b1224" />
+      <stop offset="100%" stop-color="#19213c" />
+    </linearGradient>
+    <marker id="arrG2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#34d399" />
+    </marker>
+    <marker id="arrB2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#38bdf8" />
+    </marker>
+  </defs>
+  <rect width="960" height="370" rx="18" fill="url(#bg2)" />
+  <rect x="14" y="14" width="932" height="342" rx="14" stroke="#fbbf24" stroke-opacity="0.38" stroke-width="1.5" />
+  <g font-family="Pretendard, Malgun Gothic, sans-serif">
+    <text x="38" y="48" fill="#fcd34d" font-size="13.5" font-weight="800">TACTICAL DIAGRAM 02 · 1관문 대주교, 아르세노스 (100줄 구원의 시간 &amp; 60줄 빛의 심판)</text>
+    <text x="38" y="78" fill="#ffffff" font-size="22" font-weight="800">100줄 田자 색 맞추기·파동 대응 &amp; 60줄 양 끝 분신 2:2 분담 전술도</text>
+
+    <!-- Left Arena: 100 lines 田 Grid -->
+    <rect x="38" y="100" width="426" height="236" rx="14" fill="#0e1a30" stroke="#334155" />
+    <text x="56" y="126" fill="#fde047" font-size="14" font-weight="800">① 100줄 '구원의 시간' — 田자 1인 1칸 배치</text>
+    <!-- 2x2 田 grid -->
+    <rect x="78" y="148" width="76" height="72" rx="8" fill="#fbbf24" fill-opacity="0.22" stroke="#fbbf24" stroke-width="2" />
+    <text x="116" y="176" text-anchor="middle" fill="#fde047" font-size="12" font-weight="800">금빛 칸</text>
+    <circle cx="116" cy="198" r="11" fill="#fbbf24" />
+    <text x="116" y="202" text-anchor="middle" fill="#451a03" font-size="10.5" font-weight="800">금1</text>
+
+    <rect x="160" y="148" width="76" height="72" rx="8" fill="#e2e8f0" fill-opacity="0.18" stroke="#e2e8f0" stroke-width="2" />
+    <text x="198" y="176" text-anchor="middle" fill="#f8fafc" font-size="12" font-weight="800">흰빛 칸</text>
+    <circle cx="198" cy="198" r="11" fill="#f8fafc" />
+    <text x="198" y="202" text-anchor="middle" fill="#0f172a" font-size="10.5" font-weight="800">흰1</text>
+
+    <rect x="78" y="226" width="76" height="72" rx="8" fill="#e2e8f0" fill-opacity="0.18" stroke="#e2e8f0" stroke-width="2" />
+    <text x="116" y="254" text-anchor="middle" fill="#f8fafc" font-size="12" font-weight="800">흰빛 칸</text>
+    <circle cx="116" cy="276" r="11" fill="#f8fafc" />
+    <text x="116" y="280" text-anchor="middle" fill="#0f172a" font-size="10.5" font-weight="800">흰2</text>
+
+    <rect x="160" y="226" width="76" height="72" rx="8" fill="#fbbf24" fill-opacity="0.22" stroke="#fbbf24" stroke-width="2" />
+    <text x="198" y="254" text-anchor="middle" fill="#fde047" font-size="12" font-weight="800">금빛 칸</text>
+    <circle cx="198" cy="276" r="11" fill="#fbbf24" />
+    <text x="198" y="280" text-anchor="middle" fill="#451a03" font-size="10.5" font-weight="800">금2</text>
+
+    <!-- Center boss badge -->
+    <circle cx="157" cy="223" r="16" fill="#dc2626" stroke="#fca5a5" stroke-width="2" />
+    <text x="157" y="227" text-anchor="middle" fill="#fff" font-size="10.5" font-weight="800">보스</text>
+
+    <!-- Legend -->
+    <text x="256" y="162" fill="#fde047" font-size="13" font-weight="800">• 보스 금빛 파동 → 저가(G)</text>
+    <text x="256" y="186" fill="#f8fafc" font-size="13" font-weight="800">• 보스 흰빛 파동 → 스페이스</text>
+    <text x="256" y="214" fill="#86efac" font-size="12.5" font-weight="700">★ 성공 시 '기회 포착' 버프 획득</text>
+    <text x="256" y="236" fill="#dbeafe" font-size="12.5">  보호막 대미지 대폭 증가 → 극딜!</text>
+    <text x="256" y="264" fill="#fca5a5" font-size="12.5" font-weight="700">⚠ 다른 색/2명 겹치면 즉시 감금</text>
+    <text x="256" y="288" fill="#fecaca" font-size="12.5" font-weight="700">⚠ 5회 내 미파괴 = 시정 불가 전멸</text>
+
+    <!-- Right Arena: 60 lines Clones 2:2 -->
+    <rect x="496" y="100" width="426" height="236" rx="14" fill="#0e1a30" stroke="#334155" />
+    <text x="514" y="126" fill="#34d399" font-size="14" font-weight="800">② 60줄 '빛의 심판' — 양 끝 분신 2:2 분담</text>
+    <circle cx="622" cy="226" r="82" fill="#091426" stroke="#475569" stroke-width="1.5" />
+    <!-- Center red danger line (already exploded -> safe inside) -->
+    <rect x="556" y="210" width="132" height="32" rx="6" fill="#ef4444" fill-opacity="0.22" stroke="#f87171" stroke-dasharray="4 3" stroke-width="1.5" />
+    <text x="622" y="230" text-anchor="middle" fill="#fecaca" font-size="10.5" font-weight="700">장판 폭발 후 진입</text>
+    <!-- Left Clone -->
+    <circle cx="562" cy="226" r="15" fill="#7c3aed" stroke="#c4b5fd" stroke-width="2" />
+    <text x="562" y="230" text-anchor="middle" fill="#fff" font-size="10" font-weight="800">분신A</text>
+    <!-- Right Clone -->
+    <circle cx="682" cy="226" r="15" fill="#7c3aed" stroke="#c4b5fd" stroke-width="2" />
+    <text x="682" y="230" text-anchor="middle" fill="#fff" font-size="10" font-weight="800">분신B</text>
+    <!-- 2:2 Party -->
+    <circle cx="586" cy="184" r="9" fill="#38bdf8" />
+    <circle cx="604" cy="184" r="9" fill="#38bdf8" />
+    <path d="M590 194 L574 210" stroke="#38bdf8" stroke-width="2.2" marker-end="url(#arrB2)" />
+    <circle cx="640" cy="268" r="9" fill="#10b981" />
+    <circle cx="658" cy="268" r="9" fill="#10b981" />
+    <path d="M654 258 L670 242" stroke="#34d399" stroke-width="2.2" marker-end="url(#arrG2)" />
+    <!-- Legend -->
+    <rect x="720" y="146" width="188" height="32" rx="8" fill="#163529" stroke="#34d399" />
+    <text x="732" y="167" fill="#86efac" font-size="12.5" font-weight="800">① 첫 내려찍기 저가(G) → 진입</text>
+    <text x="722" y="200" fill="#7dd3fc" font-size="13" font-weight="800">• 양손 망치 → 카운터 적중!</text>
+    <text x="722" y="226" fill="#fde047" font-size="13" font-weight="800">• 한손 망치 → 저스트 가드(G)</text>
+    <text x="722" y="254" fill="#dbeafe" font-size="12.5">• 출발 전 1·2 좌 / 3·4 우 합의</text>
+    <text x="722" y="278" fill="#cbd5e1" font-size="12.5">• 약 1분 주기로 분신 재등장</text>
+    <text x="722" y="302" fill="#fca5a5" font-size="12">⚠ 한쪽으로 4명 몰리지 않도록 주의</text>
+  </g>
+</svg>

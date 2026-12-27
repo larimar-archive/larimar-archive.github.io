@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 660" fill="none">
+  <defs>
+    <linearGradient id="bg2m" x1="0" y1="0" x2="420" y2="660" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b1224" />
+      <stop offset="100%" stop-color="#19213c" />
+    </linearGradient>
+    <marker id="arrG2m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#34d399" />
+    </marker>
+    <marker id="arrB2m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#38bdf8" />
+    </marker>
+  </defs>
+  <rect width="420" height="660" rx="18" fill="url(#bg2m)" />
+  <rect x="10" y="10" width="400" height="640" rx="14" stroke="#fbbf24" stroke-opacity="0.38" stroke-width="1.5" />
+  <g font-family="Pretendard, Malgun Gothic, sans-serif">
+    <text x="24" y="40" fill="#fcd34d" font-size="13.5" font-weight="800">TACTICAL 02 · 1관문 (100줄 &amp; 60줄)</text>
+    <text x="24" y="70" fill="#ffffff" font-size="20" font-weight="800">田자 색 맞추기 &amp; 양 끝 분신 2:2</text>
+
+    <!-- Top Block: 100 lines -->
+    <rect x="24" y="90" width="372" height="266" rx="14" fill="#0e1a30" stroke="#fbbf24" stroke-width="1.5" />
+    <text x="40" y="118" fill="#fde047" font-size="15.5" font-weight="800">① 100줄 '구원의 시간' — 田 1인 1칸</text>
+    <rect x="44" y="138" width="60" height="54" rx="8" fill="#fbbf24" fill-opacity="0.24" stroke="#fbbf24" stroke-width="1.8" />
+    <text x="74" y="170" text-anchor="middle" fill="#fde047" font-size="13" font-weight="800">금1</text>
+    <rect x="110" y="138" width="60" height="54" rx="8" fill="#e2e8f0" fill-opacity="0.18" stroke="#e2e8f0" stroke-width="1.8" />
+    <text x="140" y="170" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="800">흰1</text>
+    <rect x="44" y="198" width="60" height="54" rx="8" fill="#e2e8f0" fill-opacity="0.18" stroke="#e2e8f0" stroke-width="1.8" />
+    <text x="74" y="230" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="800">흰2</text>
+    <rect x="110" y="198" width="60" height="54" rx="8" fill="#fbbf24" fill-opacity="0.24" stroke="#fbbf24" stroke-width="1.8" />
+    <text x="140" y="230" text-anchor="middle" fill="#fde047" font-size="13" font-weight="800">금2</text>
+    <circle cx="107" cy="195" r="14" fill="#dc2626" stroke="#fca5a5" stroke-width="2" />
+    <text x="107" y="199" text-anchor="middle" fill="#fff" font-size="9.5" font-weight="800">보스</text>
+
+    <text x="188" y="158" fill="#fde047" font-size="14.5" font-weight="800">• 금빛 파동 → 저가(G)</text>
+    <text x="188" y="186" fill="#f8fafc" font-size="14.5" font-weight="800">• 흰빛 파동 → 스페이스</text>
+    <text x="188" y="214" fill="#86efac" font-size="14" font-weight="700">★ 성공 = 보호막 극딜!</text>
+    <text x="188" y="240" fill="#cbd5e1" font-size="13.5">  ('기회 포착' 버프 획득)</text>
+    <text x="40" y="294" fill="#fca5a5" font-size="14.5" font-weight="800">⚠ 5회 내 보호막 미파괴 = 시정 불가 전멸!</text>
+    <text x="40" y="324" fill="#fed7aa" font-size="14">• 다른 색·2명 겹치면 즉시 감금 주의</text>
+
+    <!-- Bottom Block: 60 lines -->
+    <rect x="24" y="372" width="372" height="260" rx="14" fill="#0e1a30" stroke="#34d399" stroke-width="1.5" />
+    <text x="40" y="400" fill="#34d399" font-size="15.5" font-weight="800">② 60줄 '빛의 심판' — 분신 2:2</text>
+    <circle cx="110" cy="492" r="60" fill="#091426" stroke="#475569" stroke-width="1.5" />
+    <rect x="64" y="480" width="92" height="24" rx="5" fill="#ef4444" fill-opacity="0.22" stroke="#f87171" stroke-dasharray="3 2" />
+    <circle cx="68" cy="492" r="13" fill="#7c3aed" stroke="#c4b5fd" stroke-width="2" />
+    <text x="68" y="496" text-anchor="middle" fill="#fff" font-size="9.5" font-weight="800">좌</text>
+    <circle cx="152" cy="492" r="13" fill="#7c3aed" stroke="#c4b5fd" stroke-width="2" />
+    <text x="152" y="496" text-anchor="middle" fill="#fff" font-size="9.5" font-weight="800">우</text>
+    <circle cx="90" cy="456" r="8" fill="#38bdf8" />
+    <path d="M86 464 L76 478" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrB2m)" />
+    <circle cx="130" cy="528" r="8" fill="#10b981" />
+    <path d="M134 520 L144 506" stroke="#34d399" stroke-width="2" marker-end="url(#arrG2m)" />
+
+    <text x="188" y="446" fill="#86efac" font-size="14.5" font-weight="800">① 내려찍기 저가(G)</text>
+    <text x="188" y="474" fill="#7dd3fc" font-size="15" font-weight="800">• 양손 망치 → 카운터!</text>
+    <text x="188" y="502" fill="#fde047" font-size="15" font-weight="800">• 한손 망치 → 저가(G)</text>
+    <text x="188" y="530" fill="#e2e8f0" font-size="14">• 1분마다 재등장 주의</text>
+    <text x="40" y="592" fill="#a5f3fc" font-size="14.5" font-weight="700">★ 출발 전 1·2 좌측 / 3·4 우측 2:2 합의</text>
+  </g>
+</svg>

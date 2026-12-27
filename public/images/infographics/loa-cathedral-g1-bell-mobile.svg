@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 660" fill="none">
+  <defs>
+    <linearGradient id="bg1m" x1="0" y1="0" x2="420" y2="660" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#081324" />
+      <stop offset="100%" stop-color="#14223d" />
+    </linearGradient>
+    <marker id="arrRm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#f87171" />
+    </marker>
+    <marker id="arrGm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#34d399" />
+    </marker>
+  </defs>
+  <rect width="420" height="660" rx="18" fill="url(#bg1m)" />
+  <rect x="10" y="10" width="400" height="640" rx="14" stroke="#38bdf8" stroke-opacity="0.38" stroke-width="1.5" />
+  <g font-family="Pretendard, Malgun Gothic, sans-serif">
+    <text x="24" y="40" fill="#7dd3fc" font-size="13.5" font-weight="800">TACTICAL 01 · 1관문 (180줄 &amp; 160줄)</text>
+    <text x="24" y="70" fill="#ffffff" font-size="20" font-weight="800">큰 종 돌진 유도 &amp; 구체 저스트 가드</text>
+
+    <!-- Top Block: 180 lines -->
+    <rect x="24" y="90" width="372" height="260" rx="14" fill="#0d1b30" stroke="#fbbf24" stroke-width="1.5" />
+    <text x="40" y="118" fill="#fde047" font-size="15.5" font-weight="800">① 180줄 '심판' — 큰 종 뒤편 유인</text>
+    <circle cx="116" cy="204" r="64" fill="#091426" stroke="#475569" stroke-width="1.5" />
+    <circle cx="72" cy="204" r="14" fill="#dc2626" stroke="#fca5a5" stroke-width="2" />
+    <text x="72" y="208" text-anchor="middle" fill="#fff" font-size="10.5" font-weight="800">보스</text>
+    <circle cx="122" cy="204" r="16" fill="#fbbf24" fill-opacity="0.28" stroke="#fbbf24" stroke-width="2.2" />
+    <text x="122" y="208" text-anchor="middle" fill="#fef08a" font-size="10.5" font-weight="800">큰종</text>
+    <path d="M88 204 L103 204" stroke="#f87171" stroke-width="2.5" marker-end="url(#arrRm)" />
+    <circle cx="160" cy="204" r="11" fill="#10b981" stroke="#a7f3d0" stroke-width="2" />
+    <text x="160" y="208" text-anchor="middle" fill="#052e16" font-size="9.5" font-weight="800">주시</text>
+    <circle cx="90" cy="166" r="10" fill="#ef4444" fill-opacity="0.38" stroke="#f87171" stroke-width="1.5" />
+    <circle cx="94" cy="242" r="10" fill="#ef4444" fill-opacity="0.38" stroke="#f87171" stroke-width="1.5" />
+
+    <text x="196" y="156" fill="#86efac" font-size="14.5" font-weight="800">★ 충돌 = 그로기 극딜!</text>
+    <text x="196" y="182" fill="#e2e8f0" font-size="14">• 작은 종 피격 시 기절</text>
+    <text x="196" y="206" fill="#e2e8f0" font-size="14">• 큰 종 정반대에 서기</text>
+    <text x="196" y="232" fill="#fde68a" font-size="14" font-weight="700">• 2차 파동 스페이스 회피</text>
+    <text x="40" y="294" fill="#fca5a5" font-size="14" font-weight="700">⚠ 실패 폭발 시: 시정·초각성기 생존</text>
+    <text x="40" y="320" fill="#cbd5e1" font-size="14">• 기절 시 성부 정화 / 단죄 3스택 외곽 빼기</text>
+
+    <!-- Bottom Block: 160 lines -->
+    <rect x="24" y="366" width="372" height="266" rx="14" fill="#0d1b30" stroke="#38bdf8" stroke-width="1.5" />
+    <text x="40" y="394" fill="#38bdf8" font-size="15.5" font-weight="800">② 160줄 '신의 의지' — 40초 게이지</text>
+    <circle cx="116" cy="482" r="64" fill="#091426" stroke="#475569" stroke-width="1.5" />
+    <circle cx="116" cy="482" r="15" fill="#dc2626" stroke="#fbbf24" stroke-width="2" />
+    <text x="116" y="486" text-anchor="middle" fill="#fff" font-size="10" font-weight="800">종</text>
+    <circle cx="116" cy="436" r="13" fill="#ef4444" fill-opacity="0.38" stroke="#f87171" stroke-width="2" />
+    <circle cx="76" cy="506" r="13" fill="#ef4444" fill-opacity="0.38" stroke="#f87171" stroke-width="2" />
+    <circle cx="156" cy="458" r="8" fill="#fbbf24" fill-opacity="0.3" stroke="#fbbf24" />
+    <circle cx="156" cy="506" r="8" fill="#fbbf24" fill-opacity="0.3" stroke="#fbbf24" />
+    <circle cx="116" cy="528" r="8" fill="#fbbf24" fill-opacity="0.3" stroke="#fbbf24" />
+    <circle cx="76" cy="458" r="8" fill="#fbbf24" fill-opacity="0.3" stroke="#fbbf24" />
+    <circle cx="146" cy="482" r="10" fill="#10b981" stroke="#a7f3d0" stroke-width="2" />
+    <path d="M132 482 L136 482" stroke="#34d399" stroke-width="2.5" marker-end="url(#arrGm)" />
+
+    <text x="196" y="432" fill="#fde047" font-size="14.5" font-weight="800">① 종 울릴 때 저가(G)</text>
+    <text x="196" y="460" fill="#fca5a5" font-size="14" font-weight="700">• 큰 구체 1개: 저가 1회 더</text>
+    <text x="196" y="486" fill="#86efac" font-size="14" font-weight="700">• 큰 구체 2개: 빈칸 이동</text>
+    <text x="196" y="512" fill="#e2e8f0" font-size="14">• 폭발 빠르니 즉시 이동</text>
+    <text x="40" y="576" fill="#fde68a" font-size="15" font-weight="800">★ 40초 안에 분노 게이지 전부 삭감!</text>
+    <text x="40" y="604" fill="#cbd5e1" font-size="14">• 큰 스킬·아드로핀 아끼지 말고 화력 집중</text>
+  </g>
+</svg>
