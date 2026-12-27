@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" fill="none">
+  <defs>
+    <linearGradient id="rz2" x1="0" y1="0" x2="960" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#190d1f" />
+      <stop offset="100%" stop-color="#2a1228" />
+    </linearGradient>
+    <marker id="aGrn2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#34d399" />
+    </marker>
+  </defs>
+  <rect width="960" height="360" rx="18" fill="url(#rz2)" />
+  <rect x="14" y="14" width="932" height="332" rx="14" stroke="#f87171" stroke-opacity="0.42" stroke-width="1.5" />
+  <g font-family="Pretendard, Malgun Gothic, sans-serif">
+    <text x="36" y="46" fill="#fca5a5" font-size="13" font-weight="800">ZONE 02 TACTICAL MAP · 환영의 닻 (루피나 구역)</text>
+    <text x="36" y="76" fill="#ffffff" font-size="22" font-weight="800">1구간(조각 3개 컷) → 2보스(합동) → 최종(루피나 흰/빨간 글씨) 전술도</text>
+
+    <!-- Panel 1: Greed Shards -->
+    <rect x="36" y="98" width="286" height="228" rx="14" fill="#23122a" stroke="#facc15" stroke-opacity="0.5" />
+    <text x="52" y="124" fill="#fef08a" font-size="14" font-weight="800">① 1번 구간 · 해초 &amp; 탐욕의 조각</text>
+    <rect x="52" y="138" width="254" height="118" rx="10" fill="#14091b" stroke="#475569" />
+    <circle cx="96" cy="196" r="18" fill="#10b981" fill-opacity="0.35" stroke="#34d399" stroke-width="2" />
+    <text x="96" y="201" text-anchor="middle" fill="#a7f3d0" font-size="12" font-weight="800">1개</text>
+    <circle cx="144" cy="196" r="18" fill="#10b981" fill-opacity="0.35" stroke="#34d399" stroke-width="2" />
+    <text x="144" y="201" text-anchor="middle" fill="#a7f3d0" font-size="12" font-weight="800">2개</text>
+    <circle cx="192" cy="196" r="18" fill="#facc15" fill-opacity="0.4" stroke="#fde047" stroke-width="2.5" />
+    <text x="192" y="201" text-anchor="middle" fill="#fef08a" font-size="12" font-weight="800">3개✔</text>
+    <circle cx="254" cy="196" r="22" fill="#dc2626" fill-opacity="0.55" stroke="#f87171" stroke-width="2.5" />
+    <text x="254" y="193" text-anchor="middle" fill="#fff" font-size="11" font-weight="800">4개 ✕</text>
+    <text x="254" y="207" text-anchor="middle" fill="#fecaca" font-size="10" font-weight="800">즉시 기절</text>
+    <text x="52" y="280" fill="#e2f2ff" font-size="13">• 변이된 마법 해초 최우선 점사</text>
+    <text x="52" y="304" fill="#fef08a" font-size="13" font-weight="800">★ 탐욕 조각 최대 3개 (공격력 버프)</text>
+
+    <!-- Panel 2: 2nd Boss Stack -->
+    <rect x="337" y="98" width="286" height="228" rx="14" fill="#23122a" stroke="#f87171" stroke-opacity="0.5" />
+    <text x="353" y="124" fill="#fca5a5" font-size="14" font-weight="800">② 2번 보스 · 합동 대응</text>
+    <rect x="353" y="138" width="254" height="118" rx="10" fill="#14091b" stroke="#475569" />
+    <circle cx="480" cy="196" r="42" fill="#38bdf8" fill-opacity="0.2" stroke="#38bdf8" stroke-width="2.5" stroke-dasharray="5 3" />
+    <circle cx="468" cy="186" r="9" fill="#34d399" />
+    <circle cx="492" cy="186" r="9" fill="#34d399" />
+    <circle cx="468" cy="208" r="9" fill="#34d399" />
+    <circle cx="492" cy="208" r="9" fill="#34d399" />
+    <path d="M404 196 L434 196" stroke="#34d399" stroke-width="2.5" marker-end="url(#aGrn2)" />
+    <path d="M556 196 L526 196" stroke="#34d399" stroke-width="2.5" marker-end="url(#aGrn2)" />
+    <text x="480" y="246" text-anchor="middle" fill="#7dd3fc" font-size="11.5" font-weight="800">파티원 4인 집합 (피해 분산!)</text>
+    <text x="353" y="280" fill="#e2f2ff" font-size="13">• 합동 패턴 시 빠르게 한 점으로 뭉치기</text>
+    <text x="353" y="304" fill="#a7f3d0" font-size="13" font-weight="700">• 일반 바닥 장판만 피하며 딜 집중</text>
+
+    <!-- Panel 3: Final Boss Lupina -->
+    <rect x="638" y="98" width="286" height="228" rx="14" fill="#2c1226" stroke="#ef4444" stroke-width="1.8" />
+    <text x="654" y="124" fill="#fecaca" font-size="14" font-weight="800">③ 최종 보스 · 루피나 (진실 vs 거짓)</text>
+    <rect x="654" y="138" width="254" height="54" rx="10" fill="#0f293a" stroke="#e2e8f0" stroke-width="1.5" />
+    <text x="670" y="160" fill="#ffffff" font-size="13.5" font-weight="800">흰색 글씨 = 진실 ✔</text>
+    <text x="670" y="180" fill="#bae6fd" font-size="12.5">화면에 나온 안내 그대로 실행하기</text>
+
+    <rect x="654" y="202" width="254" height="54" rx="10" fill="#450a0a" stroke="#f87171" stroke-width="2" />
+    <text x="670" y="224" fill="#fca5a5" font-size="13.5" font-weight="800">빨간 글씨 = 거짓말 ✕ (함정!)</text>
+    <text x="670" y="244" fill="#fecaca" font-size="12.5">"몸으로 막아라" 무시하고 보스 딜!</text>
+
+    <text x="654" y="280" fill="#e2f2ff" font-size="13">• 빨간 지시 따르면 즉시 기절 페널티</text>
+    <text x="654" y="304" fill="#fde68a" font-size="13" font-weight="700">• 그림자 탄막은 끝날 때까지 계속 회피</text>
+  </g>
+</svg>

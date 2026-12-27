@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="960" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06162b" />
+      <stop offset="100%" stop-color="#0f2847" />
+    </linearGradient>
+    <marker id="arrB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#38bdf8" />
+    </marker>
+  </defs>
+  <rect width="960" height="360" rx="18" fill="url(#bg2)" />
+  <rect x="14" y="14" width="932" height="332" rx="14" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.5" />
+  <g font-family="Pretendard, Malgun Gothic, sans-serif">
+    <text x="38" y="48" fill="#7dd3fc" font-size="13" font-weight="800">TACTICAL DIAGRAM 02 · 대형 패링 기믹 〈천지를 베어 가르는 왕의 기세〉</text>
+    <text x="38" y="78" fill="#ffffff" font-size="22" font-weight="800">전체 붉은 장판 속 '내 진한 파란 원' 찾기 &amp; 패링 타이밍</text>
+
+    <!-- Arena Map -->
+    <circle cx="240" cy="218" r="106" fill="#7f1d1d" fill-opacity="0.45" stroke="#f87171" stroke-width="2.5" />
+    <text x="240" y="136" text-anchor="middle" fill="#fecaca" font-size="12" font-weight="800">맵 전체 붉은 즉사급 장판</text>
+    <!-- Boss -->
+    <circle cx="240" cy="218" r="18" fill="#dc2626" stroke="#fff" stroke-width="2" />
+    <text x="240" y="223" text-anchor="middle" fill="#fff" font-size="11" font-weight="800">보스</text>
+    <!-- Pale blue circles (other players - DO NOT ENTER) -->
+    <circle cx="176" cy="178" r="22" fill="#93c5fd" fill-opacity="0.2" stroke="#93c5fd" stroke-dasharray="4 3" stroke-width="1.5" />
+    <text x="176" y="182" text-anchor="middle" fill="#bfdbfe" font-size="10.5" font-weight="700">연한 원 ✕</text>
+    <circle cx="304" cy="182" r="22" fill="#93c5fd" fill-opacity="0.2" stroke="#93c5fd" stroke-dasharray="4 3" stroke-width="1.5" />
+    <text x="304" y="186" text-anchor="middle" fill="#bfdbfe" font-size="10.5" font-weight="700">연한 원 ✕</text>
+    <circle cx="182" cy="272" r="22" fill="#93c5fd" fill-opacity="0.2" stroke="#93c5fd" stroke-dasharray="4 3" stroke-width="1.5" />
+    <text x="182" y="276" text-anchor="middle" fill="#bfdbfe" font-size="10.5" font-weight="700">연한 원 ✕</text>
+    <!-- Deep blue circle (MY circle - ENTER!) -->
+    <circle cx="296" cy="264" r="28" fill="#0284c7" fill-opacity="0.72" stroke="#38bdf8" stroke-width="3" />
+    <text x="296" y="261" text-anchor="middle" fill="#ffffff" font-size="11.5" font-weight="800">진한 원</text>
+    <text x="296" y="276" text-anchor="middle" fill="#a7f3d0" font-size="10.5" font-weight="800">내 자리 ✔</text>
+    <!-- Player arrow -->
+    <circle cx="256" cy="296" r="10" fill="#34d399" />
+    <text x="256" y="300" text-anchor="middle" fill="#052e16" font-size="9.5" font-weight="800">나</text>
+    <path d="M265 289 L276 280" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#arrB)" />
+
+    <!-- Right Steps -->
+    <rect x="408" y="106" width="512" height="64" rx="12" fill="#0d2545" stroke="#38bdf8" stroke-opacity="0.45" />
+    <text x="428" y="132" fill="#7dd3fc" font-size="14" font-weight="800">STEP 1 · 전조 대사 확인</text>
+    <text x="428" y="156" fill="#e2f2ff" font-size="14">"강한 투지가 느껴진다" 대사와 함께 맵 전체 붉은 장판 + 파란 원 4개 생성</text>
+
+    <rect x="408" y="182" width="512" height="64" rx="12" fill="#0d2545" stroke="#38bdf8" stroke-opacity="0.7" />
+    <text x="428" y="208" fill="#38bdf8" font-size="14" font-weight="800">STEP 2 · 진한 파란 원(내 전용)으로 즉시 이동</text>
+    <text x="428" y="232" fill="#ffffff" font-size="14">남의 연한 파란 원에 들어가면 실패! 색이 가장 진한 내 원 안에 자리 잡기</text>
+
+    <rect x="408" y="258" width="512" height="68" rx="12" fill="#0c2e38" stroke="#34d399" stroke-opacity="0.7" />
+    <text x="428" y="284" fill="#6ee7b7" font-size="14" font-weight="800">STEP 3 · 패링 성공 보상 (핵심 이득!)</text>
+    <text x="428" y="308" fill="#ecfdf5" font-size="14">즉사급 피해 완벽 방어 + 보스 브레이크 게이지 약 30% 감소 + 이속 버프!</text>
+  </g>
+</svg>

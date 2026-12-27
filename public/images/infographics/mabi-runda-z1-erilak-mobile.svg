@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 680" fill="none">
+  <defs>
+    <linearGradient id="rz1m" x1="0" y1="0" x2="420" y2="680" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06162b" />
+      <stop offset="100%" stop-color="#0c2a4a" />
+    </linearGradient>
+    <marker id="aSkym" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#38bdf8" />
+    </marker>
+    <marker id="aGrnm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#34d399" />
+    </marker>
+    <marker id="aRedm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#f87171" />
+    </marker>
+  </defs>
+  <rect width="420" height="680" rx="18" fill="url(#rz1m)" />
+  <rect x="10" y="10" width="400" height="660" rx="14" stroke="#38bdf8" stroke-opacity="0.4" stroke-width="1.5" />
+  <g font-family="Pretendard, Malgun Gothic, sans-serif">
+    <text x="24" y="40" fill="#7dd3fc" font-size="12.5" font-weight="800">ZONE 01 · 해저에 버려진 신전 (에릴라크)</text>
+    <text x="24" y="68" fill="#ffffff" font-size="20" font-weight="800">1보스 · 2보스 · 최종 보스 전술도</text>
+
+    <!-- 1st Boss -->
+    <rect x="24" y="88" width="372" height="172" rx="14" fill="#0d2240" stroke="#38bdf8" stroke-opacity="0.55" />
+    <text x="40" y="114" fill="#7dd3fc" font-size="15" font-weight="800">① 1번 보스 · 골렘 (보라 룬 유인)</text>
+    <rect x="40" y="126" width="340" height="76" rx="10" fill="#081529" />
+    <circle cx="92" cy="164" r="19" fill="#64748b" stroke="#cbd5e1" stroke-width="2" />
+    <text x="92" y="168" text-anchor="middle" fill="#fff" font-size="11" font-weight="800">골렘</text>
+    <polygon points="274,142 296,164 274,186 252,164" fill="#9333ea" fill-opacity="0.72" stroke="#c084fc" stroke-width="2" />
+    <text x="274" y="168" text-anchor="middle" fill="#f3e8ff" font-size="10.5" font-weight="800">보라 룬</text>
+    <circle cx="332" cy="164" r="10" fill="#34d399" />
+    <text x="332" y="168" text-anchor="middle" fill="#052e16" font-size="10" font-weight="800">나</text>
+    <path d="M116 164 L242 164" stroke="#38bdf8" stroke-width="3" stroke-dasharray="6 4" marker-end="url(#aSkym)" />
+    <text x="40" y="226" fill="#e2f2ff" font-size="14">• 타겟 유저가 보라 룬 뒤로 유인 충돌</text>
+    <text x="40" y="248" fill="#a7f3d0" font-size="14" font-weight="700">• 룬 파괴 → 골렘 방어 약화 후 극딜!</text>
+
+    <!-- 2nd Boss -->
+    <rect x="24" y="274" width="372" height="172" rx="14" fill="#0d2240" stroke="#38bdf8" stroke-opacity="0.55" />
+    <text x="40" y="300" fill="#38bdf8" font-size="15" font-weight="800">② 2번 보스 · 방패 보스 (사슬 구체)</text>
+    <rect x="40" y="312" width="340" height="76" rx="10" fill="#081529" />
+    <circle cx="96" cy="350" r="15" fill="#f59e0b" stroke="#fde68a" stroke-width="2" />
+    <text x="96" y="354" text-anchor="middle" fill="#1c1917" font-size="10.5" font-weight="800">구체</text>
+    <circle cx="310" cy="350" r="24" fill="#1d4ed8" fill-opacity="0.58" stroke="#60a5fa" stroke-width="3" />
+    <text x="310" y="354" text-anchor="middle" fill="#fff" font-size="11" font-weight="800">방패보스</text>
+    <path d="M116 350 L276 350" stroke="#34d399" stroke-width="3.5" marker-end="url(#aGrnm)" />
+    <text x="196" y="338" text-anchor="middle" fill="#6ee7b7" font-size="12" font-weight="800">보스에게 끌고 충돌!</text>
+    <text x="40" y="412" fill="#e2f2ff" font-size="14">• 사슬 구체로 보스 방패 전부 파괴</text>
+    <text x="40" y="434" fill="#fef08a" font-size="14" font-weight="700">• 나머지 파티원은 사슬 경로 회피</text>
+
+    <!-- Final Boss -->
+    <rect x="24" y="460" width="372" height="194" rx="14" fill="#18223d" stroke="#f87171" stroke-opacity="0.75" />
+    <text x="40" y="486" fill="#fecaca" font-size="15" font-weight="800">③ 최종 보스 · 에릴라크 (문양 &amp; 석판)</text>
+    <rect x="40" y="498" width="340" height="84" rx="10" fill="#081529" />
+    <rect x="328" y="498" width="52" height="84" rx="8" fill="#7f1d1d" fill-opacity="0.5" />
+    <text x="354" y="544" text-anchor="middle" fill="#fecaca" font-size="12" font-weight="800">절벽</text>
+    <circle cx="96" cy="540" r="22" fill="#0284c7" fill-opacity="0.6" stroke="#38bdf8" stroke-width="2" />
+    <text x="96" y="544" text-anchor="middle" fill="#fff" font-size="11.5" font-weight="800">문양 ✔</text>
+    <rect x="194" y="520" width="46" height="40" rx="6" fill="#475569" stroke="#f87171" stroke-width="2" />
+    <text x="217" y="544" text-anchor="middle" fill="#fff" font-size="12" font-weight="800">석판</text>
+    <path d="M244 540 L318 540" stroke="#f87171" stroke-width="4" marker-end="url(#aRedm)" />
+    <text x="40" y="608" fill="#e2f2ff" font-size="14">1. 머리 위 룬 낙인 = 같은 바닥 문양 정화</text>
+    <text x="40" y="634" fill="#fecaca" font-size="14.5" font-weight="800">★ 2. 룬 석판 즉시 절벽 밖으로 밀기!</text>
+  </g>
+</svg>

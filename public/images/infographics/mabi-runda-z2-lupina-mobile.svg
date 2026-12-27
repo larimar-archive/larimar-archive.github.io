@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 660" fill="none">
+  <defs>
+    <linearGradient id="rz2m" x1="0" y1="0" x2="420" y2="660" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#190d1f" />
+      <stop offset="100%" stop-color="#2a1228" />
+    </linearGradient>
+  </defs>
+  <rect width="420" height="660" rx="18" fill="url(#rz2m)" />
+  <rect x="10" y="10" width="400" height="640" rx="14" stroke="#f87171" stroke-opacity="0.45" stroke-width="1.5" />
+  <g font-family="Pretendard, Malgun Gothic, sans-serif">
+    <text x="24" y="40" fill="#fca5a5" font-size="12.5" font-weight="800">ZONE 02 · 환영의 닻 (루피나)</text>
+    <text x="24" y="68" fill="#ffffff" font-size="20" font-weight="800">1구간 · 2보스 · 루피나 전술도</text>
+
+    <!-- 1st -->
+    <rect x="24" y="88" width="372" height="164" rx="14" fill="#23122a" stroke="#facc15" stroke-opacity="0.55" />
+    <text x="40" y="114" fill="#fef08a" font-size="15" font-weight="800">① 1구간 · 해초 점사 &amp; 조각 3개 컷</text>
+    <circle cx="80" cy="164" r="20" fill="#10b981" fill-opacity="0.35" stroke="#34d399" stroke-width="2" />
+    <text x="80" y="169" text-anchor="middle" fill="#a7f3d0" font-size="13" font-weight="800">1개</text>
+    <circle cx="144" cy="164" r="20" fill="#10b981" fill-opacity="0.35" stroke="#34d399" stroke-width="2" />
+    <text x="144" y="169" text-anchor="middle" fill="#a7f3d0" font-size="13" font-weight="800">2개</text>
+    <circle cx="208" cy="164" r="20" fill="#facc15" fill-opacity="0.42" stroke="#fde047" stroke-width="2.5" />
+    <text x="208" y="169" text-anchor="middle" fill="#fef08a" font-size="13" font-weight="800">3개✔</text>
+    <circle cx="296" cy="164" r="26" fill="#dc2626" fill-opacity="0.6" stroke="#f87171" stroke-width="2.5" />
+    <text x="296" y="161" text-anchor="middle" fill="#fff" font-size="12" font-weight="800">4개 ✕</text>
+    <text x="296" y="177" text-anchor="middle" fill="#fecaca" font-size="11" font-weight="800">기절!</text>
+    <text x="40" y="216" fill="#e2f2ff" font-size="14">• 마법 해초 먼저 처치 / 조각 최대 3개!</text>
+    <text x="40" y="238" fill="#fef08a" font-size="13.5" font-weight="700">• 4개째 먹으면 즉시 기절(스턴) 주의</text>
+
+    <!-- 2nd -->
+    <rect x="24" y="266" width="372" height="122" rx="14" fill="#23122a" stroke="#f87171" stroke-opacity="0.55" />
+    <text x="40" y="294" fill="#fca5a5" font-size="15" font-weight="800">② 2번 보스 · 합동 공격 집합</text>
+    <text x="40" y="324" fill="#7dd3fc" font-size="14.5" font-weight="800">✔ 합동 패턴 시 파티원 4명 한 점 집합</text>
+    <text x="40" y="350" fill="#e2f2ff" font-size="14">• 흩어지지 말고 피해 분산 대응 후 극딜</text>
+    <text x="40" y="374" fill="#cbd5e1" font-size="13.5">• 일반 바닥 장판은 직관적으로 회피</text>
+
+    <!-- 3rd -->
+    <rect x="24" y="402" width="372" height="232" rx="14" fill="#2c1226" stroke="#ef4444" stroke-width="1.8" />
+    <text x="40" y="430" fill="#fecaca" font-size="15" font-weight="800">③ 최종 보스 · 루피나 (글씨 색깔)</text>
+    <rect x="40" y="446" width="340" height="58" rx="10" fill="#0f293a" stroke="#e2e8f0" stroke-width="1.5" />
+    <text x="56" y="470" fill="#ffffff" font-size="14.5" font-weight="800">흰색 글씨 = 진실 ✔ (그대로 실행)</text>
+    <text x="56" y="492" fill="#bae6fd" font-size="13.5">안내된 지시에 맞춰 정상 대응</text>
+    <rect x="40" y="514" width="340" height="58" rx="10" fill="#450a0a" stroke="#f87171" stroke-width="2" />
+    <text x="56" y="538" fill="#fca5a5" font-size="14.5" font-weight="800">빨간 글씨 = 거짓말 ✕ (무시하고 딜!)</text>
+    <text x="56" y="560" fill="#fecaca" font-size="13.5">"몸으로 막아라" 믿고 막으면 즉시 기절!</text>
+    <text x="40" y="600" fill="#fde68a" font-size="14" font-weight="700">• 그림자 탄막: 끝날 때까지 회피 유지</text>
+    <text x="40" y="622" fill="#e2f2ff" font-size="13.5">• 각도가 바뀌며 연속 발사되니 방심 금지</text>
+  </g>
+</svg>

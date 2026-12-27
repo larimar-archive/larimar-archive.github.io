@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" fill="none">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="960" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071324" />
+      <stop offset="100%" stop-color="#131f38" />
+    </linearGradient>
+    <marker id="arrG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#34d399" />
+    </marker>
+    <marker id="arrY" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#fbbf24" />
+    </marker>
+  </defs>
+  <rect width="960" height="360" rx="18" fill="url(#bg1)" />
+  <rect x="14" y="14" width="932" height="332" rx="14" stroke="#f87171" stroke-opacity="0.35" stroke-width="1.5" />
+  <g font-family="Pretendard, Malgun Gothic, sans-serif">
+    <text x="38" y="48" fill="#fca5a5" font-size="13" font-weight="800">TACTICAL DIAGRAM 01 · 일반 위험 패턴 (광염·낙화 &amp; 줄불 태우기)</text>
+    <text x="38" y="78" fill="#ffffff" font-size="22" font-weight="800">후속 불장판 회피 &amp; 타겟 원형 장판 외곽 빼기 전술도</text>
+
+    <!-- Left Arena: Edge Line / Follow-up AoE -->
+    <rect x="38" y="102" width="424" height="224" rx="14" fill="#0d1b30" stroke="#334155" />
+    <text x="56" y="128" fill="#7dd3fc" font-size="14" font-weight="800">① 광염·낙화 (1타 직선 + 2타 후속 불장판)</text>
+    <circle cx="170" cy="224" r="82" fill="#091426" stroke="#475569" stroke-width="1.5" />
+    <!-- Red line + residual fire -->
+    <rect x="112" y="198" width="128" height="52" rx="8" fill="#ef4444" fill-opacity="0.32" stroke="#f87171" stroke-width="2" />
+    <text x="176" y="229" text-anchor="middle" fill="#fecaca" font-size="12" font-weight="800">1타 직선 + 잔류 화염</text>
+    <!-- Boss dot -->
+    <circle cx="118" cy="224" r="14" fill="#dc2626" stroke="#fca5a5" stroke-width="2" />
+    <text x="118" y="229" text-anchor="middle" fill="#fff" font-size="11" font-weight="800">보스</text>
+    <!-- Safe movement arrows -->
+    <circle cx="176" cy="166" r="10" fill="#10b981" />
+    <text x="176" y="170" text-anchor="middle" fill="#06281e" font-size="10" font-weight="800">나</text>
+    <path d="M176 202 L176 180" stroke="#34d399" stroke-width="2.5" marker-end="url(#arrG)" />
+    <text x="274" y="176" fill="#a7f3d0" font-size="13" font-weight="800">✔ 안전지대 (측면)</text>
+    <text x="274" y="198" fill="#dbeafe" font-size="12.5">• 1타 피한 뒤 바로</text>
+    <text x="274" y="216" fill="#dbeafe" font-size="12.5">  붙지 말고 1초 대기</text>
+    <text x="274" y="242" fill="#fecaca" font-size="12.5">• 바닥 검흔·화염 사라진</text>
+    <text x="274" y="260" fill="#fecaca" font-size="12.5">  것 확인 후 측면 딜!</text>
+
+    <!-- Right Arena: Targeted AoE spread -->
+    <rect x="498" y="102" width="424" height="224" rx="14" fill="#0d1b30" stroke="#334155" />
+    <text x="516" y="128" fill="#fbbf24" font-size="14" font-weight="800">② 파티원 지정 장판 / 줄불 태우기 (외곽 유도)</text>
+    <circle cx="630" cy="224" r="82" fill="#091426" stroke="#475569" stroke-width="1.5" />
+    <!-- Boss center -->
+    <circle cx="630" cy="224" r="15" fill="#dc2626" stroke="#fca5a5" stroke-width="2" />
+    <text x="630" y="229" text-anchor="middle" fill="#fff" font-size="11" font-weight="800">보스</text>
+    <!-- Other party safe -->
+    <circle cx="592" cy="242" r="9" fill="#38bdf8" />
+    <circle cx="604" cy="260" r="9" fill="#38bdf8" />
+    <circle cx="624" cy="268" r="9" fill="#38bdf8" />
+    <text x="580" y="286" fill="#7dd3fc" font-size="11" font-weight="700">파티원 딜 구역</text>
+    <!-- Target moving to edge -->
+    <circle cx="690" cy="176" r="24" fill="#ef4444" fill-opacity="0.34" stroke="#f87171" stroke-dasharray="4 3" stroke-width="2" />
+    <circle cx="690" cy="176" r="9" fill="#fbbf24" />
+    <path d="M648 208 L678 185" stroke="#fbbf24" stroke-width="2.5" marker-end="url(#arrY)" />
+    <text x="730" y="176" fill="#fde68a" font-size="13" font-weight="800">★ 타겟 = 외곽 구석!</text>
+    <text x="730" y="198" fill="#dbeafe" font-size="12.5">• 딜 잠시 멈추고</text>
+    <text x="730" y="216" fill="#dbeafe" font-size="12.5">  파티원 없는 외곽으로</text>
+    <text x="730" y="242" fill="#fecaca" font-size="12.5">• 중앙에 깔면 근딜</text>
+    <text x="730" y="260" fill="#fecaca" font-size="12.5">  전원 화상·폭사 위험!</text>
+  </g>
+</svg>
