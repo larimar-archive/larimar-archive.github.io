@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 460" width="960" height="460" role="img" aria-label="적월의 스카스 유령 검사 환영 검무 외곽 대피 및 거대 뱀 외곽 유인 전술도">
+  <defs>
+    <marker id="arrG3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34d399"/>
+    </marker>
+    <marker id="arrP3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c084fc"/>
+    </marker>
+    <marker id="arrSky3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+  </defs>
+
+  <rect width="960" height="460" rx="16" fill="#0b1120"/>
+  <rect x="2" y="2" width="956" height="456" rx="14" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <text x="28" y="36" fill="#7dd3fc" font-family="'Noto Sans KR', sans-serif" font-size="14" font-weight="800">TACTICAL DIAGRAM 03 · PHANTOM SWORD DANCE &amp; SERPENT KITING</text>
+  <text x="28" y="64" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="22" font-weight="900">전술도 ③ [환영 검무] 외곽 모서리 회피 &amp; [거대 뱀] 추적 외곽 카이팅</text>
+
+  <!-- Left: Phantom Sword Dance (# pattern + center slash) -->
+  <rect x="24" y="82" width="448" height="356" rx="14" fill="#111827" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="44" y="110" fill="#7dd3fc" font-family="'Noto Sans KR', sans-serif" font-size="16" font-weight="900">A. 유령 검사 개막기 [환영 검무] — # 칼날+중앙 마무리</text>
+
+  <!-- Square/Circle arena -->
+  <rect x="64" y="126" width="368" height="236" rx="14" fill="#1e1b2e" stroke="#64748b" stroke-width="1.5"/>
+
+  <!-- # 4-way red blade lines -->
+  <rect x="176" y="128" width="24" height="232" fill="#ef4444" fill-opacity="0.45"/>
+  <rect x="296" y="128" width="24" height="232" fill="#ef4444" fill-opacity="0.45"/>
+  <rect x="66" y="192" width="364" height="24" fill="#ef4444" fill-opacity="0.45"/>
+  <rect x="66" y="274" width="364" height="24" fill="#ef4444" fill-opacity="0.45"/>
+
+  <!-- Final Center Half-Radius Slash -->
+  <circle cx="248" cy="244" r="78" fill="#be123c" fill-opacity="0.45" stroke="#f43f5e" stroke-width="2.5" stroke-dasharray="6,4"/>
+  <text x="248" y="240" text-anchor="middle" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="13.5" font-weight="900">🔴 중앙 마무리 베기</text>
+  <text x="248" y="258" text-anchor="middle" fill="#fecdd3" font-family="'Noto Sans KR', sans-serif" font-size="11.5">칼날 피격 시 혼란 브레이크!</text>
+
+  <!-- Safe Outer Corners -->
+  <rect x="74" y="134" width="90" height="48" rx="8" fill="#10b981" fill-opacity="0.28" stroke="#34d399" stroke-width="2"/>
+  <text x="119" y="156" text-anchor="middle" fill="#a7f3d0" font-family="'Noto Sans KR', sans-serif" font-size="12" font-weight="900">🟢 외곽 안전</text>
+  <text x="119" y="172" text-anchor="middle" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="10.5">여기로 대피</text>
+
+  <rect x="332" y="308" width="90" height="46" rx="8" fill="#10b981" fill-opacity="0.28" stroke="#34d399" stroke-width="2"/>
+  <text x="377" y="329" text-anchor="middle" fill="#a7f3d0" font-family="'Noto Sans KR', sans-serif" font-size="12" font-weight="900">🟢 외곽 안전</text>
+  <text x="377" y="344" text-anchor="middle" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="10.5">모서리 대기</text>
+
+  <!-- Escape arrows -->
+  <path d="M188 188 L152 168" stroke="#34d399" stroke-width="3" marker-end="url(#arrG3)"/>
+  <path d="M312 292 L344 314" stroke="#34d399" stroke-width="3" marker-end="url(#arrG3)"/>
+
+  <rect x="42" y="376" width="412" height="46" rx="8" fill="#1e293b"/>
+  <text x="56" y="396" fill="#fde68a" font-family="'Noto Sans KR', sans-serif" font-size="12.5" font-weight="800">⭐ 핵심: 중앙 딜 욕심 버리고 맵 바깥쪽 모서리에서 회피!</text>
+  <text x="56" y="414" fill="#cbd5e1" font-family="'Noto Sans KR', sans-serif" font-size="12">연속 장판 위기 시 아껴둔 궁극기 무적 구간으로 생존 가능</text>
+
+  <!-- Right: Giant Snake Tracking Kiting -->
+  <rect x="488" y="82" width="448" height="356" rx="14" fill="#111827" stroke="#a855f7" stroke-width="1.5"/>
+  <text x="508" y="110" fill="#d8b4fe" font-family="'Noto Sans KR', sans-serif" font-size="16" font-weight="900">B. 거대 뱀 영혼 추적 — 외곽 카이팅 &amp; 본진 보호</text>
+
+  <!-- Arena Circle -->
+  <circle cx="712" cy="244" r="118" fill="#1e1b2e" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5,5"/>
+  <!-- Boss + 3 DPS safe in center -->
+  <circle cx="712" cy="244" r="30" fill="#7f1d1d" stroke="#f43f5e" stroke-width="2"/>
+  <text x="712" y="248" text-anchor="middle" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="12" font-weight="900">스카스</text>
+
+  <circle cx="670" cy="244" r="11" fill="#10b981" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="712" cy="286" r="11" fill="#10b981" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="754" cy="244" r="11" fill="#10b981" stroke="#ffffff" stroke-width="1.5"/>
+  <rect x="652" y="298" width="120" height="22" rx="11" fill="#064e3b" stroke="#34d399"/>
+  <text x="712" y="313" text-anchor="middle" fill="#a7f3d0" font-family="'Noto Sans KR', sans-serif" font-size="11" font-weight="800">🟢 본진 3인 안전 딜</text>
+
+  <!-- Target player kiting along outer rim -->
+  <circle cx="614" cy="184" r="14" fill="#38bdf8" stroke="#ffffff" stroke-width="2"/>
+  <text x="614" y="188" text-anchor="middle" fill="#0f172a" font-family="'Noto Sans KR', sans-serif" font-size="10.5" font-weight="900">타겟</text>
+  <!-- Snake chasing behind -->
+  <circle cx="576" cy="228" r="20" fill="#581c87" stroke="#c084fc" stroke-width="2.5"/>
+  <text x="576" y="232" text-anchor="middle" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="11.5" font-weight="900">거대뱀</text>
+  <path d="M590 212 L604 196" stroke="#c084fc" stroke-width="2.5" marker-end="url(#arrP3)"/>
+
+  <!-- Outer arc kiting arrow -->
+  <path d="M626 170 A 104 104 0 0 1 802 178" fill="none" stroke="#38bdf8" stroke-width="3.5" marker-end="url(#arrSky3)"/>
+  <text x="712" y="136" text-anchor="middle" fill="#7dd3fc" font-family="'Noto Sans KR', sans-serif" font-size="12.5" font-weight="900">➡️ 외곽 테두리 따라 반원 카이팅!</text>
+
+  <!-- Forbidden path through center -->
+  <path d="M626 196 L690 232" stroke="#ef4444" stroke-width="2.5" stroke-dasharray="4,4"/>
+  <text x="646" y="216" fill="#fda4af" font-family="'Noto Sans KR', sans-serif" font-size="11" font-weight="900">✖ 중앙 관통 금지</text>
+
+  <rect x="506" y="376" width="412" height="46" rx="8" fill="#1e293b"/>
+  <text x="520" y="396" fill="#d8b4fe" font-family="'Noto Sans KR', sans-serif" font-size="12.5" font-weight="800">⚠️ 거대 뱀은 주기적 타겟 변경 + 브레이크 유발!</text>
+  <text x="520" y="414" fill="#cbd5e1" font-family="'Noto Sans KR', sans-serif" font-size="12">타겟자는 본진 가로지르지 말고 외곽으로 유인 (캐스터 보호)</text>
+</svg>

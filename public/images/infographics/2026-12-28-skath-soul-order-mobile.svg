@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 670" width="420" height="670" role="img" aria-label="적월의 스카스 영혼 집결 추천 처리 순서 모바일 전술도">
+  <defs>
+    <marker id="mArrSky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="mArrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f43f5e"/>
+    </marker>
+  </defs>
+
+  <rect width="420" height="670" rx="16" fill="#0b1120"/>
+  <rect x="2" y="2" width="416" height="666" rx="14" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <text x="20" y="34" fill="#fde68a" font-family="'Noto Sans KR', sans-serif" font-size="13" font-weight="800">TACTICAL DIAGRAM 01</text>
+  <text x="20" y="60" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="19.5" font-weight="900">전술도 ① 영혼 집결 점사 순서</text>
+
+  <!-- Arena Box -->
+  <rect x="18" y="76" width="384" height="330" rx="14" fill="#111827" stroke="#475569" stroke-width="1.5"/>
+  <circle cx="210" cy="240" r="138" fill="#1e1b2e" stroke="#64748b" stroke-width="2" stroke-dasharray="6,6"/>
+  <circle cx="210" cy="240" r="42" fill="#7f1d1d" fill-opacity="0.75" stroke="#f43f5e" stroke-width="2.5"/>
+  <text x="210" y="237" text-anchor="middle" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="15" font-weight="900">스카스</text>
+  <text x="210" y="256" text-anchor="middle" fill="#fda4af" font-family="'Noto Sans KR', sans-serif" font-size="12" font-weight="700">영혼 흡수</text>
+
+  <!-- 1st Ogre -->
+  <circle cx="112" cy="144" r="34" fill="#78350f" stroke="#fbbf24" stroke-width="3"/>
+  <rect x="70" y="92" width="84" height="22" rx="11" fill="#fbbf24"/>
+  <text x="112" y="107" text-anchor="middle" fill="#0f172a" font-family="'Noto Sans KR', sans-serif" font-size="12" font-weight="900">★ 1순위</text>
+  <text x="112" y="142" text-anchor="middle" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="14" font-weight="800">철갑 오거</text>
+  <text x="112" y="159" text-anchor="middle" fill="#fde68a" font-family="'Noto Sans KR', sans-serif" font-size="11.5">전원 점사</text>
+  <path d="M138 170 L176 206" stroke="#f43f5e" stroke-width="2.5" stroke-dasharray="4,4" marker-end="url(#mArrRed)"/>
+
+  <!-- 2nd Ghost -->
+  <circle cx="308" cy="144" r="32" fill="#0c4a6e" stroke="#38bdf8" stroke-width="2.5"/>
+  <rect x="272" y="92" width="72" height="22" rx="11" fill="#38bdf8"/>
+  <text x="308" y="107" text-anchor="middle" fill="#0f172a" font-family="'Noto Sans KR', sans-serif" font-size="12" font-weight="900">2순위</text>
+  <text x="308" y="142" text-anchor="middle" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="14" font-weight="800">유령 검사</text>
+  <text x="308" y="159" text-anchor="middle" fill="#bae6fd" font-family="'Noto Sans KR', sans-serif" font-size="11.5">2차 집결</text>
+  <path d="M282 170 L244 206" stroke="#f43f5e" stroke-width="2.5" stroke-dasharray="4,4" marker-end="url(#mArrRed)"/>
+
+  <!-- 3rd Snake -->
+  <circle cx="210" cy="346" r="32" fill="#3b0764" stroke="#a855f7" stroke-width="2.5"/>
+  <text x="210" y="344" text-anchor="middle" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="14" font-weight="800">거대 뱀</text>
+  <text x="210" y="361" text-anchor="middle" fill="#e9d5ff" font-family="'Noto Sans KR', sans-serif" font-size="11.5">3순위(마지막)</text>
+  <path d="M210 312 L210 286" stroke="#f43f5e" stroke-width="2.5" stroke-dasharray="4,4" marker-end="url(#mArrRed)"/>
+
+  <!-- Party -->
+  <circle cx="52" cy="244" r="14" fill="#10b981" stroke="#ecfdf5" stroke-width="2"/>
+  <text x="52" y="249" text-anchor="middle" fill="#052e16" font-family="'Noto Sans KR', sans-serif" font-size="12" font-weight="900">4인</text>
+  <path d="M58 228 Q 70 194 86 174" fill="none" stroke="#38bdf8" stroke-width="3.5" marker-end="url(#mArrSky)"/>
+
+  <!-- Bottom Notes -->
+  <rect x="18" y="420" width="384" height="74" rx="10" fill="#4c0519" stroke="#f43f5e"/>
+  <text x="32" y="446" fill="#fda4af" font-family="'Noto Sans KR', sans-serif" font-size="15.5" font-weight="800">🔴 딜 분산 금지 (3영혼 흡수 = 전멸급)</text>
+  <text x="32" y="472" fill="#ffe4e6" font-family="'Noto Sans KR', sans-serif" font-size="14">1마리도 못 잡으면 3개 개막 패턴 연쇄 발동!</text>
+
+  <rect x="18" y="504" width="384" height="72" rx="10" fill="#1e293b" stroke="#fbbf24"/>
+  <text x="32" y="530" fill="#fbbf24" font-family="'Noto Sans KR', sans-serif" font-size="15.5" font-weight="800">⭐ 오거 → 검사 → 뱀 순서 핵심</text>
+  <text x="32" y="556" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="14">먼저 잡은 영혼 방해가 계속 누적됨 (오거 최우선)</text>
+
+  <rect x="18" y="586" width="384" height="68" rx="10" fill="#1e293b" stroke="#a855f7"/>
+  <text x="32" y="612" fill="#d8b4fe" font-family="'Noto Sans KR', sans-serif" font-size="15.5" font-weight="800">🟣 거대 뱀은 마지막에 자동 처리</text>
+  <text x="32" y="638" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="14">추적 브레이크·쥐 변이 방해를 최대한 뒤로 미룸</text>
+</svg>

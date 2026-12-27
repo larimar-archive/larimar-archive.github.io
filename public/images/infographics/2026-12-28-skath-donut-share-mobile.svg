@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 760" width="420" height="760" role="img" aria-label="적월의 스카스 일식 도넛 회피 및 황금 분담 대 보라 변이 모바일 전술도">
+  <defs>
+    <marker id="mArrG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34d399"/>
+    </marker>
+    <marker id="mArrY" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#fbbf24"/>
+    </marker>
+  </defs>
+
+  <rect width="420" height="760" rx="16" fill="#0b1120"/>
+  <rect x="2" y="2" width="416" height="756" rx="14" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <text x="20" y="34" fill="#fda4af" font-family="'Noto Sans KR', sans-serif" font-size="13" font-weight="800">TACTICAL DIAGRAM 02</text>
+  <text x="20" y="60" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="19" font-weight="900">전술도 ② 도넛 안전지대 &amp; 장판 색 구분</text>
+
+  <!-- Section A: Donut -->
+  <rect x="16" y="76" width="388" height="310" rx="14" fill="#111827" stroke="#f43f5e" stroke-width="1.5"/>
+  <text x="32" y="104" fill="#fda4af" font-family="'Noto Sans KR', sans-serif" font-size="16" font-weight="900">A. 일식 · 천체 정렬 (도넛 충격파)</text>
+
+  <circle cx="170" cy="222" r="76" fill="none" stroke="#ef4444" stroke-width="32" stroke-opacity="0.45"/>
+  <circle cx="170" cy="222" r="46" fill="#10b981" fill-opacity="0.24" stroke="#34d399" stroke-width="2.5"/>
+  <circle cx="170" cy="222" r="14" fill="#fbbf24" stroke="#ffffff" stroke-width="2"/>
+  <text x="170" y="226" text-anchor="middle" fill="#0f172a" font-family="'Noto Sans KR', sans-serif" font-size="11" font-weight="900">대상</text>
+  <text x="170" y="253" text-anchor="middle" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="12.5" font-weight="800">🟢 안쪽 안전</text>
+  <text x="170" y="150" text-anchor="middle" fill="#fecdd3" font-family="'Noto Sans KR', sans-serif" font-size="12.5" font-weight="900">🔴 고리: 브레이크 폭딜</text>
+
+  <circle cx="294" cy="198" r="13" fill="#38bdf8" stroke="#ffffff" stroke-width="2"/>
+  <text x="294" y="202" text-anchor="middle" fill="#0f172a" font-family="'Noto Sans KR', sans-serif" font-size="11" font-weight="900">P2</text>
+  <path d="M278 202 L222 214" stroke="#34d399" stroke-width="3" marker-end="url(#mArrG)"/>
+  <text x="334" y="184" text-anchor="middle" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="13" font-weight="800">확실히 안쪽</text>
+  <text x="334" y="246" text-anchor="middle" fill="#7dd3fc" font-family="'Noto Sans KR', sans-serif" font-size="13" font-weight="800">or 완전 외곽</text>
+
+  <rect x="30" y="324" width="360" height="48" rx="8" fill="#1e293b"/>
+  <text x="42" y="345" fill="#fde68a" font-family="'Noto Sans KR', sans-serif" font-size="13.5" font-weight="800">⚠️ 어정쩡하게 빠지면 고리 피격! 확실히 선택</text>
+  <text x="42" y="364" fill="#cbd5e1" font-family="'Noto Sans KR', sans-serif" font-size="12.5">5% 이하·광폭화 [천체 정렬]은 30초마다 전원 발동</text>
+
+  <!-- Section B: Gold Share -->
+  <rect x="16" y="400" width="388" height="164" rx="14" fill="#1e293b" stroke="#fbbf24" stroke-width="1.5"/>
+  <text x="32" y="430" fill="#fbbf24" font-family="'Noto Sans KR', sans-serif" font-size="16.5" font-weight="900">🟡 지면 파괴 (황금 장판) → 합류 분담!</text>
+  <text x="32" y="458" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="15" font-weight="700">• 함께하기: 파티원 전원 노란 원에 모여 함께 맞기</text>
+  <text x="32" y="484" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="14">• 대상자 혼자 빠지지 말고 본진과 즉시 합류</text>
+  <text x="32" y="510" fill="#7dd3fc" font-family="'Noto Sans KR', sans-serif" font-size="14" font-weight="700">• 혼자하기: 대미지 완화 + 이동으로 회피 가능</text>
+  <rect x="30" y="522" width="360" height="28" rx="6" fill="#451a03"/>
+  <text x="210" y="541" text-anchor="middle" fill="#fde68a" font-family="'Noto Sans KR', sans-serif" font-size="13.5" font-weight="800">오거 영혼 흡수 후 추가되는 핵심 협동 기믹</text>
+
+  <!-- Section C: Purple Rat -->
+  <rect x="16" y="578" width="388" height="166" rx="14" fill="#1e293b" stroke="#a855f7" stroke-width="1.5"/>
+  <text x="32" y="608" fill="#d8b4fe" font-family="'Noto Sans KR', sans-serif" font-size="16.5" font-weight="900">🟣 뒤틀린 폭풍 (보라 장판) → 즉시 산개!</text>
+  <text x="32" y="636" fill="#fda4af" font-family="'Noto Sans KR', sans-serif" font-size="15" font-weight="700">• 피격 시 15초간 [뒤틀린 쥐] 변이 (스킬 불가)</text>
+  <text x="32" y="662" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="14">• 황금 분담과 혼동해 뭉치지 말고 외곽 회피</text>
+  <rect x="30" y="680" width="360" height="48" rx="8" fill="#3b0764"/>
+  <text x="44" y="701" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="14" font-weight="800">★ 실전 해제 팁: 거대 뱀 타겟 상태라면</text>
+  <text x="44" y="720" fill="#e9d5ff" font-family="'Noto Sans KR', sans-serif" font-size="13.5">거대 뱀 영혼에게 피격 시 쥐 변이가 즉시 풀림!</text>
+</svg>
