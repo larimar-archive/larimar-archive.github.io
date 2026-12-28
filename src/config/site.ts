@@ -15,16 +15,16 @@ export const SITE = {
   title: '라리마 아카이브',
   englishTitle: 'Larimar Archive',
   description:
-    '라리마 아카이브의 사서 루카가 정리하는 마비노기 모바일 · 로스트아크 공식 패치노트 요약, 이벤트 체크리스트, 실전 공략 아카이브.',
+    '루카가 정리하는 마비노기 모바일 · 로스트아크 공식 패치노트 요약, 이벤트 체크리스트, 실전 공략 아카이브.',
   url: 'https://larimar-archive.github.io',
   lang: 'ko',
   locale: 'ko_KR',
   author: {
     name: '루카',
     englishName: 'Luka',
-    role: '수석 사서 (Head Librarian)',
+    role: '게임 가이드 에디터 (Guide Editor)',
     greeting:
-      '안녕하세요, 라리마 아카이브의 사서 루카예요. 길고 복잡한 게임 패치노트와 이벤트를 누구나 3분 만에 이해할 수 있게 정리해 두고 있어요.',
+      '안녕하세요, 루카예요. 길고 복잡한 마비노기 모바일 · 로스트아크 패치노트와 이벤트를 누구나 3분 만에 이해할 수 있게 정리해 두고 있어요.',
     avatar: '/images/luka-avatar.jpg',
     banner: '/images/larimar-banner.svg',
   },

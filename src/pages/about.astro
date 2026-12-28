@@ -6,23 +6,23 @@ import { SITE } from '../config/site';
 
 <BaseLayout
   title="루카 소개"
-  description="라리마 아카이브의 사서 루카와 아카이브 운영 원칙을 소개합니다."
+  description="라리마 아카이브의 에디터 루카와 사이트 운영 원칙을 소개합니다."
 >
   <article class="article-card" style="max-width: 820px; margin: 0 auto;">
-    <div style="display: flex; align-items: center; gap: 20px; flex-wrap: wrap; margin-bottom: 24px;">
+    <div style="display: flex; align-items: center; gap: 24px; flex-wrap: wrap; margin-bottom: 24px;">
       <img
         src={SITE.author.avatar}
         alt={SITE.author.name}
-        width="104"
-        height="104"
+        width="156"
+        height="156"
         style="border-radius: 50%; border: 3px solid var(--brand-bright); object-fit: cover;"
       />
       <div>
-        <span class="badge badge-mabinogi-mobile">Head Librarian</span>
+        <span class="badge badge-mabinogi-mobile">Guide Editor</span>
         <h1 class="article-title" style="margin: 6px 0 4px;">
           {SITE.author.name} ({SITE.author.englishName})
         </h1>
-        <p class="article-lead">라리마 아카이브(Larimar Archive)의 기록실을 지키는 수석 사서</p>
+        <p class="article-lead">라리마 아카이브(Larimar Archive)의 마비노기 모바일 · 로스트아크 전담 에디터</p>
       </div>
     </div>
 
@@ -31,7 +31,7 @@ import { SITE } from '../config/site';
       <p>
         <strong>라리마 아카이브(Larimar Archive)</strong>는 <strong>마비노기 모바일</strong>과
         <strong>로스트아크</strong>를 중심으로, 방대한 공식 패치노트와 이벤트 공지를 누구나
-        빠르게 이해하고 바로 써먹을 수 있도록 정리하는 게임 정보 기록실입니다.
+        빠르게 이해하고 바로 써먹을 수 있도록 정리하는 게임 정보 아카이브입니다.
       </p>
 
       <h2>아카이브 3가지 작성 원칙</h2>
