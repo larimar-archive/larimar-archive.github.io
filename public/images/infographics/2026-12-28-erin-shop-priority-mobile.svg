@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 840" width="420" height="840" role="img" aria-label="마비노기 모바일 시즌 3 에린 상점 교환 우선순위 모바일">
+  <defs>
+    <linearGradient id="mbgE" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e1b2e"/>
+    </linearGradient>
+    <linearGradient id="mhdrE" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#9333ea"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="420" height="840" rx="16" fill="url(#mbgE)"/>
+  <rect x="2" y="2" width="416" height="836" rx="14" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <rect x="16" y="16" width="388" height="84" rx="12" fill="url(#mhdrE)"/>
+  <text x="32" y="42" fill="#fef3c7" font-family="'Noto Sans KR', sans-serif" font-size="13" font-weight="800">SEASON 3 ERIN SHOP (~2027.6.24)</text>
+  <text x="32" y="72" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="21" font-weight="900">에린 상점 교환 우선순위</text>
+  <text x="32" y="92" fill="#fde68a" font-family="'Noto Sans KR', sans-serif" font-size="13" font-weight="700">티르코네일 촌장집 '이상한 고양이' NPC</text>
+
+  <!-- Tier 1 -->
+  <rect x="16" y="114" width="388" height="224" rx="12" fill="#1e293b" stroke="#f43f5e" stroke-width="2"/>
+  <text x="32" y="142" fill="#fda4af" font-family="'Noto Sans KR', sans-serif" font-size="16" font-weight="900">🔴 1순위: 조기 마감 &amp; 매주 목 초기화</text>
+  <rect x="28" y="154" width="364" height="80" rx="8" fill="#4c0519"/>
+  <text x="42" y="177" fill="#fde68a" font-family="'Noto Sans KR', sans-serif" font-size="14.5" font-weight="800">⏰ 2027.1.14(목) 05:59 조기 마감!</text>
+  <text x="42" y="201" fill="#ffe4e6" font-family="'Noto Sans KR', sans-serif" font-size="14">• 펫 의상 염색약 선택: 허니골드 (10증표/5회)</text>
+  <text x="42" y="223" fill="#ffe4e6" font-family="'Noto Sans KR', sans-serif" font-size="14">• 펫 의상 염색약 선택: 실버블루 (10증표/5회)</text>
+
+  <rect x="28" y="244" width="364" height="80" rx="8" fill="#0f172a" stroke="#38bdf8"/>
+  <text x="42" y="267" fill="#38bdf8" font-family="'Noto Sans KR', sans-serif" font-size="14.5" font-weight="800">🔄 매주 목요일 06:00 초기화</text>
+  <text x="42" y="291" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="14.5" font-weight="800">• 소울 선택 상자 (10증표 · 주 2회)</text>
+  <text x="42" y="313" fill="#cbd5e1" font-family="'Noto Sans KR', sans-serif" font-size="13.5">붉은·노란·푸른 소울 10개 택1 (보관함 O)</text>
+
+  <!-- Tier 2 -->
+  <rect x="16" y="352" width="388" height="154" rx="12" fill="#1e293b" stroke="#fbbf24" stroke-width="2"/>
+  <text x="32" y="380" fill="#fde68a" font-family="'Noto Sans KR', sans-serif" font-size="16" font-weight="900">⭐ 2순위: 가성비 1회 한정 티켓</text>
+  <text x="32" y="410" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="15" font-weight="800">• 프리미엄 패션 티켓 ×20 <tspan fill="#fbbf24">(15증표 · 1회)</tspan></text>
+  <text x="32" y="438" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="15" font-weight="800">• 프리미엄 펫 티켓 ×10 <tspan fill="#fbbf24">(15증표 · 1회)</tspan></text>
+  <text x="32" y="466" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="14">• 펫 의상 염색약 ×1 (3증표 · 5회)</text>
+  <text x="32" y="492" fill="#fda4af" font-family="'Noto Sans KR', sans-serif" font-size="13.5" font-weight="700">⚠️ 위 3종 모두 공용 보관함 이동 불가!</text>
+
+  <!-- Tier 3 -->
+  <rect x="16" y="520" width="388" height="196" rx="12" fill="#1e293b" stroke="#10b981" stroke-width="2"/>
+  <text x="32" y="548" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="16" font-weight="900">🟢 3순위: 외형 해금 (~2027.6.24)</text>
+  <text x="32" y="578" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="14.5" font-weight="800">• 헤어: 풀뱅 숏 보브 (100증표 · 보관함 X)</text>
+  <text x="32" y="606" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="14.5" font-weight="800">• 헤어 색상 3종 (각 100증표 · 보관함 O)</text>
+  <text x="42" y="628" fill="#a7f3d0" font-family="'Noto Sans KR', sans-serif" font-size="13.5">라일락 · 블루 블랙 · 피치</text>
+  <text x="32" y="656" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="14.5" font-weight="800">• 콩닥콩닥 눈/입 쿠폰 상자 (각 10증표)</text>
+  <text x="42" y="680" fill="#cbd5e1" font-family="'Noto Sans KR', sans-serif" font-size="13.5">중복 판매 시 50,000G · 선택상자 데카거래 1회</text>
+  <text x="42" y="702" fill="#7dd3fc" font-family="'Noto Sans KR', sans-serif" font-size="13">※ 해금된 외형은 서버 단위 공유!</text>
+
+  <!-- Bottom Tip -->
+  <rect x="16" y="730" width="388" height="94" rx="12" fill="#0f172a" stroke="#64748b"/>
+  <text x="32" y="758" fill="#fde68a" font-family="'Noto Sans KR', sans-serif" font-size="15" font-weight="900">📌 환생 쿠폰 사용 순서 주의!</text>
+  <text x="32" y="784" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="14">반드시 [환생 전]에 쿠폰을 먼저 사용해야</text>
+  <text x="32" y="808" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="14">환생 외형 목록에 해금됩니다! (생성 시 불가)</text>
+</svg>
