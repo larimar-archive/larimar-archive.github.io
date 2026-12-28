@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 390" width="960" height="390" role="img" aria-label="시즌 3 물물교환 3단계 최단 동선 루트도">
+  <defs>
+    <marker id="arrG4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#fbbf24"/>
+    </marker>
+  </defs>
+
+  <rect width="960" height="390" rx="16" fill="#0b1120"/>
+  <rect x="2" y="2" width="956" height="386" rx="14" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <text x="28" y="38" fill="#fde68a" font-family="'Noto Sans KR', sans-serif" font-size="14" font-weight="800">OPTIMIZED 3-STEP BARTER ROUTE</text>
+  <text x="28" y="66" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="22" font-weight="900">주간 3분 · 평일 10초 컷! 시즌 3 물물교환 3단계 최단 동선</text>
+
+  <!-- Step 1: Grocery Shopping -->
+  <rect x="28" y="92" width="280" height="266" rx="14" fill="#1e293b" stroke="#fbbf24" stroke-width="2"/>
+  <rect x="44" y="106" width="106" height="26" rx="13" fill="#fbbf24"/>
+  <text x="97" y="124" text-anchor="middle" fill="#0f172a" font-family="'Noto Sans KR', sans-serif" font-size="13" font-weight="900">1단계: 장보기</text>
+  <text x="44" y="160" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="16" font-weight="900">글란 → 이멘마하 식재료 구매</text>
+  <text x="44" y="190" fill="#fde68a" font-family="'Noto Sans KR', sans-serif" font-size="13.5" font-weight="800">① 글란 [모파의 주점]</text>
+  <text x="52" y="212" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="13">• 밥 28개 (주간 30개 제한 이내)</text>
+  <text x="52" y="232" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="13">• 빵가루 30개(+부캐 10) · 머스타드</text>
+  <text x="44" y="262" fill="#7dd3fc" font-family="'Noto Sans KR', sans-serif" font-size="13.5" font-weight="800">② 이멘마하 / 마을 식료품점</text>
+  <text x="52" y="284" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="13">• 프레이저 생크림 30개(+10)</text>
+  <text x="52" y="304" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="13">• 고기·파프리카·향신료 구매</text>
+  <text x="52" y="330" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="13" font-weight="800">→ 가공은 [마요네즈]만 준비!</text>
+
+  <path d="M312 225 L336 225" stroke="#fbbf24" stroke-width="3.5" marker-end="url(#arrG4)"/>
+
+  <!-- Step 2: Batch Cooking -->
+  <rect x="342" y="92" width="276" height="266" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+  <rect x="358" y="106" width="118" height="26" rx="13" fill="#38bdf8"/>
+  <text x="417" y="124" text-anchor="middle" fill="#0f172a" font-family="'Noto Sans KR', sans-serif" font-size="13" font-weight="900">2단계: 일괄 조리</text>
+  <text x="358" y="160" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="16" font-weight="900">음식 제작대 주간 6종 + 일일</text>
+
+  <rect x="356" y="176" width="248" height="106" rx="8" fill="#0f172a"/>
+  <text x="368" y="198" fill="#7dd3fc" font-family="'Noto Sans KR', sans-serif" font-size="13" font-weight="800">[주간 요리 6종 일괄 제작]</text>
+  <text x="368" y="220" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="13">• 카레라이스 4 · 파프리카 스튜 4</text>
+  <text x="368" y="242" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="13">• 가든 샐러드 4 · 호박 수프 8</text>
+  <text x="368" y="264" fill="#fde68a" font-family="'Noto Sans KR', sans-serif" font-size="13">• 슈니첼 4 · 순무 그라탱 8 (단독 시 4)</text>
+
+  <rect x="356" y="294" width="248" height="48" rx="8" fill="#064e3b"/>
+  <text x="368" y="315" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="13" font-weight="800">[일일 요리 1주일치 미리 볶기]</text>
+  <text x="368" y="334" fill="#ecfdf5" font-family="'Noto Sans KR', sans-serif" font-size="13">• 야채 볶음 ×14개 (매일 2개씩 사용)</text>
+
+  <path d="M622 225 L646 225" stroke="#fbbf24" stroke-width="3.5" marker-end="url(#arrG4)"/>
+
+  <!-- Step 3: Delivery via Moon Gate -->
+  <rect x="652" y="92" width="280" height="266" rx="14" fill="#1e293b" stroke="#10b981" stroke-width="2"/>
+  <rect x="668" y="106" width="136" height="26" rx="13" fill="#10b981"/>
+  <text x="736" y="124" text-anchor="middle" fill="#0f172a" font-family="'Noto Sans KR', sans-serif" font-size="13" font-weight="900">3단계: 문게이트 납품</text>
+  <text x="668" y="160" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="16" font-weight="900">글란 → 이멘마하 → 두갈드</text>
+
+  <text x="668" y="190" fill="#fde68a" font-family="'Noto Sans KR', sans-serif" font-size="13.5" font-weight="800">★ 월요일 주간 루트 (3분 컷)</text>
+  <text x="676" y="212" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="13">1. 글란: 호르둔 → 아슬라크 납품</text>
+  <text x="676" y="234" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="13">2. 이멘마하: 오슬라 → 델렌 납품</text>
+
+  <text x="668" y="268" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="13.5" font-weight="800">★ 평일 일일 루트 (10초 컷)</text>
+  <text x="676" y="290" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="13">• 두갈드아일 엘빈만 들러 목재 8개</text>
+  <text x="676" y="314" fill="#d8b4fe" font-family="'Noto Sans KR', sans-serif" font-size="13">• 포자 모인 날: 콜헨 킬리언→글란 이데</text>
+  <text x="676" y="336" fill="#94a3b8" font-family="'Noto Sans KR', sans-serif" font-size="12">(반호르 아이데른은 농어 필요 시만 선택)</text>
+</svg>

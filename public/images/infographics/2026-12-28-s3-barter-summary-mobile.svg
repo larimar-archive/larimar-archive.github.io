@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 860" width="420" height="860" role="img" aria-label="마비노기 모바일 시즌 3 일일 주간 물물교환 핵심 요약 모바일">
+  <defs>
+    <linearGradient id="mbgB" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1c1917"/>
+    </linearGradient>
+    <linearGradient id="mhdrB" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="420" height="860" rx="16" fill="url(#mbgB)"/>
+  <rect x="2" y="2" width="416" height="856" rx="14" fill="none" stroke="#44403c" stroke-width="2"/>
+
+  <rect x="16" y="16" width="388" height="84" rx="12" fill="url(#mhdrB)"/>
+  <text x="32" y="42" fill="#fef3c7" font-family="'Noto Sans KR', sans-serif" font-size="13" font-weight="800">SEASON 3 · GLAN BARTER SUMMARY</text>
+  <text x="32" y="72" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="21" font-weight="900">시즌 3 물물교환 핵심 요약</text>
+  <text x="32" y="92" fill="#fde68a" font-family="'Noto Sans KR', sans-serif" font-size="13" font-weight="700">글란 모파의 주점 '밥' 판매로 가공 시간 대폭 단축!</text>
+
+  <!-- Card 1: Emain Macha -->
+  <rect x="16" y="114" width="388" height="224" rx="12" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="32" y="142" fill="#7dd3fc" font-family="'Noto Sans KR', sans-serif" font-size="16" font-weight="900">① 주간 — 이멘마하 (월 06:00)</text>
+  <text x="32" y="170" fill="#fbbf24" font-family="'Noto Sans KR', sans-serif" font-size="14.5" font-weight="800">오슬라의 무기점 (밥 28개 소요)</text>
+  <text x="36" y="194" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="14">• 카레라이스 4 → <tspan fill="#38bdf8" font-weight="800">운철괴 2</tspan></text>
+  <text x="36" y="218" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="14">• 매콤 파프리카 스튜 4 → <tspan fill="#38bdf8" font-weight="800">백금강괴 2</tspan></text>
+  <text x="32" y="248" fill="#fbbf24" font-family="'Noto Sans KR', sans-serif" font-size="14.5" font-weight="800">델렌의 잡화점 (생크림 40개)</text>
+  <text x="36" y="272" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="14">• 가든 샐러드 4 → <tspan fill="#34d399" font-weight="800">특급 목재 2</tspan></text>
+  <text x="36" y="296" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="14">• 호박 수프 8 → <tspan fill="#34d399" font-weight="800">최상급 가죽+ 2 · 목재+ 2</tspan></text>
+  <text x="32" y="324" fill="#fde68a" font-family="'Noto Sans KR', sans-serif" font-size="13">※ 프레이저 생크림 주 30 제한 (10개 부캐/가공)</text>
+
+  <!-- Card 2: Glan -->
+  <rect x="16" y="352" width="388" height="222" rx="12" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="32" y="380" fill="#fde68a" font-family="'Noto Sans KR', sans-serif" font-size="16" font-weight="900">② 주간 — 글란 (최상위 재료)</text>
+  <rect x="28" y="392" width="364" height="32" rx="6" fill="#451a03"/>
+  <text x="210" y="413" text-anchor="middle" fill="#fde68a" font-family="'Noto Sans KR', sans-serif" font-size="13.5" font-weight="800">모파의 주점: 밥(주30)·빵가루(주30) 즉시 구매!</text>
+
+  <text x="32" y="448" fill="#fbbf24" font-family="'Noto Sans KR', sans-serif" font-size="14.5" font-weight="800">호르둔의 대장간</text>
+  <text x="36" y="472" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="14">• 슈니첼 4 → <tspan fill="#fda4af" font-weight="800">흑철강괴 2</tspan></text>
+  <text x="36" y="496" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="14">• 순무 그라탱 4 → <tspan fill="#34d399" font-weight="800">특급 목재+ 2</tspan></text>
+  <text x="32" y="524" fill="#fbbf24" font-family="'Noto Sans KR', sans-serif" font-size="14.5" font-weight="800">아슬라크의 잡화점</text>
+  <text x="36" y="548" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="14">• 순무 그라탱 4 → <tspan fill="#c4b5fd" font-weight="800">특급 옷감+ 2</tspan></text>
+  <text x="32" y="568" fill="#fde68a" font-family="'Noto Sans KR', sans-serif" font-size="12.5">※ 빵가루 40개 필요 → 부캐 10개 or 흑철강괴 우선</text>
+
+  <!-- Card 3: Daily Elbin -->
+  <rect x="16" y="588" width="388" height="118" rx="12" fill="#064e3b" stroke="#10b981" stroke-width="1.5"/>
+  <text x="32" y="616" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="16" font-weight="900">③ 일일 필수 — 두갈드아일 엘빈</text>
+  <text x="32" y="646" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="15" font-weight="800">야채 볶음 1 → 상급 목재 4 (일 2회 = 8개)</text>
+  <text x="32" y="674" fill="#a7f3d0" font-family="'Noto Sans KR', sans-serif" font-size="14">• 일주일치 14개 일괄 조리 → 매일 10초 컷!</text>
+  <text x="32" y="696" fill="#d1fae5" font-family="'Noto Sans KR', sans-serif" font-size="13.5">• 매일 06:00 초기화 (제작 레벨업 핵심 재료)</text>
+
+  <!-- Card 4: Optional Potion -->
+  <rect x="16" y="720" width="388" height="124" rx="12" fill="#1e1b4b" stroke="#a855f7" stroke-width="1.5"/>
+  <text x="32" y="748" fill="#d8b4fe" font-family="'Noto Sans KR', sans-serif" font-size="16" font-weight="900">④ 일일 선택 — 콜헨 킬리언 → 글란 이데</text>
+  <text x="32" y="778" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="14.5" font-weight="800">• 킬리언: 깔끔 버섯 포자 5 → 건강 드링크 1</text>
+  <text x="32" y="804" fill="#e9d5ff" font-family="'Noto Sans KR', sans-serif" font-size="14.5" font-weight="800">• 이데: 드링크 2 → 상급 강타/연타/광역 비약 1</text>
+  <text x="32" y="830" fill="#c4b5fd" font-family="'Noto Sans KR', sans-serif" font-size="13.5">※ 계정당 하루 1회 · 포자 모인 날에만 선택 교환</text>
+</svg>

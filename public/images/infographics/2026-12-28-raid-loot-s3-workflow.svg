@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" role="img" aria-label="시즌 3 레이드 전리품 및 미스틱 던전 차원 열쇠 주간 파밍 루틴 도식">
+  <defs>
+    <marker id="arrK" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+  </defs>
+
+  <rect width="960" height="360" rx="16" fill="#0b1120"/>
+  <rect x="2" y="2" width="956" height="356" rx="14" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <text x="28" y="38" fill="#7dd3fc" font-family="'Noto Sans KR', sans-serif" font-size="14" font-weight="800">SEASON 3 MYSTIC KEY FARMING FLOW</text>
+  <text x="28" y="66" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="22" font-weight="900">시즌 3 레이드 전리품 → 미스틱 던전 차원 열쇠 주간 파밍 흐름</text>
+
+  <!-- Step 1 -->
+  <rect x="28" y="92" width="206" height="236" rx="12" fill="#1e293b" stroke="#38bdf8" stroke-width="1.8"/>
+  <rect x="44" y="106" width="76" height="24" rx="12" fill="#38bdf8"/>
+  <text x="82" y="123" text-anchor="middle" fill="#0f172a" font-family="'Noto Sans KR', sans-serif" font-size="12" font-weight="900">STEP 1</text>
+  <text x="44" y="156" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="16" font-weight="900">우편 열쇠 10개 수령</text>
+  <text x="44" y="184" fill="#cbd5e1" font-family="'Noto Sans KR', sans-serif" font-size="13">• 서버 우편함 접속</text>
+  <text x="44" y="206" fill="#cbd5e1" font-family="'Noto Sans KR', sans-serif" font-size="13">• 시즌 3 차원 열쇠 10개</text>
+  <text x="44" y="228" fill="#cbd5e1" font-family="'Noto Sans KR', sans-serif" font-size="13">  즉시 수령 (~1/6)</text>
+  <rect x="42" y="254" width="178" height="56" rx="8" fill="#0f172a"/>
+  <text x="131" y="278" text-anchor="middle" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="12.5" font-weight="800">우편 만료 2027.1.13</text>
+  <text x="131" y="298" text-anchor="middle" fill="#94a3b8" font-family="'Noto Sans KR', sans-serif" font-size="12">서버당 1회 수령 가능</text>
+
+  <path d="M238 210 L264 210" stroke="#38bdf8" stroke-width="3.5" marker-end="url(#arrK)"/>
+
+  <!-- Step 2 -->
+  <rect x="270" y="92" width="210" height="236" rx="12" fill="#1e293b" stroke="#fbbf24" stroke-width="1.8"/>
+  <rect x="286" y="106" width="76" height="24" rx="12" fill="#fbbf24"/>
+  <text x="324" y="123" text-anchor="middle" fill="#0f172a" font-family="'Noto Sans KR', sans-serif" font-size="12" font-weight="900">STEP 2</text>
+  <text x="286" y="156" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="16" font-weight="900">주간 레이드 4종 순회</text>
+  <text x="286" y="184" fill="#fde68a" font-family="'Noto Sans KR', sans-serif" font-size="13" font-weight="700">• 신규: 크라테야 (최우선)</text>
+  <text x="286" y="206" fill="#cbd5e1" font-family="'Noto Sans KR', sans-serif" font-size="13">• 기존 3종 시즌 3 열쇠:</text>
+  <text x="286" y="228" fill="#cbd5e1" font-family="'Noto Sans KR', sans-serif" font-size="13">  에이렐 · 카브락 · 스카스</text>
+  <rect x="284" y="254" width="182" height="56" rx="8" fill="#451a03"/>
+  <text x="375" y="278" text-anchor="middle" fill="#fde68a" font-family="'Noto Sans KR', sans-serif" font-size="12.5" font-weight="800">월요일 06:00 초기화</text>
+  <text x="375" y="298" text-anchor="middle" fill="#fed7aa" font-family="'Noto Sans KR', sans-serif" font-size="12">보스별 주 1회 전리품 획득</text>
+
+  <path d="M484 210 L510 210" stroke="#38bdf8" stroke-width="3.5" marker-end="url(#arrK)"/>
+
+  <!-- Step 3 -->
+  <rect x="516" y="92" width="206" height="236" rx="12" fill="#1e293b" stroke="#10b981" stroke-width="1.8"/>
+  <rect x="532" y="106" width="76" height="24" rx="12" fill="#10b981"/>
+  <text x="570" y="123" text-anchor="middle" fill="#0f172a" font-family="'Noto Sans KR', sans-serif" font-size="12" font-weight="900">STEP 3</text>
+  <text x="532" y="156" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="16" font-weight="900">조각 합쳐 열쇠 확보</text>
+  <text x="532" y="184" fill="#cbd5e1" font-family="'Noto Sans KR', sans-serif" font-size="13">• 차원 열쇠 완제 획득</text>
+  <text x="532" y="206" fill="#cbd5e1" font-family="'Noto Sans KR', sans-serif" font-size="13">• 안정된 열쇠 조각</text>
+  <text x="532" y="228" fill="#cbd5e1" font-family="'Noto Sans KR', sans-serif" font-size="13">  100개 → 열쇠 1개 완성</text>
+  <rect x="530" y="254" width="178" height="56" rx="8" fill="#064e3b"/>
+  <text x="619" y="278" text-anchor="middle" fill="#a7f3d0" font-family="'Noto Sans KR', sans-serif" font-size="12.5" font-weight="800">전리품 상자 구매 시</text>
+  <text x="619" y="298" text-anchor="middle" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="12">12/28 06시 이후분만 반영</text>
+
+  <path d="M726 210 L752 210" stroke="#38bdf8" stroke-width="3.5" marker-end="url(#arrK)"/>
+
+  <!-- Step 4 -->
+  <rect x="758" y="92" width="174" height="236" rx="12" fill="#1e293b" stroke="#a855f7" stroke-width="1.8"/>
+  <rect x="774" y="106" width="76" height="24" rx="12" fill="#a855f7"/>
+  <text x="812" y="123" text-anchor="middle" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="12" font-weight="900">STEP 4</text>
+  <text x="774" y="156" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="15.5" font-weight="900">미스틱 던전 반복</text>
+  <text x="774" y="184" fill="#cbd5e1" font-family="'Noto Sans KR', sans-serif" font-size="12.5">• 마을에서 1인 입장</text>
+  <text x="774" y="206" fill="#cbd5e1" font-family="'Noto Sans KR', sans-serif" font-size="12.5">• 2개+ 시 반복 입장</text>
+  <text x="774" y="228" fill="#cbd5e1" font-family="'Noto Sans KR', sans-serif" font-size="12.5">  횟수 설정 가능</text>
+  <rect x="770" y="254" width="150" height="56" rx="8" fill="#3b0764"/>
+  <text x="845" y="278" text-anchor="middle" fill="#e9d5ff" font-family="'Noto Sans KR', sans-serif" font-size="12" font-weight="800">중도 퇴장 시</text>
+  <text x="845" y="298" text-anchor="middle" fill="#d8b4fe" font-family="'Noto Sans KR', sans-serif" font-size="11.5">열쇠 우편 자동 반환</text>
+</svg>

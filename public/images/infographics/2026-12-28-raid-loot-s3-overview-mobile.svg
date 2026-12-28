@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 790" width="420" height="790" role="img" aria-label="12월 28일 기존 레이드 3종 시즌 3 전리품 교체 모바일 요약">
+  <defs>
+    <linearGradient id="mbgL" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+    <linearGradient id="mhdrL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="420" height="790" rx="16" fill="url(#mbgL)"/>
+  <rect x="2" y="2" width="416" height="786" rx="14" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <rect x="16" y="16" width="388" height="84" rx="12" fill="url(#mhdrL)"/>
+  <text x="32" y="42" fill="#bae6fd" font-family="'Noto Sans KR', sans-serif" font-size="13" font-weight="800">2026.12.28 (월) 06:00 적용 완료</text>
+  <text x="32" y="72" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="21" font-weight="900">레이드 3종 시즌 3 보상 교체</text>
+  <text x="32" y="92" fill="#e0f2fe" font-family="'Noto Sans KR', sans-serif" font-size="13">에이렐 · 카브락 · 적월의 스카스</text>
+
+  <!-- Card 1 -->
+  <rect x="16" y="114" width="388" height="176" rx="12" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="32" y="142" fill="#7dd3fc" font-family="'Noto Sans KR', sans-serif" font-size="16" font-weight="900">① 교체 대상 레이드 (6개 난이도)</text>
+  <text x="32" y="176" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="15.5" font-weight="800">• 에이렐: <tspan fill="#7dd3fc">어려움 · 매우 어려움</tspan></text>
+  <text x="32" y="210" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="15.5" font-weight="800">• 카브락: <tspan fill="#fde68a">입문 · 어려움 · 매우 어려움</tspan></text>
+  <text x="32" y="244" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="15.5" font-weight="800">• 적월의 스카스: <tspan fill="#fda4af">매우 어려움</tspan></text>
+  <text x="32" y="274" fill="#94a3b8" font-family="'Noto Sans KR', sans-serif" font-size="13.5">※ 클리어 전리품 &amp; 상점 전리품 상자 모두 반영</text>
+
+  <!-- Card 2 -->
+  <rect x="16" y="304" width="388" height="184" rx="12" fill="#1e293b" stroke="#10b981" stroke-width="1.5"/>
+  <text x="32" y="332" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="16" font-weight="900">② 변경 전 → 변경 후 (시즌 3 열쇠)</text>
+  <rect x="28" y="346" width="364" height="60" rx="8" fill="#0f172a"/>
+  <text x="42" y="369" fill="#94a3b8" font-family="'Noto Sans KR', sans-serif" font-size="13.5">기존: 미스틱 던전 차원 열쇠(시즌2) / 조각</text>
+  <text x="42" y="395" fill="#34d399" font-family="'Noto Sans KR', sans-serif" font-size="15" font-weight="900">→ 미스틱 던전 차원 열쇠(시즌3) / 조각</text>
+
+  <rect x="28" y="416" width="364" height="60" rx="8" fill="#0f172a"/>
+  <text x="42" y="439" fill="#94a3b8" font-family="'Noto Sans KR', sans-serif" font-size="13.5">기존: 안정된 차원 열쇠(시즌2) / 조각</text>
+  <text x="42" y="465" fill="#38bdf8" font-family="'Noto Sans KR', sans-serif" font-size="15" font-weight="900">→ 안정된 차원 열쇠(시즌3) / 조각</text>
+
+  <!-- Card 3: Warning -->
+  <rect x="16" y="502" width="388" height="126" rx="12" fill="#4c0519" stroke="#f43f5e" stroke-width="1.5"/>
+  <text x="32" y="532" fill="#fda4af" font-family="'Noto Sans KR', sans-serif" font-size="16" font-weight="900">🔴 상자 구매 시점 필독 주의!</text>
+  <text x="32" y="562" fill="#ffe4e6" font-family="'Noto Sans KR', sans-serif" font-size="14.5">• 12/28(월) 06:00 이후 구입분부터 적용</text>
+  <text x="32" y="590" fill="#fecdd3" font-family="'Noto Sans KR', sans-serif" font-size="14.5">• 06:00 이전 미리 사둔 상자는 시즌 2 유지</text>
+  <text x="32" y="614" fill="#fda4af" font-family="'Noto Sans KR', sans-serif" font-size="13.5">• 상자 구입 시 해당 보스 주간 횟수 차감</text>
+
+  <!-- Card 4: Free 10 Keys -->
+  <rect x="16" y="642" width="388" height="130" rx="12" fill="#064e3b" stroke="#10b981" stroke-width="1.5"/>
+  <text x="32" y="672" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="16" font-weight="900">⭐ 사과 보상: 시즌 3 차원 열쇠 10개</text>
+  <text x="32" y="702" fill="#ecfdf5" font-family="'Noto Sans KR', sans-serif" font-size="14.5">• 전체 모험가 서버 우편함 지급 (서버당 1회)</text>
+  <text x="32" y="730" fill="#a7f3d0" font-family="'Noto Sans KR', sans-serif" font-size="14.5">• 수령 기한: ~2027.1.6(수) 23:59</text>
+  <text x="32" y="756" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="13.5">• 우편함 보관 만료: 2027.1.13(수) 23:59</text>
+</svg>

@@ -16,7 +16,7 @@
 
   <!-- Header -->
   <rect x="16" y="16" width="388" height="84" rx="12" fill="url(#mhdr)"/>
-  <text x="32" y="42" fill="#ffe4e6" font-family="'Noto Sans KR', sans-serif" font-size="13" font-weight="700">MABINOGI MOBILE · 12/28 시즌3 반영</text>
+  <text x="32" y="42" fill="#ffe4e6" font-family="'Noto Sans KR', sans-serif" font-size="13" font-weight="700">MABINOGI MOBILE · 4-PLAYER RAID</text>
   <text x="32" y="72" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="22" font-weight="900">적월의 스카스 핵심 치트시트</text>
   <text x="32" y="92" fill="#fecdd3" font-family="'Noto Sans KR', sans-serif" font-size="13" font-weight="700">매우 어려움 단일 · Lv.100+ · 1~4인</text>
 
@@ -44,12 +44,12 @@
   <text x="304" y="386" text-anchor="middle" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="13.5">검무·독액 피해 약화</text>
   <text x="304" y="405" text-anchor="middle" fill="#fbbf24" font-family="'Noto Sans KR', sans-serif" font-size="13.5" font-weight="700">뱀 브레이크 제거</text>
 
-  <!-- Card 3: Season 3 Loot -->
+  <!-- Card 3: Core Combat Survival Rules -->
   <rect x="16" y="438" width="388" height="114" rx="12" fill="#1e293b" stroke="#10b981" stroke-width="1.5"/>
-  <text x="32" y="466" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="16" font-weight="800">③ 12/28(월) 시즌 3 보상 교체 완료</text>
-  <text x="32" y="494" fill="#a7f3d0" font-family="'Noto Sans KR', sans-serif" font-size="15" font-weight="800">• 미스틱 던전 차원 열쇠 (시즌3) ×1 + 조각 ×50</text>
-  <text x="32" y="518" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="14.5">• 달빛 부적 조각 ×1 · 붉은 달 스크롤 ×1</text>
-  <text x="32" y="540" fill="#fbbf24" font-family="'Noto Sans KR', sans-serif" font-size="13.5" font-weight="700">※ 매주 월요일 06:00 초기화</text>
+  <text x="32" y="466" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="16" font-weight="800">③ 실전 생존 3원칙</text>
+  <text x="32" y="494" fill="#fda4af" font-family="'Noto Sans KR', sans-serif" font-size="14.5" font-weight="800">• 구속의 섬광: 궁극기 무적 관통 → 이동 회피!</text>
+  <text x="32" y="518" fill="#fde68a" font-family="'Noto Sans KR', sans-serif" font-size="14.5" font-weight="700">• 황금(합류 분담) vs 보라(쥐 변이 산개)</text>
+  <text x="32" y="540" fill="#7dd3fc" font-family="'Noto Sans KR', sans-serif" font-size="14" font-weight="700">• 붉은 서리: 문구 즉시 측면·등 뒤 이동</text>
 
   <!-- Card 4: Soul Order -->
   <rect x="16" y="564" width="388" height="240" rx="12" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5"/>

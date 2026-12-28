@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 640" width="420" height="640" role="img" aria-label="시즌 3 레이드 전리품 및 미스틱 던전 차원 열쇠 파밍 흐름 모바일">
+  <rect width="420" height="640" rx="16" fill="#0b1120"/>
+  <rect x="2" y="2" width="416" height="636" rx="14" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <text x="20" y="34" fill="#7dd3fc" font-family="'Noto Sans KR', sans-serif" font-size="13" font-weight="800">SEASON 3 MYSTIC KEY FARMING</text>
+  <text x="20" y="60" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="19.5" font-weight="900">시즌 3 차원 열쇠 4단계 파밍 흐름</text>
+
+  <rect x="16" y="78" width="388" height="118" rx="12" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="32" y="106" fill="#38bdf8" font-family="'Noto Sans KR', sans-serif" font-size="16" font-weight="900">STEP 1. 우편 시즌 3 차원 열쇠 10개 수령</text>
+  <text x="32" y="136" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="14.5">• 서버 우편함에서 서버당 1회 수령 (~2027.1.6)</text>
+  <text x="32" y="164" fill="#94a3b8" font-family="'Noto Sans KR', sans-serif" font-size="14">• 우편 만료일 2027.1.13 전까지 가방 수령 필수</text>
+
+  <rect x="16" y="210" width="388" height="122" rx="12" fill="#1e293b" stroke="#fbbf24" stroke-width="1.5"/>
+  <text x="32" y="238" fill="#fbbf24" font-family="'Noto Sans KR', sans-serif" font-size="16" font-weight="900">STEP 2. 주간 레이드 4종 순회 (월 06시)</text>
+  <text x="32" y="268" fill="#fde68a" font-family="'Noto Sans KR', sans-serif" font-size="14.5" font-weight="700">• 신규 크라테야 + 기존 3종 (에이렐·카브락·스카스)</text>
+  <text x="32" y="296" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="14">• 보스별 주 1회 클리어 전리품에서 시즌 3 열쇠 획득</text>
+
+  <rect x="16" y="346" width="388" height="122" rx="12" fill="#1e293b" stroke="#10b981" stroke-width="1.5"/>
+  <text x="32" y="374" fill="#34d399" font-family="'Noto Sans KR', sans-serif" font-size="16" font-weight="900">STEP 3. 상자 구매 &amp; 조각 100개 조합</text>
+  <text x="32" y="404" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="14.5">• 전리품 상자는 12/28 06:00 이후 구입분만 반영</text>
+  <text x="32" y="432" fill="#a7f3d0" font-family="'Noto Sans KR', sans-serif" font-size="14">• 안정된 열쇠 조각 100개 모으면 열쇠 1개 완성</text>
+
+  <rect x="16" y="482" width="388" height="140" rx="12" fill="#1e293b" stroke="#a855f7" stroke-width="1.5"/>
+  <text x="32" y="510" fill="#d8b4fe" font-family="'Noto Sans KR', sans-serif" font-size="16" font-weight="900">STEP 4. 미스틱 던전 1인 반복 파밍</text>
+  <text x="32" y="540" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="14.5">• 마을에서 혼자 입장 · 2개+ 보유 시 반복 입장 가능</text>
+  <text x="32" y="568" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="14.5">• 중도 퇴장해도 사용한 열쇠는 우편으로 자동 반환</text>
+  <text x="32" y="596" fill="#c4b5fd" font-family="'Noto Sans KR', sans-serif" font-size="13.5" font-weight="700">※ 시즌 2 신화 룬은 추후 별도 획득처 안내 예정</text>
+</svg>

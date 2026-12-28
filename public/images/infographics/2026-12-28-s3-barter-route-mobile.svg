@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 690" width="420" height="690" role="img" aria-label="시즌 3 물물교환 3단계 최단 동선 모바일 루트도">
+  <rect width="420" height="690" rx="16" fill="#0b1120"/>
+  <rect x="2" y="2" width="416" height="686" rx="14" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <text x="20" y="34" fill="#fde68a" font-family="'Noto Sans KR', sans-serif" font-size="13" font-weight="800">OPTIMIZED 3-STEP ROUTE</text>
+  <text x="20" y="60" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="19.5" font-weight="900">시즌 3 물물교환 3단계 최단 동선</text>
+
+  <!-- Step 1 -->
+  <rect x="16" y="78" width="388" height="184" rx="12" fill="#1e293b" stroke="#fbbf24" stroke-width="1.8"/>
+  <rect x="30" y="92" width="112" height="24" rx="12" fill="#fbbf24"/>
+  <text x="86" y="109" text-anchor="middle" fill="#0f172a" font-family="'Noto Sans KR', sans-serif" font-size="13" font-weight="900">1단계: 장보기</text>
+  <text x="30" y="142" fill="#fde68a" font-family="'Noto Sans KR', sans-serif" font-size="15" font-weight="800">• 글란 [모파의 주점]: 밥 28 · 빵가루 30 · 머스타드</text>
+  <text x="30" y="170" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="14.5">• 이멘마하 [프레이저]: 생크림 30 (+10 부캐/가공)</text>
+  <text x="30" y="198" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="14.5">• 식료품점: 고기 · 파프리카 · 향신료 구매</text>
+  <text x="30" y="226" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="14.5" font-weight="800">→ 가공 시간 거의 0분! 마요네즈만 직접 가공</text>
+  <text x="30" y="250" fill="#94a3b8" font-family="'Noto Sans KR', sans-serif" font-size="13">※ 글란 부캐 활용 시 빵가루 10개 추가 구매 가능</text>
+
+  <!-- Step 2 -->
+  <rect x="16" y="276" width="388" height="176" rx="12" fill="#1e293b" stroke="#38bdf8" stroke-width="1.8"/>
+  <rect x="30" y="290" width="124" height="24" rx="12" fill="#38bdf8"/>
+  <text x="92" y="307" text-anchor="middle" fill="#0f172a" font-family="'Noto Sans KR', sans-serif" font-size="13" font-weight="900">2단계: 일괄 조리</text>
+  <text x="30" y="340" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="15" font-weight="800">음식 제작대에서 주간 6종 + 일일 14개 제작</text>
+  <text x="30" y="368" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="14.5">• 이멘마하용: 카레 4 · 파프리카 4 · 샐러드 4 · 호박 8</text>
+  <text x="30" y="396" fill="#fde68a" font-family="'Noto Sans KR', sans-serif" font-size="14.5">• 글란용: 슈니첼 4 · 순무 그라탱 8 (본캐 단독 시 4)</text>
+  <text x="30" y="428" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="14.5" font-weight="800">• 일일용: 야채 볶음 14개 (1주일치 한 번에!)</text>
+
+  <!-- Step 3 -->
+  <rect x="16" y="466" width="388" height="206" rx="12" fill="#1e293b" stroke="#10b981" stroke-width="1.8"/>
+  <rect x="30" y="480" width="144" height="24" rx="12" fill="#10b981"/>
+  <text x="102" y="497" text-anchor="middle" fill="#0f172a" font-family="'Noto Sans KR', sans-serif" font-size="13" font-weight="900">3단계: 문게이트 납품</text>
+  <text x="30" y="530" fill="#fde68a" font-family="'Noto Sans KR', sans-serif" font-size="15" font-weight="900">★ 월요일 주간 순회 (3분 컷)</text>
+  <text x="30" y="556" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="14.5">1. 글란 (호르둔 → 아슬라크) → 2. 이멘마하 (오슬라 → 델렌)</text>
+  <text x="30" y="590" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="15" font-weight="900">★ 화~일 평일 루틴 (10초 컷)</text>
+  <text x="30" y="616" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="14.5">• 두갈드아일 엘빈만 들러 상급 목재 8개 수령</text>
+  <text x="30" y="644" fill="#d8b4fe" font-family="'Noto Sans KR', sans-serif" font-size="14">• 버섯 포자 모인 날: 콜헨 킬리언 → 글란 이데 비약</text>
+</svg>
