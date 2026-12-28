@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 880" width="420" height="880" role="img" aria-label="로스트아크 겨울 눈꽃 페스타 6대 이벤트 마감일 모바일 치트시트">
+  <defs>
+    <linearGradient id="mbgWF" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+    <linearGradient id="mhdrWF" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#4f46e5"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="420" height="880" rx="16" fill="url(#mbgWF)"/>
+  <rect x="2" y="2" width="416" height="876" rx="14" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <rect x="16" y="16" width="388" height="84" rx="12" fill="url(#mhdrWF)"/>
+  <text x="32" y="42" fill="#e0f2fe" font-family="'Noto Sans KR', sans-serif" font-size="13" font-weight="800">LOST ARK PART 2 · WINTER SNOW FESTA</text>
+  <text x="32" y="72" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="21" font-weight="900">겨울 눈꽃 페스타 마감 치트시트</text>
+  <text x="32" y="92" fill="#bae6fd" font-family="'Noto Sans KR', sans-serif" font-size="13" font-weight="700">가장 급한 1/6 드롭스부터 3/17 페이토까지!</text>
+
+  <!-- 1: Drops -->
+  <rect x="16" y="114" width="388" height="132" rx="12" fill="#1e293b" stroke="#f43f5e" stroke-width="2"/>
+  <text x="32" y="142" fill="#fda4af" font-family="'Noto Sans KR', sans-serif" font-size="16" font-weight="900">🔴 1/6(수) 05:59 — 치지직 DROPS 마감</text>
+  <text x="32" y="170" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="14.5">• 60·120·180분 시청 후 드롭스 보관함 신청</text>
+  <text x="32" y="196" fill="#fde68a" font-family="'Noto Sans KR', sans-serif" font-size="14.5" font-weight="700">• 1/6 전 1회 신청 시 치킨 222명 추첨 (발표 1/8)</text>
+  <text x="32" y="222" fill="#94a3b8" font-family="'Noto Sans KR', sans-serif" font-size="13.5">※ 신청 마감 ~1/24 · 게임 상품함 30일 보관</text>
+
+  <!-- 2: Roulette & Attendance -->
+  <rect x="16" y="260" width="388" height="134" rx="12" fill="#1e293b" stroke="#fbbf24" stroke-width="2"/>
+  <text x="32" y="288" fill="#fde68a" font-family="'Noto Sans KR', sans-serif" font-size="16" font-weight="900">🟡 1/20(수) 점검 전 — 룰렛 &amp; 특별 출석</text>
+  <text x="32" y="316" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="14.5" font-weight="700">• 룰렛: 하루 최대 3P (1P당 1회 · 알림판 배너)</text>
+  <text x="32" y="342" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="14.5">• 30분(1P) + 의뢰/레이드/어비스 중 1개(2P)</text>
+  <text x="32" y="368" fill="#94a3b8" font-family="'Noto Sans KR', sans-serif" font-size="13.5">※ 룰렛 보상 수령 ~1/27 · 특별 출석 매일 체크</text>
+
+  <!-- 3: Hot Time -->
+  <rect x="16" y="408" width="388" height="122" rx="12" fill="#1e293b" stroke="#a855f7" stroke-width="2"/>
+  <text x="32" y="436" fill="#d8b4fe" font-family="'Noto Sans KR', sans-serif" font-size="16" font-weight="900">🟣 신년 연휴 — 크리스마스 &amp; 신년 핫타임</text>
+  <text x="32" y="464" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="14.5">• 12/24 누적 보상 추가 반영 · 전투 Lv.10+</text>
+  <text x="32" y="490" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="14.5">• 미수령 시 7일 내 접속하면 통합 보관함 보관</text>
+  <text x="32" y="514" fill="#94a3b8" font-family="'Noto Sans KR', sans-serif" font-size="13.5">※ [이벤트] 무구 강화석 상자 ~3/17 사용</text>
+
+  <!-- 4: PC Bang -->
+  <rect x="16" y="544" width="388" height="150" rx="12" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+  <text x="32" y="572" fill="#7dd3fc" font-family="'Noto Sans KR', sans-serif" font-size="16" font-weight="900">🔵 3/3(수) 점검 전 — PC방 PARTY TIME</text>
+  <text x="32" y="600" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="14.5" font-weight="700">• 매주 2~10h: 재련재료 · 마력핵 · 불씨/바늘</text>
+  <text x="32" y="626" fill="#fde68a" font-family="'Noto Sans KR', sans-serif" font-size="14.5" font-weight="800">• 누적 100h: 언더보스 아바타 · 고대 코어 · 유물 각인서</text>
+  <text x="32" y="652" fill="#fda4af" font-family="'Noto Sans KR', sans-serif" font-size="14" font-weight="700">⚠️ 웹페이지 [아이템 받기] 직접 클릭 필수!</text>
+  <text x="32" y="678" fill="#94a3b8" font-family="'Noto Sans KR', sans-serif" font-size="13">※ 수령 ~3/10 · 하루 최대 10h · 열쇠 ~4/14</text>
+
+  <!-- 5: Peyto -->
+  <rect x="16" y="708" width="388" height="156" rx="12" fill="#1e293b" stroke="#10b981" stroke-width="2"/>
+  <text x="32" y="736" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="16" font-weight="900">🟢 3/17(수) 점검 전 — 페이토 눈꽃 축제</text>
+  <text x="32" y="764" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="14.5">• 원정대 일일 퀘스트 3종 → 페이토 눈꽃 토큰</text>
+  <text x="32" y="790" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="14.5" font-weight="700">• 통합 상점(Alt+=): 성장의 비약·무구 강화석 우선</text>
+  <rect x="28" y="808" width="364" height="40" rx="8" fill="#064e3b"/>
+  <text x="210" y="833" text-anchor="middle" fill="#a7f3d0" font-family="'Noto Sans KR', sans-serif" font-size="14" font-weight="800">쿠폰 [26윈터쇼케이스감사선물] ~3/17</text>
+</svg>
