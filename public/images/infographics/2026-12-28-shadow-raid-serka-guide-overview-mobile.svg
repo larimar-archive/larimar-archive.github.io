@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 820" role="img" aria-label="로스트아크 2부 그림자 레이드 세르카 핵심 요약 모바일 버전">
+  <defs>
+    <linearGradient id="mbg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1020"/>
+      <stop offset="100%" stop-color="#171128"/>
+    </linearGradient>
+    <linearGradient id="mtop" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#be123c"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <style>
+      text { font-family: 'Pretendard', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; }
+    </style>
+  </defs>
+
+  <rect width="420" height="820" rx="18" fill="url(#mbg)"/>
+  <rect x="0" y="0" width="420" height="6" rx="3" fill="url(#mtop)"/>
+
+  <text x="20" y="38" fill="#fda4af" font-size="15" font-weight="800">SHADOW RAID · PART 2</text>
+  <text x="20" y="66" fill="#ffffff" font-size="22" font-weight="800">고통의 마녀, 세르카 한눈에 보기</text>
+  <text x="20" y="90" fill="#94a3b8" font-size="15">4인 · 2관문 · 광폭화 각 10분</text>
+
+  <!-- 4 Difficulties Stacked 2x2 -->
+  <text x="20" y="122" fill="#e2e8f0" font-size="16" font-weight="800">① 2부 난이도 · 골드 · 부활 (12/25 반영)</text>
+
+  <rect x="18" y="134" width="186" height="122" rx="12" fill="#151b31" stroke="#38bdf8" stroke-width="1.4"/>
+  <text x="30" y="160" fill="#7dd3fc" font-size="16" font-weight="800">동료 · 노말</text>
+  <text x="30" y="184" fill="#ffffff" font-size="15" font-weight="700">1700 · 전투력 1,250</text>
+  <text x="30" y="208" fill="#fbbf24" font-size="15" font-weight="700">30,000 귀속 골드</text>
+  <text x="30" y="234" fill="#4ade80" font-size="15" font-weight="700">부활 4회 · 장판 표시</text>
+
+  <rect x="216" y="134" width="186" height="122" rx="12" fill="#151b31" stroke="#a78bfa" stroke-width="1.4"/>
+  <text x="228" y="160" fill="#c4b5fd" font-size="16" font-weight="800">동료/파티 · 하드</text>
+  <text x="228" y="184" fill="#ffffff" font-size="15" font-weight="700">1715 · 전투력 2,650</text>
+  <text x="228" y="208" fill="#fbbf24" font-size="15" font-weight="700">42,000 (거래 25%)</text>
+  <text x="228" y="234" fill="#38bdf8" font-size="15" font-weight="700">부활 2회 · 장판 축소</text>
+
+  <rect x="18" y="268" width="186" height="122" rx="12" fill="#1d1828" stroke="#f59e0b" stroke-width="1.6"/>
+  <text x="30" y="294" fill="#fde68a" font-size="16" font-weight="800">동료/파티 · 마스터</text>
+  <text x="30" y="318" fill="#ffffff" font-size="15" font-weight="700">1740 · 전투력 4,400</text>
+  <text x="30" y="342" fill="#fbbf24" font-size="15" font-weight="700">50,000 (거래 50%)</text>
+  <text x="30" y="368" fill="#fde047" font-size="15" font-weight="700">⭐ 부활 1회 (상향!)</text>
+
+  <rect x="216" y="268" width="186" height="122" rx="12" fill="#25111b" stroke="#ef4444" stroke-width="1.6"/>
+  <text x="228" y="294" fill="#fca5a5" font-size="16" font-weight="800">파티 · 나이트메어</text>
+  <text x="228" y="318" fill="#ffffff" font-size="15" font-weight="700">1765 · 전투력 6,900</text>
+  <text x="228" y="342" fill="#fbbf24" font-size="15" font-weight="700">64,000 (거래 75%)</text>
+  <text x="228" y="368" fill="#f87171" font-size="15" font-weight="700">🔴 부활 0 · 전조 숨김</text>
+
+  <!-- Gate 1 Timeline -->
+  <rect x="18" y="408" width="384" height="190" rx="14" fill="#181328" stroke="#fb7185" stroke-width="1.4"/>
+  <text x="34" y="438" fill="#fda4af" font-size="18" font-weight="800">② 1관문 · 고통의 마녀, 세르카</text>
+  <text x="34" y="464" fill="#f87171" font-size="15" font-weight="700">• 상시: 붉은 낫 3종 (즉사급 주의)</text>
+  <text x="34" y="490" fill="#e2e8f0" font-size="15">• <tspan fill="#fbbf24" font-weight="700">270줄:</tspan> 가시 줄 빈칸 + 톱니 + 못 회피</text>
+  <text x="34" y="516" fill="#e2e8f0" font-size="15">• <tspan fill="#38bdf8" font-weight="700">240줄:</tspan> 거대 못 4연속 저스트 가드</text>
+  <text x="34" y="542" fill="#e2e8f0" font-size="15">• <tspan fill="#f87171" font-weight="700">200줄:</tspan> 거대 망치 장벽 + 6×6 폭탄 빙고</text>
+  <text x="34" y="568" fill="#e2e8f0" font-size="15">• <tspan fill="#4ade80" font-weight="700">100줄:</tspan> 초록 마녀 발판 → 4×4 화염·카운터</text>
+
+  <!-- Gate 2 Timeline -->
+  <rect x="18" y="612" width="384" height="190" rx="14" fill="#111a30" stroke="#60a5fa" stroke-width="1.4"/>
+  <text x="34" y="642" fill="#93c5fd" font-size="18" font-weight="800">③ 2관문 · 코르부스 툴 라크 (성 약점)</text>
+  <text x="34" y="668" fill="#38bdf8" font-size="15" font-weight="700">• 285줄: 첫 간파 (근접 스페이스·날개 반대)</text>
+  <text x="34" y="694" fill="#e2e8f0" font-size="15">• <tspan fill="#f87171" font-weight="700">240줄:</tspan> 부리 미쪼기 진짜→저가·무력화</text>
+  <text x="34" y="720" fill="#e2e8f0" font-size="15">• <tspan fill="#fbbf24" font-weight="700">⭐ 190줄:</tspan> 저가→저가→카운터→저가(4파열)</text>
+  <text x="34" y="746" fill="#e2e8f0" font-size="15">• <tspan fill="#4ade80" font-weight="700">120줄:</tspan> 8방향 밝은 갑옷 진짜·30초 극딜</text>
+  <text x="34" y="772" fill="#e2e8f0" font-size="15">• <tspan fill="#93c5fd" font-weight="700">60줄:</tspan> 삼각 선 회피 간파 → 회전 무력화</text>
+</svg>

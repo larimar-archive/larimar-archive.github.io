@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 880" role="img" aria-label="세르카 2관문 코르부스 툴 라크 핵심 전술 도식 모바일 버전">
+  <defs>
+    <linearGradient id="mbg4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#091124"/>
+      <stop offset="100%" stop-color="#17112a"/>
+    </linearGradient>
+    <marker id="mArrG4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#4ade80"/>
+    </marker>
+    <marker id="mArrC4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#38bdf8"/>
+    </marker>
+    <style>
+      text { font-family: 'Pretendard', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; }
+    </style>
+  </defs>
+
+  <rect width="420" height="880" rx="18" fill="url(#mbg4)"/>
+  <text x="20" y="34" fill="#93c5fd" font-size="15" font-weight="800">GATE 2 · CORVUTH THUL RAK</text>
+  <text x="20" y="62" fill="#ffffff" font-size="21" font-weight="800">2관문 240줄 · 190줄 · 120줄</text>
+
+  <!-- A: 240x Real Find 1 -->
+  <rect x="16" y="78" width="388" height="340" rx="14" fill="#121a30" stroke="#ef4444" stroke-width="1.4"/>
+  <text x="30" y="108" fill="#fca5a5" font-size="17" font-weight="800">A. 240줄 「진짜 찾기 1」 &amp; 무력화</text>
+
+  <g transform="translate(210, 212)">
+    <circle cx="0" cy="0" r="82" fill="#0b1020" stroke="#ef4444" stroke-width="4" stroke-dasharray="8 4"/>
+    <circle cx="0" cy="-48" r="21" fill="#22c55e" fill-opacity="0.5" stroke="#4ade80" stroke-width="2.2"/>
+    <text x="0" y="-44" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="800">진짜</text>
+
+    <circle cx="48" cy="0" r="16" fill="#dc2626" fill-opacity="0.38" stroke="#f87171"/>
+    <text x="48" y="4" text-anchor="middle" fill="#fecaca" font-size="12">가짜</text>
+    <circle cx="0" cy="48" r="16" fill="#dc2626" fill-opacity="0.38" stroke="#f87171"/>
+    <text x="0" y="52" text-anchor="middle" fill="#fecaca" font-size="12">가짜</text>
+    <circle cx="-48" cy="0" r="16" fill="#dc2626" fill-opacity="0.38" stroke="#f87171"/>
+    <text x="-48" y="4" text-anchor="middle" fill="#fecaca" font-size="12">가짜</text>
+
+    <path d="M-20,-58 Q-46,-50 -52,-26" fill="none" stroke="#38bdf8" stroke-width="2.6" marker-end="url(#mArrC4)"/>
+    <path d="M20,-58 Q46,-50 52,-26" fill="none" stroke="#4ade80" stroke-width="2.6" marker-end="url(#mArrG4)"/>
+    <text x="-118" y="-42" text-anchor="middle" fill="#7dd3fc" font-size="14" font-weight="800">↺ 양손 높이</text>
+    <text x="-118" y="-22" text-anchor="middle" fill="#cbd5e1" font-size="13">반시계 회피</text>
+    <text x="118" y="-42" text-anchor="middle" fill="#86efac" font-size="14" font-weight="800">↻ 한손 내림</text>
+    <text x="118" y="-22" text-anchor="middle" fill="#cbd5e1" font-size="13">시계 회피</text>
+  </g>
+
+  <text x="30" y="324" fill="#86efac" font-size="15" font-weight="700">🟢 부리 안 쪼는 진짜 앞 저가→이탈 무력화</text>
+  <text x="30" y="352" fill="#e2e8f0" font-size="15">• 그림자 스킬 / 회오리 수류탄 적극 투입</text>
+  <text x="30" y="380" fill="#fca5a5" font-size="15" font-weight="700">🔴 바깥쪽 실 벽 접촉 시 기믹 종료까지 속박</text>
+  <text x="30" y="406" fill="#fde047" font-size="14">⭐ 가짜 칼 방향 회피 실패 시 전원 전멸</text>
+
+  <!-- B: 190x 4-Combo -->
+  <rect x="16" y="432" width="388" height="196" rx="14" fill="#1e1918" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="30" y="462" fill="#fde68a" font-size="17" font-weight="800">B. 190줄 「4연속 파열 콤보」</text>
+  <text x="30" y="486" fill="#cbd5e1" font-size="14">안-밖 장판 회피 후 정면 대기 (1명만 성공해도 연계)</text>
+
+  <rect x="28" y="502" width="84" height="58" rx="8" fill="#111a2e" stroke="#38bdf8"/>
+  <text x="70" y="528" text-anchor="middle" fill="#7dd3fc" font-size="15" font-weight="800">① 저가</text>
+  <text x="70" y="548" text-anchor="middle" fill="#e2e8f0" font-size="13">왼손 1타</text>
+
+  <rect x="122" y="502" width="84" height="58" rx="8" fill="#111a2e" stroke="#38bdf8"/>
+  <text x="164" y="528" text-anchor="middle" fill="#7dd3fc" font-size="15" font-weight="800">② 저가</text>
+  <text x="164" y="548" text-anchor="middle" fill="#e2e8f0" font-size="13">왼손 2타</text>
+
+  <rect x="216" y="502" width="84" height="58" rx="8" fill="#132a24" stroke="#4ade80" stroke-width="1.8"/>
+  <text x="258" y="528" text-anchor="middle" fill="#4ade80" font-size="15" font-weight="800">③ 카운터</text>
+  <text x="258" y="548" text-anchor="middle" fill="#e2e8f0" font-size="13">칼 2타째</text>
+
+  <rect x="310" y="502" width="82" height="58" rx="8" fill="#2a1d10" stroke="#fde047" stroke-width="1.8"/>
+  <text x="351" y="528" text-anchor="middle" fill="#fde047" font-size="15" font-weight="800">④ 저가</text>
+  <text x="351" y="548" text-anchor="middle" fill="#e2e8f0" font-size="13">오른손</text>
+
+  <rect x="28" y="572" width="364" height="42" rx="8" fill="#292014" stroke="#f59e0b"/>
+  <text x="210" y="598" text-anchor="middle" fill="#fef08a" font-size="15" font-weight="800">⭐ 4회 파열 성공 → 3단계 대난투 진입!</text>
+
+  <!-- C: 120x Real Find 2 -->
+  <rect x="16" y="642" width="388" height="222" rx="14" fill="#102124" stroke="#22c55e" stroke-width="1.4"/>
+  <text x="30" y="672" fill="#86efac" font-size="17" font-weight="800">C. 120줄 「8방향 진짜 찾기 2」</text>
+  <text x="30" y="702" fill="#ffffff" font-size="15" font-weight="700">🟢 갑옷이 밝게 빛나는 개체가 진짜!</text>
+  <text x="30" y="728" fill="#cbd5e1" font-size="15">• 시작 전 5초 마우스 올려 붉은 테두리=가짜</text>
+  <text x="30" y="758" fill="#fca5a5" font-size="15" font-weight="700">🔴 진짜 찾기 전 스킬·낙인 금지 (즉시 파동)</text>
+  <text x="30" y="786" fill="#fde047" font-size="15" font-weight="800">⭐ 10초마다 장판 직후 파동 시 제자리 정지!</text>
+  <text x="30" y="814" fill="#86efac" font-size="15" font-weight="700">• 30초 내 게이지 삭감: 암수 + 아드로핀 집중</text>
+  <text x="30" y="844" fill="#93c5fd" font-size="14.5">• 60줄 마무리: 바닥 선 회피 간파→회전 무력화</text>
+</svg>

@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" role="img" aria-label="로스트아크 2부 그림자 레이드 고통의 마녀 세르카 4대 난이도 및 1·2관문 핵심 요약">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1020"/>
+      <stop offset="100%" stop-color="#171128"/>
+    </linearGradient>
+    <linearGradient id="headerBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#be123c"/>
+      <stop offset="55%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="cardDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#161c33"/>
+      <stop offset="100%" stop-color="#111629"/>
+    </linearGradient>
+    <style>
+      text { font-family: 'Pretendard', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; }
+    </style>
+  </defs>
+
+  <rect width="960" height="560" rx="18" fill="url(#bg)"/>
+  <rect x="0" y="0" width="960" height="6" rx="3" fill="url(#headerBar)"/>
+
+  <!-- Header -->
+  <rect x="28" y="22" width="174" height="28" rx="14" fill="#be123c" fill-opacity="0.22" stroke="#fb7185" stroke-width="1.2"/>
+  <text x="115" y="41" text-anchor="middle" fill="#fda4af" font-size="13" font-weight="700">SHADOW RAID · PART 2</text>
+  <text x="216" y="42" fill="#e2e8f0" font-size="22" font-weight="800">그림자 레이드 「고통의 마녀, 세르카」 한눈에 보기</text>
+  <text x="932" y="41" text-anchor="end" fill="#94a3b8" font-size="13" font-weight="600">4인 · 2관문 · 광폭화 각 10분</text>
+
+  <!-- Section 1: 4 Difficulty Comparison Cards -->
+  <text x="28" y="80" fill="#cbd5e1" font-size="15" font-weight="700">① 로스트아크 2부 4대 난이도 입장 조건 · 보상 · 기본 부활 (12/25 패치 반영)</text>
+
+  <!-- Normal -->
+  <rect x="28" y="92" width="218" height="162" rx="12" fill="url(#cardDark)" stroke="#38bdf8" stroke-width="1.4"/>
+  <rect x="40" y="104" width="96" height="24" rx="12" fill="#0284c7" fill-opacity="0.3"/>
+  <text x="88" y="121" text-anchor="middle" fill="#7dd3fc" font-size="13" font-weight="800">동료 · 노말</text>
+  <text x="234" y="121" text-anchor="end" fill="#38bdf8" font-size="14" font-weight="800">Lv.1700</text>
+  <text x="40" y="148" fill="#cbd5e1" font-size="13">최소 전투력: <tspan fill="#ffffff" font-weight="700">1,250</tspan></text>
+  <text x="40" y="170" fill="#cbd5e1" font-size="13">기본 부활: <tspan fill="#4ade80" font-weight="700">4회 (+3분당 1)</tspan></text>
+  <text x="40" y="192" fill="#cbd5e1" font-size="13">합계 골드: <tspan fill="#fbbf24" font-weight="700">30,000 귀속</tspan></text>
+  <rect x="40" y="206" width="194" height="36" rx="8" fill="#0f172a"/>
+  <text x="137" y="229" text-anchor="middle" fill="#86efac" font-size="12" font-weight="700">🟢 전조 장판(빙고·망치·불길) 표시</text>
+
+  <!-- Hard -->
+  <rect x="258" y="92" width="218" height="162" rx="12" fill="url(#cardDark)" stroke="#a78bfa" stroke-width="1.4"/>
+  <rect x="270" y="104" width="118" height="24" rx="12" fill="#7c3aed" fill-opacity="0.3"/>
+  <text x="329" y="121" text-anchor="middle" fill="#c4b5fd" font-size="13" font-weight="800">동료/파티 · 하드</text>
+  <text x="464" y="121" text-anchor="end" fill="#c4b5fd" font-size="14" font-weight="800">Lv.1715</text>
+  <text x="270" y="148" fill="#cbd5e1" font-size="13">최소 전투력: <tspan fill="#ffffff" font-weight="700">2,650</tspan></text>
+  <text x="270" y="170" fill="#cbd5e1" font-size="13">기본 부활: <tspan fill="#38bdf8" font-weight="700">2회 (+3분당 1)</tspan></text>
+  <text x="270" y="192" fill="#cbd5e1" font-size="13">합계 골드: <tspan fill="#fbbf24" font-weight="700">42,000 (파티 거래25%)</tspan></text>
+  <rect x="270" y="206" width="194" height="36" rx="8" fill="#0f172a"/>
+  <text x="367" y="229" text-anchor="middle" fill="#fcd34d" font-size="12" font-weight="700">⚠️ 망치·빙고 범위 미표시 시작</text>
+
+  <!-- Master -->
+  <rect x="488" y="92" width="218" height="162" rx="12" fill="url(#cardDark)" stroke="#f59e0b" stroke-width="1.6"/>
+  <rect x="500" y="104" width="128" height="24" rx="12" fill="#d97706" fill-opacity="0.32"/>
+  <text x="564" y="121" text-anchor="middle" fill="#fde68a" font-size="13" font-weight="800">동료/파티 · 마스터</text>
+  <text x="694" y="121" text-anchor="end" fill="#fbbf24" font-size="14" font-weight="800">Lv.1740</text>
+  <text x="500" y="148" fill="#cbd5e1" font-size="13">최소 전투력: <tspan fill="#ffffff" font-weight="700">4,400</tspan></text>
+  <text x="500" y="170" fill="#cbd5e1" font-size="13">기본 부활: <tspan fill="#fbbf24" font-weight="700">1회 (12/25 상향!)</tspan></text>
+  <text x="500" y="192" fill="#cbd5e1" font-size="13">합계 골드: <tspan fill="#fbbf24" font-weight="700">50,000 (파티 거래50%)</tspan></text>
+  <rect x="500" y="206" width="194" height="36" rx="8" fill="#0f172a"/>
+  <text x="597" y="229" text-anchor="middle" fill="#fde68a" font-size="12" font-weight="700">⭐ 거래 골드 대폭 확대 핵심 구간</text>
+
+  <!-- Nightmare -->
+  <rect x="718" y="92" width="214" height="162" rx="12" fill="url(#cardDark)" stroke="#ef4444" stroke-width="1.8"/>
+  <rect x="730" y="104" width="124" height="24" rx="12" fill="#dc2626" fill-opacity="0.35"/>
+  <text x="792" y="121" text-anchor="middle" fill="#fca5a5" font-size="13" font-weight="800">파티 · 나이트메어</text>
+  <text x="920" y="121" text-anchor="end" fill="#f87171" font-size="14" font-weight="800">Lv.1765</text>
+  <text x="730" y="148" fill="#cbd5e1" font-size="13">최소 전투력: <tspan fill="#ffffff" font-weight="700">6,900</tspan></text>
+  <text x="730" y="170" fill="#cbd5e1" font-size="13">기본 부활: <tspan fill="#f87171" font-weight="700">0회 (+3분당 1)</tspan></text>
+  <text x="730" y="192" fill="#cbd5e1" font-size="13">합계 골드: <tspan fill="#fbbf24" font-weight="700">64,000 (거래75%)</tspan></text>
+  <rect x="730" y="206" width="190" height="36" rx="8" fill="#2a0f18" stroke="#ef4444" stroke-width="0.8"/>
+  <text x="825" y="229" text-anchor="middle" fill="#fca5a5" font-size="12" font-weight="700">🔴 붉은 낫·간파 눈빛 미표시</text>
+
+  <!-- Section 2: Gate 1 & Gate 2 Core Flow -->
+  <text x="28" y="286" fill="#cbd5e1" font-size="15" font-weight="700">② 관문별 체력 줄 기믹 &amp; 핵심 승부처 타임라인</text>
+
+  <!-- Gate 1 Box -->
+  <rect x="28" y="298" width="904" height="114" rx="12" fill="#151326" stroke="#fb7185" stroke-width="1.3"/>
+  <rect x="42" y="310" width="218" height="28" rx="6" fill="#be123c" fill-opacity="0.28"/>
+  <text x="151" y="329" text-anchor="middle" fill="#fda4af" font-size="14" font-weight="800">1관문 · 고통의 마녀, 세르카</text>
+  <text x="274" y="329" fill="#94a3b8" font-size="13">인간 계열 · 약점 없음 · 상시 주의: <tspan fill="#f87171" font-weight="700">붉은 낫 3종 (즉사급)</tspan></text>
+
+  <!-- G1 Steps -->
+  <rect x="42" y="348" width="136" height="52" rx="8" fill="#1f1a36" stroke="#475569"/>
+  <text x="110" y="368" text-anchor="middle" fill="#fbbf24" font-size="13" font-weight="800">270줄~200줄</text>
+  <text x="110" y="388" text-anchor="middle" fill="#e2e8f0" font-size="12">가시 줄·톱니·못</text>
+
+  <text x="186" y="379" text-anchor="middle" fill="#38bdf8" font-size="16" font-weight="800">→</text>
+
+  <rect x="194" y="348" width="144" height="52" rx="8" fill="#1f1a36" stroke="#38bdf8" stroke-width="1.4"/>
+  <text x="266" y="368" text-anchor="middle" fill="#38bdf8" font-size="13" font-weight="800">240줄 핵심</text>
+  <text x="266" y="388" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">못 4연속 저스트 가드</text>
+
+  <text x="346" y="379" text-anchor="middle" fill="#38bdf8" font-size="16" font-weight="800">→</text>
+
+  <rect x="354" y="348" width="132" height="52" rx="8" fill="#1f1a36" stroke="#ef4444" stroke-width="1.4"/>
+  <text x="420" y="368" text-anchor="middle" fill="#f87171" font-size="13" font-weight="800">200줄 압착</text>
+  <text x="420" y="388" text-anchor="middle" fill="#e2e8f0" font-size="12">거대 망치 장벽</text>
+
+  <text x="494" y="379" text-anchor="middle" fill="#38bdf8" font-size="16" font-weight="800">→</text>
+
+  <rect x="502" y="348" width="136" height="52" rx="8" fill="#1f1a36" stroke="#475569"/>
+  <text x="570" y="368" text-anchor="middle" fill="#fbbf24" font-size="13" font-weight="800">200~100줄</text>
+  <text x="570" y="388" text-anchor="middle" fill="#e2e8f0" font-size="12">6×6 폭탄 빙고</text>
+
+  <text x="646" y="379" text-anchor="middle" fill="#38bdf8" font-size="16" font-weight="800">→</text>
+
+  <rect x="654" y="348" width="130" height="52" rx="8" fill="#132a24" stroke="#22c55e" stroke-width="1.4"/>
+  <text x="719" y="368" text-anchor="middle" fill="#4ade80" font-size="13" font-weight="800">100줄 즉사기</text>
+  <text x="719" y="388" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">초록 마녀 발판</text>
+
+  <text x="792" y="379" text-anchor="middle" fill="#38bdf8" font-size="16" font-weight="800">→</text>
+
+  <rect x="800" y="348" width="118" height="52" rx="8" fill="#2a1218" stroke="#f87171"/>
+  <text x="859" y="368" text-anchor="middle" fill="#fda4af" font-size="13" font-weight="800">100줄 이후</text>
+  <text x="859" y="388" text-anchor="middle" fill="#e2e8f0" font-size="12">4×4 화염·카운터</text>
+
+  <!-- Gate 2 Box -->
+  <rect x="28" y="424" width="904" height="114" rx="12" fill="#11192e" stroke="#60a5fa" stroke-width="1.3"/>
+  <rect x="42" y="436" width="218" height="28" rx="6" fill="#2563eb" fill-opacity="0.32"/>
+  <text x="151" y="455" text-anchor="middle" fill="#93c5fd" font-size="14" font-weight="800">2관문 · 코르부스 툴 라크</text>
+  <text x="274" y="455" fill="#94a3b8" font-size="13">고대 계열 · <tspan fill="#fde047" font-weight="700">성 속성 약점</tspan> · 핵심: <tspan fill="#38bdf8" font-weight="700">스페이스 간파</tspan> &amp; <tspan fill="#fbbf24" font-weight="700">⭐ 파열→대난투</tspan></text>
+
+  <!-- G2 Steps -->
+  <rect x="42" y="474" width="150" height="52" rx="8" fill="#16213d" stroke="#38bdf8" stroke-width="1.3"/>
+  <text x="117" y="494" text-anchor="middle" fill="#38bdf8" font-size="13" font-weight="800">285줄 첫 간파</text>
+  <text x="117" y="514" text-anchor="middle" fill="#e2e8f0" font-size="12">근접 스페이스·날개 반대</text>
+
+  <text x="202" y="505" text-anchor="middle" fill="#fbbf24" font-size="16" font-weight="800">→</text>
+
+  <rect x="212" y="474" width="168" height="52" rx="8" fill="#241628" stroke="#ef4444" stroke-width="1.4"/>
+  <text x="296" y="494" text-anchor="middle" fill="#f87171" font-size="13" font-weight="800">240줄 진짜 찾기 1</text>
+  <text x="296" y="514" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">부리 미쪼기→저가·무력</text>
+
+  <text x="390" y="505" text-anchor="middle" fill="#fbbf24" font-size="16" font-weight="800">→</text>
+
+  <rect x="400" y="474" width="174" height="52" rx="8" fill="#292114" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="487" y="494" text-anchor="middle" fill="#fbbf24" font-size="13" font-weight="800">⭐ 190줄 4연속 파열</text>
+  <text x="487" y="514" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">저가·저가·카운터·저가</text>
+
+  <text x="584" y="505" text-anchor="middle" fill="#fbbf24" font-size="16" font-weight="800">→</text>
+
+  <rect x="594" y="474" width="166" height="52" rx="8" fill="#132a24" stroke="#22c55e" stroke-width="1.4"/>
+  <text x="677" y="494" text-anchor="middle" fill="#4ade80" font-size="13" font-weight="800">120줄 진짜 찾기 2</text>
+  <text x="677" y="514" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">밝은 갑옷·30초 극딜</text>
+
+  <text x="770" y="505" text-anchor="middle" fill="#fbbf24" font-size="16" font-weight="800">→</text>
+
+  <rect x="780" y="474" width="138" height="52" rx="8" fill="#16213d" stroke="#60a5fa"/>
+  <text x="849" y="494" text-anchor="middle" fill="#93c5fd" font-size="13" font-weight="800">60줄 삼각 장판</text>
+  <text x="849" y="514" text-anchor="middle" fill="#e2e8f0" font-size="12">선 회피·회전 무력</text>
+</svg>

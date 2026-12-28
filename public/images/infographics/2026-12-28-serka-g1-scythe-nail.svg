@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" role="img" aria-label="세르카 1관문 붉은 낫 3종 안전지대 및 240줄 거대 못 4연속 저스트 가드 전술 도식">
+  <defs>
+    <linearGradient id="g1bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d111f"/>
+      <stop offset="100%" stop-color="#1a1124"/>
+    </linearGradient>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#fde047"/>
+    </marker>
+    <style>
+      text { font-family: 'Pretendard', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; }
+    </style>
+  </defs>
+
+  <rect width="960" height="520" rx="18" fill="url(#g1bg)"/>
+  <text x="28" y="38" fill="#fda4af" font-size="13" font-weight="800">GATE 1 TACTICAL MAP · PART 1</text>
+  <text x="28" y="64" fill="#ffffff" font-size="21" font-weight="800">1관문 핵심 전술 도식 — 「붉은 낫 3종」 &amp; 「240줄 거대 못 4연속 저스트 가드」</text>
+
+  <!-- Legend -->
+  <rect x="612" y="20" width="320" height="32" rx="16" fill="#15192d" stroke="#334155"/>
+  <circle cx="632" cy="36" r="6" fill="#ef4444"/><text x="644" y="41" fill="#fca5a5" font-size="12" font-weight="700">즉사/위험</text>
+  <circle cx="716" cy="36" r="6" fill="#22c55e"/><text x="728" y="41" fill="#86efac" font-size="12" font-weight="700">안전지대</text>
+  <circle cx="798" cy="36" r="6" fill="#38bdf8"/><text x="810" y="41" fill="#7dd3fc" font-size="12" font-weight="700">이동</text>
+  <text x="850" y="41" fill="#fbbf24" font-size="12" font-weight="800">⭐ 핵심 타이밍</text>
+
+  <!-- LEFT PANEL: Red Scythe 3 Types -->
+  <rect x="28" y="84" width="540" height="412" rx="14" fill="#14182b" stroke="#fb7185" stroke-width="1.3"/>
+  <text x="46" y="114" fill="#fda4af" font-size="16" font-weight="800">A. 상시 즉사기 「붉은 낫 3종」 안전지대 (탑뷰)</text>
+  <text x="46" y="135" fill="#94a3b8" font-size="12">나이트메어 난이도는 붉은 범위 장판이 보이지 않으므로 보스 모션으로 즉시 판단!</text>
+
+  <!-- Sub-diagram 1: Illusion 270 deg -->
+  <rect x="44" y="150" width="162" height="270" rx="10" fill="#0f1323" stroke="#334155"/>
+  <text x="125" y="174" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="800">① 큰 환영 270° 베기</text>
+  <!-- Top-down circle -->
+  <circle cx="125" cy="258" r="62" fill="#ef4444" fill-opacity="0.28" stroke="#ef4444" stroke-width="2"/>
+  <!-- Safe 90 deg wedge on right -->
+  <path d="M125,258 L169,214 A62,62 0 0,1 169,302 Z" fill="#22c55e" fill-opacity="0.45" stroke="#4ade80" stroke-width="2"/>
+  <circle cx="125" cy="258" r="14" fill="#be123c" stroke="#fda4af" stroke-width="2"/>
+  <text x="125" y="263" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="800">보스</text>
+  <text x="84" y="262" text-anchor="middle" fill="#fca5a5" font-size="11" font-weight="800">환영 베기</text>
+  <text x="163" y="262" text-anchor="middle" fill="#bbf7d0" font-size="12" font-weight="800">안전</text>
+  <line x1="125" y1="312" x2="158" y2="274" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#arrowCyan)"/>
+  <text x="125" y="348" text-anchor="middle" fill="#86efac" font-size="12" font-weight="700">🟢 환영 공격 반대편</text>
+  <text x="125" y="368" text-anchor="middle" fill="#cbd5e1" font-size="11.5">(직전 낫 들고 있던 쪽)</text>
+  <text x="125" y="396" text-anchor="middle" fill="#94a3b8" font-size="11">불안하면 시정/외곽 이탈</text>
+
+  <!-- Sub-diagram 2: Throw + Dash + Turn 270 -->
+  <rect x="217" y="150" width="162" height="270" rx="10" fill="#0f1323" stroke="#334155"/>
+  <text x="298" y="174" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="800">② 투척→돌진→뒤돌기</text>
+  <!-- Boss dashed path -->
+  <circle cx="298" cy="258" r="62" fill="#ef4444" fill-opacity="0.28" stroke="#ef4444" stroke-width="2"/>
+  <!-- Safe back wedge (top) after boss turns down -->
+  <path d="M298,258 L254,214 A62,62 0 0,1 342,214 Z" fill="#22c55e" fill-opacity="0.45" stroke="#4ade80" stroke-width="2"/>
+  <circle cx="298" cy="258" r="14" fill="#be123c" stroke="#fda4af" stroke-width="2"/>
+  <text x="298" y="263" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="800">보스</text>
+  <line x1="298" y1="274" x2="298" y2="306" stroke="#f87171" stroke-width="2.5"/>
+  <text x="298" y="315" text-anchor="middle" fill="#fca5a5" font-size="11" font-weight="800">정면 270°</text>
+  <text x="298" y="218" text-anchor="middle" fill="#bbf7d0" font-size="12" font-weight="800">등 뒤 안전</text>
+  <path d="M262,282 Q256,232 292,226" fill="none" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#arrowCyan)"/>
+  <text x="298" y="348" text-anchor="middle" fill="#86efac" font-size="12" font-weight="700">🟢 돌진 후 등 뒤 추격</text>
+  <text x="298" y="368" text-anchor="middle" fill="#cbd5e1" font-size="11.5">1차 투척 낫 경로 회피</text>
+  <text x="298" y="396" text-anchor="middle" fill="#94a3b8" font-size="11">뒤돈 시점 후방이 안전</text>
+
+  <!-- Sub-diagram 3: Teleport 2 slams -->
+  <rect x="390" y="150" width="162" height="270" rx="10" fill="#0f1323" stroke="#334155"/>
+  <text x="471" y="174" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="800">③ 순간이동 2연속 찍기</text>
+  <circle cx="471" cy="258" r="62" fill="#22c55e" fill-opacity="0.28" stroke="#4ade80" stroke-width="2"/>
+  <!-- Red front cone -->
+  <path d="M471,258 L434,308 A62,62 0 0,0 508,308 Z" fill="#ef4444" fill-opacity="0.55" stroke="#f87171" stroke-width="2"/>
+  <circle cx="471" cy="258" r="14" fill="#be123c" stroke="#fda4af" stroke-width="2"/>
+  <text x="471" y="263" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="800">보스</text>
+  <text x="471" y="302" text-anchor="middle" fill="#fecaca" font-size="11" font-weight="800">정면 위험</text>
+  <text x="471" y="220" text-anchor="middle" fill="#bbf7d0" font-size="12" font-weight="800">전방 외 안전</text>
+  <path d="M452,292 Q425,260 444,234" fill="none" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#arrowCyan)"/>
+  <text x="471" y="348" text-anchor="middle" fill="#86efac" font-size="12" font-weight="700">🟢 보스 정면만 회피</text>
+  <text x="471" y="368" text-anchor="middle" fill="#cbd5e1" font-size="11.5">2타는 반드시 즉사 회피</text>
+  <text x="471" y="396" text-anchor="middle" fill="#fbbf24" font-size="11">⭐ 서폿 1타 유도 가능</text>
+
+  <rect x="44" y="432" width="508" height="48" rx="8" fill="#26121b" stroke="#ef4444" stroke-width="1"/>
+  <text x="298" y="454" text-anchor="middle" fill="#fda4af" font-size="13" font-weight="700">🔴 공통 핵심: 붉은 낫은 줄 기믹과 무관하게 상시 등장 · 숙련 전엔 시정 활용 권장</text>
+  <text x="298" y="472" text-anchor="middle" fill="#cbd5e1" font-size="12">나이트메어는 장판이 안 보이므로 보스 팔·환영 방향만 보고 바로 반대편으로 이동하세요.</text>
+
+  <!-- RIGHT PANEL: 240x Giant Nail 4x Just Guard -->
+  <rect x="584" y="84" width="348" height="412" rx="14" fill="#111a2e" stroke="#38bdf8" stroke-width="1.4"/>
+  <text x="602" y="114" fill="#7dd3fc" font-size="16" font-weight="800">B. 「240줄 거대 못」 4연속 저스트 가드</text>
+  <text x="602" y="135" fill="#94a3b8" font-size="12">안전 칸으로 1칸씩 이동하며 저가 4회 · 4타는 못 바로 아래!</text>
+
+  <!-- 5x5 Stylized Tile Grid -->
+  <g transform="translate(623, 152)">
+    <!-- Background grid 5x5 cells (each 54x44) -->
+    <rect x="0" y="0" width="270" height="220" rx="8" fill="#0b1020" stroke="#334155" stroke-width="1.5"/>
+    <!-- Vertical lines -->
+    <line x1="54" y1="0" x2="54" y2="220" stroke="#1e293b"/>
+    <line x1="108" y1="0" x2="108" y2="220" stroke="#1e293b"/>
+    <line x1="162" y1="0" x2="162" y2="220" stroke="#1e293b"/>
+    <line x1="216" y1="0" x2="216" y2="220" stroke="#1e293b"/>
+    <!-- Horizontal lines -->
+    <line x1="0" y1="44" x2="270" y2="44" stroke="#1e293b"/>
+    <line x1="0" y1="88" x2="270" y2="88" stroke="#1e293b"/>
+    <line x1="0" y1="132" x2="270" y2="132" stroke="#1e293b"/>
+    <line x1="0" y1="176" x2="270" y2="176" stroke="#1e293b"/>
+
+    <!-- Danger tiles (red tint around) -->
+    <rect x="2" y="2" width="50" height="40" rx="4" fill="#ef4444" fill-opacity="0.22"/>
+    <rect x="218" y="2" width="50" height="40" rx="4" fill="#ef4444" fill-opacity="0.22"/>
+    <rect x="2" y="178" width="50" height="40" rx="4" fill="#ef4444" fill-opacity="0.22"/>
+    <rect x="218" y="178" width="50" height="40" rx="4" fill="#ef4444" fill-opacity="0.22"/>
+
+    <!-- Boss at Center (col 2, row 1 -> x=108..162, y=44..88) -->
+    <rect x="110" y="46" width="50" height="40" rx="6" fill="#be123c" stroke="#fda4af" stroke-width="1.8"/>
+    <text x="135" y="71" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="800">세르카</text>
+
+    <!-- Giant Nail 1 tile below Boss (col 2, row 2 -> x=108..162, y=88..132) -->
+    <rect x="110" y="90" width="50" height="40" rx="6" fill="#7c3aed" stroke="#c4b5fd" stroke-width="1.8"/>
+    <text x="135" y="115" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="800">거대 못</text>
+
+    <!-- 1st, 2nd, 3rd, 4th Safe Just-Guard sequence -->
+    <rect x="56" y="90" width="50" height="40" rx="6" fill="#22c55e" fill-opacity="0.35" stroke="#4ade80" stroke-width="1.8"/>
+    <text x="81" y="115" text-anchor="middle" fill="#bbf7d0" font-size="12" font-weight="800">1타 저가</text>
+
+    <rect x="56" y="134" width="50" height="40" rx="6" fill="#22c55e" fill-opacity="0.35" stroke="#4ade80" stroke-width="1.8"/>
+    <text x="81" y="159" text-anchor="middle" fill="#bbf7d0" font-size="12" font-weight="800">2타 저가</text>
+
+    <rect x="164" y="134" width="50" height="40" rx="6" fill="#22c55e" fill-opacity="0.35" stroke="#4ade80" stroke-width="1.8"/>
+    <text x="189" y="159" text-anchor="middle" fill="#bbf7d0" font-size="12" font-weight="800">3타 저가</text>
+
+    <!-- 4th fixed spot right below Giant Nail (col 2, row 3 -> x=108..162, y=132..176) -->
+    <rect x="110" y="134" width="50" height="40" rx="6" fill="#f59e0b" fill-opacity="0.4" stroke="#fde047" stroke-width="2.2"/>
+    <text x="135" y="152" text-anchor="middle" fill="#fef08a" font-size="11" font-weight="800">⭐ 4타 고정</text>
+    <text x="135" y="168" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="800">못 바로아래</text>
+
+    <!-- Movement arrows -->
+    <line x1="81" y1="126" x2="81" y2="140" stroke="#fde047" stroke-width="2.4" marker-end="url(#arrowGold)"/>
+    <path d="M98,166 Q135,192 178,168" fill="none" stroke="#38bdf8" stroke-width="2.2" stroke-dasharray="4 3" marker-end="url(#arrowCyan)"/>
+    <line x1="168" y1="154" x2="156" y2="154" stroke="#fde047" stroke-width="2.4" marker-end="url(#arrowGold)"/>
+  </g>
+
+  <!-- Hammer 3 Motions & Tip -->
+  <rect x="602" y="384" width="312" height="96" rx="10" fill="#0f172a" stroke="#334155"/>
+  <text x="616" y="406" fill="#fde047" font-size="13" font-weight="800">⭐ 망치 내려치기 3종 타이밍 주의</text>
+  <text x="616" y="427" fill="#e2e8f0" font-size="12">1) 바로 내려치기 (빠름) · 2) 한 바퀴 돌려 치기</text>
+  <text x="616" y="446" fill="#e2e8f0" font-size="12">3) 염동력 페인트 후 재차 내려치기 (엇박 주의)</text>
+  <text x="616" y="468" fill="#86efac" font-size="12" font-weight="700">🟢 팁: 파티 함께 이동 + 실수 시 성스러운 부적 해제</text>
+</svg>
