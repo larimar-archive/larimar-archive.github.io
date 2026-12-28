@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 730" width="420" height="730" role="img" aria-label="겨울 눈꽃 페스타 룰렛 3P 조합 및 페이토 토큰 교환 우선순위 모바일">
+  <rect width="420" height="730" rx="16" fill="#0b1120"/>
+  <rect x="2" y="2" width="416" height="726" rx="14" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <text x="20" y="34" fill="#fde68a" font-family="'Noto Sans KR', sans-serif" font-size="13" font-weight="800">ROULETTE 3P &amp; PEYTO PRIORITY</text>
+  <text x="20" y="60" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="19.5" font-weight="900">룰렛 3P 공식 &amp; 페이토 교환 순서</text>
+
+  <!-- Roulette -->
+  <rect x="16" y="76" width="388" height="316" rx="14" fill="#1e293b" stroke="#fbbf24" stroke-width="1.8"/>
+  <text x="30" y="104" fill="#fde68a" font-family="'Noto Sans KR', sans-serif" font-size="16" font-weight="900">① 룰렛 하루 최대 3P 최단 공식</text>
+
+  <rect x="30" y="118" width="360" height="54" rx="8" fill="#0f172a" stroke="#38bdf8"/>
+  <text x="44" y="142" fill="#7dd3fc" font-family="'Noto Sans KR', sans-serif" font-size="15" font-weight="900">고정 1P: 게임 플레이 30분 달성</text>
+  <text x="44" y="162" fill="#cbd5e1" font-family="'Noto Sans KR', sans-serif" font-size="13">접속만 유지해도 자동 달성!</text>
+
+  <rect x="30" y="182" width="360" height="122" rx="8" fill="#0f172a" stroke="#fbbf24"/>
+  <text x="44" y="206" fill="#fbbf24" font-family="'Noto Sans KR', sans-serif" font-size="15" font-weight="900">+ 2P 미션 중 1개만 완료</text>
+  <text x="44" y="232" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="14">• 모험가 의뢰 3회 (아크 부스터 포함)</text>
+  <text x="44" y="256" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="14">• 그림자 레이드/어비스 1관문+ (동료 O)</text>
+  <text x="44" y="280" fill="#cbd5e1" font-family="'Noto Sans KR', sans-serif" font-size="14">• 월드 보스 클리어 / 모험섬 보상 획득</text>
+
+  <rect x="30" y="314" width="360" height="64" rx="8" fill="#064e3b"/>
+  <text x="44" y="338" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="14.5" font-weight="900">⭐ 매일 3P 상한 → 룰렛 3회 + 누적 보상</text>
+  <text x="44" y="362" fill="#d1fae5" font-family="'Noto Sans KR', sans-serif" font-size="13.5">게임 내 [모험가 알림판] 배너에서 바로 참여!</text>
+
+  <!-- Peyto Priority -->
+  <rect x="16" y="406" width="388" height="306" rx="14" fill="#1e293b" stroke="#10b981" stroke-width="1.8"/>
+  <text x="30" y="434" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="16" font-weight="900">② 페이토 눈꽃 상점 우선순위 (Alt+=)</text>
+
+  <rect x="30" y="448" width="360" height="70" rx="8" fill="#0f172a" stroke="#f43f5e"/>
+  <text x="44" y="474" fill="#fda4af" font-family="'Noto Sans KR', sans-serif" font-size="15" font-weight="900">1순위: 성장의 비약 &amp; 무구 강화석</text>
+  <text x="44" y="500" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="13.5">2부 동료 육성·파티 전투력 상승 최우선!</text>
+
+  <rect x="30" y="528" width="360" height="70" rx="8" fill="#0f172a" stroke="#fbbf24"/>
+  <text x="44" y="554" fill="#fde68a" font-family="'Noto Sans KR', sans-serif" font-size="15" font-weight="900">2순위: 원정대 구매 한도 품목</text>
+  <text x="44" y="580" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="13.5">각성의 비약은 동료 토벌 수급 가능 → 후순위</text>
+
+  <rect x="30" y="608" width="360" height="88" rx="8" fill="#0f172a" stroke="#38bdf8"/>
+  <text x="44" y="634" fill="#7dd3fc" font-family="'Noto Sans KR', sans-serif" font-size="15" font-weight="900">3순위: 무제한 카드 팩 &amp; 고대의 백금화</text>
+  <text x="44" y="658" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="13.5">남는 토큰 소진용 (환희의 전체 카드 팩)</text>
+  <text x="44" y="682" fill="#fda4af" font-family="'Noto Sans KR', sans-serif" font-size="13" font-weight="700">※ 2027.3.17(수) 점검 전 전량 소진 권장!</text>
+</svg>
