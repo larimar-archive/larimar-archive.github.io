@@ -35,7 +35,7 @@ pubDate: ${pubTimestamp}
 game: ${game}
 postType: 패치요약
 tags: ["업데이트", "패치요약"]
-larimarNote: "이번 업데이트에서 꼭 챙겨야 할 핵심 포인트를 라리마가 정리했어요."
+larimarNote: "이번 업데이트에서 꼭 챙겨야 할 핵심 포인트를 루카가 정리했어요."
 officialSourceName: "${official.name}"
 officialSourceUrl: "${official.url}"
 draft: true

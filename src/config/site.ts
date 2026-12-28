@@ -15,17 +15,17 @@ export const SITE = {
   title: '라리마 아카이브',
   englishTitle: 'Larimar Archive',
   description:
-    '하늘빛 기록관 라리마가 정리하는 마비노기 모바일 · 로스트아크 공식 패치노트 요약, 이벤트 체크리스트, 실전 공략 아카이브.',
+    '라리마 아카이브의 사서 루카가 정리하는 마비노기 모바일 · 로스트아크 공식 패치노트 요약, 이벤트 체크리스트, 실전 공략 아카이브.',
   url: 'https://larimar-archive.github.io',
   lang: 'ko',
   locale: 'ko_KR',
   author: {
-    name: '라리마',
-    englishName: 'Larimar',
-    role: '하늘빛 기록관 (Archivist)',
+    name: '루카',
+    englishName: 'Luka',
+    role: '수석 사서 (Head Librarian)',
     greeting:
-      '안녕하세요, 하늘빛 기록실의 기록관 라리마예요. 길고 복잡한 게임 패치노트와 이벤트를 누구나 3분 만에 이해할 수 있게 정리해 두고 있어요.',
-    avatar: '/images/larimar-avatar.jpg',
+      '안녕하세요, 라리마 아카이브의 사서 루카예요. 길고 복잡한 게임 패치노트와 이벤트를 누구나 3분 만에 이해할 수 있게 정리해 두고 있어요.',
+    avatar: '/images/luka-avatar.jpg',
     banner: '/images/larimar-banner.svg',
   },
   // 애드센스 승인 후 enabled를 true로 바꾸고 clientId와 slot ID를 채우면 자동 활성화됩니다.
