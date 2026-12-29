@@ -4,8 +4,12 @@ Larimar Archive — Automatic Webzine Cover Generator (1280x720)
 Works on both Windows (local) and Linux (Antigravity Cloud VM).
 
 Features:
-- Accepts either a fresh official/generated image (--source <path_or_url>)
-  OR selects a curated topic backdrop from scripts/cover-backdrops/<game>/.
+- Enforces STRICT ZERO-REUSE for cover backdrop artwork via
+  scripts/cover-backdrops/used_backdrops.json (tracked by SHA-256 content hash
+  and relative source path). Any attempt to reuse an already-used official
+  backdrop OR a previously drawn illustration exits with code 2.
+- Accepts a fresh unused official/generated image (--source <path_or_url>)
+  OR selects an UNUSED backdrop from scripts/cover-backdrops/<game>/.
 - Outputs crisp 1280x720 JPEG when Pillow + Korean TTF font are available.
 - Automatically falls back to a self-contained 1280x720 SVG (with embedded
   base64 photo + crisp system Korean typography) when Pillow or Korean TTF
@@ -14,9 +18,11 @@ Features:
 
 import argparse
 import base64
+import datetime
 import hashlib
 import html
 import io
+import json
 import os
 import sys
 import urllib.request
@@ -24,6 +30,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 BACKDROPS_DIR = ROOT / "scripts" / "cover-backdrops"
+LEDGER_PATH = BACKDROPS_DIR / "used_backdrops.json"
 
 W, H = 1280, 720
 
@@ -97,24 +104,119 @@ def find_font(candidates):
     return None
 
 
-def pick_backdrop(game: str, backdrop_arg: str, seed_text: str) -> Path | None:
+def sha256_bytes(data: bytes) -> str:
+    return hashlib.sha256(data).hexdigest()
+
+
+def normalize_source_label(source: str) -> str:
+    if source.startswith("http://") or source.startswith("https://"):
+        return source
+    p = Path(source)
+    try:
+        resolved = p.resolve()
+        return resolved.relative_to(ROOT).as_posix()
+    except Exception:
+        return f"external/{p.name}"
+
+
+def load_ledger() -> dict:
+    if LEDGER_PATH.is_file():
+        try:
+            data = json.loads(LEDGER_PATH.read_text(encoding="utf-8"))
+            if isinstance(data, dict) and isinstance(data.get("entries"), list):
+                return data
+        except Exception:
+            pass
+    return {"version": 1, "entries": []}
+
+
+def save_ledger(ledger: dict):
+    LEDGER_PATH.parent.mkdir(parents=True, exist_ok=True)
+    LEDGER_PATH.write_text(
+        json.dumps(ledger, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
+
+
+def find_reuse_conflict(
+    ledger: dict,
+    img_sha: str,
+    norm_source: str,
+    target_cover: str,
+) -> dict | None:
+    for entry in ledger.get("entries", []):
+        same_hash = bool(img_sha and entry.get("sha256") == img_sha)
+        same_src = bool(norm_source and entry.get("source") == norm_source)
+        if same_hash or same_src:
+            if entry.get("cover") != target_cover:
+                return entry
+    return None
+
+
+def record_ledger_entry(
+    ledger: dict,
+    img_sha: str,
+    norm_source: str,
+    target_cover: str,
+    game: str,
+):
+    now_iso = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    entries = ledger.setdefault("entries", [])
+    for entry in entries:
+        if entry.get("cover") == target_cover:
+            entry["sha256"] = img_sha
+            entry["source"] = norm_source
+            entry["game"] = game
+            entry["recorded_at"] = now_iso
+            save_ledger(ledger)
+            return
+    entries.append(
+        {
+            "sha256": img_sha,
+            "source": norm_source,
+            "cover": target_cover,
+            "game": game,
+            "recorded_at": now_iso,
+        }
+    )
+    save_ledger(ledger)
+
+
+def pick_unused_backdrop(
+    game: str,
+    backdrop_arg: str,
+    seed_text: str,
+    ledger: dict,
+    target_cover: str,
+) -> Path | None:
     game_dir = BACKDROPS_DIR / game
     if not game_dir.is_dir():
         return None
-    files = sorted(
+    all_files = sorted(
         p for p in game_dir.iterdir() if p.suffix.lower() in {".jpg", ".jpeg", ".png", ".webp"}
     )
-    if not files:
+    if not all_files:
         return None
+
+    unused_files: list[Path] = []
+    for f in all_files:
+        norm = normalize_source_label(str(f))
+        h = sha256_bytes(f.read_bytes())
+        if find_reuse_conflict(ledger, h, norm, target_cover) is None:
+            unused_files.append(f)
+
+    if not unused_files:
+        return None
+
     if backdrop_arg and backdrop_arg != "auto":
-        for f in files:
+        for f in unused_files:
             if f.stem == backdrop_arg or f.name == backdrop_arg:
                 return f
-        # substring match
-        for f in files:
+        for f in unused_files:
             if backdrop_arg.lower() in f.stem.lower():
                 return f
-    # Keyword-based smart auto-selection before deterministic hash rotation
+        return None
+
     lower = seed_text.lower()
     keyword_map = {
         "mabinogi-mobile": [
@@ -138,11 +240,11 @@ def pick_backdrop(game: str, backdrop_arg: str, seed_text: str) -> Path | None:
     }
     for keywords, stem in keyword_map.get(game, []):
         if any(k in lower for k in keywords):
-            for f in files:
+            for f in unused_files:
                 if f.stem == stem:
                     return f
     digest = int(hashlib.sha256(seed_text.encode("utf-8")).hexdigest(), 16)
-    return files[digest % len(files)]
+    return unused_files[digest % len(unused_files)]
 
 
 def load_source_bytes(source: str) -> bytes:
@@ -364,25 +466,53 @@ def render_svg_cover(
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Generate a 1280x720 Larimar Archive webzine cover.")
+    parser = argparse.ArgumentParser(
+        description="Generate a 1280x720 Larimar Archive webzine cover (strict zero-reuse enforced)."
+    )
     parser.add_argument("--game", required=True, choices=["mabinogi-mobile", "lostark"])
     parser.add_argument("--title", required=True, help="Short bold Korean title for the cover (10~22 chars)")
     parser.add_argument("--badge", required=True, help="Short uppercase badge text, e.g. 'WINTER FESTIVAL'")
     parser.add_argument("--subtitle", default="", help="Optional short Korean subtitle")
     parser.add_argument("--out", required=True, help="Output file path under public/images/covers/ (.jpg or .svg)")
-    parser.add_argument("--source", default="", help="Optional local path or URL to a fresh official/generated image")
-    parser.add_argument("--backdrop", default="auto", help="Backdrop stem under scripts/cover-backdrops/<game>/ or 'auto'")
+    parser.add_argument("--source", default="", help="Local path or URL to a fresh UNUSED official/generated image")
+    parser.add_argument("--backdrop", default="auto", help="Unused backdrop stem under scripts/cover-backdrops/<game>/ or 'auto'")
     parser.add_argument("--crop", default="", help="Optional rx,ry,rw,rh fractional crop (e.g. 0.40,0,0.48,1)")
     parser.add_argument("--accent", default="auto", help="Accent hex color (e.g. #38bdf8) or 'auto'")
     parser.add_argument("--credit", default="auto", help="Copyright credit text or 'auto'")
+    parser.add_argument(
+        "--original-art",
+        action="store_true",
+        help="Use 'Larimar Archive Illustration' credit for freshly drawn original cover artwork",
+    )
+    parser.add_argument(
+        "--force-reuse",
+        action="store_true",
+        help="Emergency override to bypass the zero-reuse backdrop ledger (NOT recommended)",
+    )
     args = parser.parse_args()
+
+    out_path = Path(args.out)
+    if not out_path.is_absolute():
+        out_path = ROOT / out_path
+
+    try:
+        target_rel_cover = "/" + out_path.relative_to(ROOT / "public").as_posix()
+    except ValueError:
+        target_rel_cover = out_path.as_posix()
 
     cfg = GAME_DEFAULTS[args.game]
     palettes = cfg["palettes"]
     digest = int(hashlib.sha256(f"{args.title}|{args.badge}".encode("utf-8")).hexdigest(), 16)
     auto_accent, bg_hex = palettes[digest % len(palettes)]
     accent_hex = auto_accent if args.accent == "auto" else args.accent
-    credit = cfg["credit"] if args.credit == "auto" else args.credit
+    if args.credit != "auto":
+        credit = args.credit
+    elif args.original_art:
+        credit = "Larimar Archive Illustration"
+    else:
+        credit = cfg["credit"]
+
+    ledger = load_ledger()
 
     img_bytes = None
     img_mime = "image/jpeg"
@@ -397,18 +527,47 @@ def main():
             elif args.source.lower().endswith(".webp"):
                 img_mime = "image/webp"
         except Exception as exc:
-            print(f"[warn] Failed to load --source ({args.source}): {exc}; falling back to backdrop.", file=sys.stderr)
+            print(
+                f"ERROR: Failed to load --source ({args.source}): {exc}. "
+                "Provide a valid unused local image or generate a fresh unique artwork via generate_image.",
+                file=sys.stderr,
+            )
+            sys.exit(2)
 
     if img_bytes is None:
-        bp = pick_backdrop(args.game, args.backdrop, f"{args.title} {args.badge} {args.subtitle}")
-        if bp is not None:
-            img_bytes = bp.read_bytes()
-            used_source = str(bp)
-            img_mime = "image/png" if bp.suffix.lower() == ".png" else "image/jpeg"
+        bp = pick_unused_backdrop(
+            args.game,
+            args.backdrop,
+            f"{args.title} {args.badge} {args.subtitle}",
+            ledger,
+            target_rel_cover,
+        )
+        if bp is None:
+            print(
+                f"ERROR: No unused preset backdrops remain in scripts/cover-backdrops/{args.game}/! "
+                "Zero-reuse policy blocks recycling previous images. "
+                "Provide a brand-new unused official image or draw a brand-new unique illustration via generate_image and pass it via --source.",
+                file=sys.stderr,
+            )
+            sys.exit(2)
+        img_bytes = bp.read_bytes()
+        used_source = str(bp)
+        img_mime = "image/png" if bp.suffix.lower() == ".png" else "image/jpeg"
 
-    out_path = Path(args.out)
-    if not out_path.is_absolute():
-        out_path = ROOT / out_path
+    img_sha = sha256_bytes(img_bytes)
+    norm_source = normalize_source_label(used_source or "")
+
+    if not args.force_reuse:
+        conflict = find_reuse_conflict(ledger, img_sha, norm_source, target_rel_cover)
+        if conflict is not None:
+            print(
+                f"ERROR: Backdrop reuse blocked! This image (source='{norm_source}', sha256={img_sha[:12]}...) "
+                f"was ALREADY used for '{conflict.get('cover')}'. "
+                "Zero-reuse policy forbids reusing official OR previously generated illustrations. "
+                "Generate a brand-new unique artwork via generate_image or supply a new unused image via --source.",
+                file=sys.stderr,
+            )
+            sys.exit(2)
 
     # Check if Pillow + Korean TTF font are available for crisp JPEG rendering
     can_render_jpg = False
@@ -450,10 +609,13 @@ def main():
             bg_hex=bg_hex,
         )
 
-    rel_public = final_path.relative_to(ROOT / "public").as_posix()
-    print(f"GENERATED_COVER: /{rel_public}")
+    rel_public = "/" + final_path.relative_to(ROOT / "public").as_posix()
+    record_ledger_entry(ledger, img_sha, norm_source, rel_public, args.game)
+
+    print(f"GENERATED_COVER: {rel_public}")
     if used_source:
-        print(f"SOURCE_BACKDROP: {used_source}")
+        print(f"SOURCE_BACKDROP: {norm_source}")
+    print(f"BACKDROP_SHA256: {img_sha[:16]}")
 
 
 if __name__ == "__main__":

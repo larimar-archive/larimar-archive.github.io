@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "sha256": "d504dbe77c3dacfb8759dcf8d16937ebf176b8b29c3912cde05928d360658e19",
+      "source": "scripts/cover-backdrops/mabinogi-mobile/abyss-dungeon.jpg",
+      "cover": "/images/covers/post-mabi-abyss.jpg",
+      "game": "mabinogi-mobile",
+      "recorded_at": "2026-12-29T04:00:02Z"
+    },
+    {
+      "sha256": "0a514a2bf6afc4b4c3a3993ef2f1c23f33b1e66f9f1f52ffb477579ce5202314",
+      "source": "scripts/cover-backdrops/mabinogi-mobile/cozy-cat.jpg",
+      "cover": "/images/covers/2026-12-28-season3-erin-shop-strange-cat-guide.jpg",
+      "game": "mabinogi-mobile",
+      "recorded_at": "2026-12-29T04:00:02Z"
+    },
+    {
+      "sha256": "05992365ebdce8767588e9bcd3bf4b7eca45fb1fca4d68fba71982d39c531d96",
+      "source": "scripts/cover-backdrops/mabinogi-mobile/erin-routine.jpg",
+      "cover": "/images/covers/post-mabi-routine.jpg",
+      "game": "mabinogi-mobile",
+      "recorded_at": "2026-12-29T04:00:02Z"
+    },
+    {
+      "sha256": "48e0d4e1f2945cd1cc0cbb5a0f8949050c6b61fc98c44562617240b2d5a682d7",
+      "source": "scripts/cover-backdrops/mabinogi-mobile/glan-snow.jpg",
+      "cover": "/images/covers/post-mabi-season3.jpg",
+      "game": "mabinogi-mobile",
+      "recorded_at": "2026-12-29T04:00:02Z"
+    },
+    {
+      "sha256": "50733019120589d81ad046f781c2809629d2636b40da178ae6994f47b68f592f",
+      "source": "scripts/cover-backdrops/mabinogi-mobile/krataea-raid.jpg",
+      "cover": "/images/covers/post-mabi-krataea.jpg",
+      "game": "mabinogi-mobile",
+      "recorded_at": "2026-12-29T04:00:02Z"
+    },
+    {
+      "sha256": "7a0e1697ee882f81587886711a36ad8591760e27c064b061d0f87139025b2ff3",
+      "source": "scripts/cover-backdrops/mabinogi-mobile/life-sheep.jpg",
+      "cover": "/images/covers/2026-12-27-dec28-raid-loot-red-sheep-events-guide.jpg",
+      "game": "mabinogi-mobile",
+      "recorded_at": "2026-12-29T04:00:02Z"
+    },
+    {
+      "sha256": "1abc15066fa44dbd007f17c5ac88572553bc3fb8fe5427de674df306229e066a",
+      "source": "scripts/cover-backdrops/mabinogi-mobile/rune-magic.jpg",
+      "cover": "/images/covers/post-mabi-rune.jpg",
+      "game": "mabinogi-mobile",
+      "recorded_at": "2026-12-29T04:00:02Z"
+    },
+    {
+      "sha256": "61969db2cfc2993416a3865a55270613eb1b20dd4ccf91e820146bd17459778d",
+      "source": "scripts/cover-backdrops/mabinogi-mobile/skath-raid.jpg",
+      "cover": "/images/covers/2026-12-28-red-moon-skath-raid-guide.jpg",
+      "game": "mabinogi-mobile",
+      "recorded_at": "2026-12-29T04:00:02Z"
+    },
+    {
+      "sha256": "167d7ba99566c0cda4f1a375d0e7759fc895c7906e42e4a837331a78a39ec89d",
+      "source": "scripts/cover-backdrops/mabinogi-mobile/winter-snowman.jpg",
+      "cover": "/images/covers/post-mabi-winter-festival.jpg",
+      "game": "mabinogi-mobile",
+      "recorded_at": "2026-12-29T04:00:02Z"
+    },
+    {
+      "sha256": "4b5d123d5c69989b6d33afe9b17263f25c51901beb03dcfba4de11365148670a",
+      "source": "scripts/cover-backdrops/lostark/citadel-orig.jpg",
+      "cover": "/images/covers/2026-12-27-horizon-cathedral-arsenos-boss-guide.jpg",
+      "game": "lostark",
+      "recorded_at": "2026-12-29T04:00:02Z"
+    },
+    {
+      "sha256": "94a8837769b46dfcecf4777404a87733f8a404eba8af7e0041a1f981340935a3",
+      "source": "scripts/cover-backdrops/lostark/forge-orig.jpg",
+      "cover": "/images/covers/2026-12-26-part2-growth-management-combat-power-guide.jpg",
+      "game": "lostark",
+      "recorded_at": "2026-12-29T04:00:02Z"
+    },
+    {
+      "sha256": "2cca1a124bd2bd7a318e984f05d782abbaf67157060816472bfcd3664bd44317",
+      "source": "scripts/cover-backdrops/lostark/kazeros-abyss.jpg",
+      "cover": "/images/covers/post-loa-director-letter.jpg",
+      "game": "lostark",
+      "recorded_at": "2026-12-29T04:00:02Z"
+    },
+    {
+      "sha256": "344876443978fad73cf21809d77c2da25ce027306c043cfc20d36b0df45114c5",
+      "source": "scripts/cover-backdrops/lostark/part2-sacria.jpg",
+      "cover": "/images/covers/post-loa-part2.jpg",
+      "game": "lostark",
+      "recorded_at": "2026-12-29T04:00:02Z"
+    },
+    {
+      "sha256": "4b146585eb559f4dd912a2304e2341e62629e27381636f0ee6f6f82e99a0a700",
+      "source": "scripts/cover-backdrops/lostark/serka-raid.jpg",
+      "cover": "/images/covers/2026-12-28-shadow-raid-serka-guide.jpg",
+      "game": "lostark",
+      "recorded_at": "2026-12-29T04:00:02Z"
+    },
+    {
+      "sha256": "aa4df254df5b1479e330a0bb30ffece7265d77cd255d3a83334bf6c1f4af16aa",
+      "source": "scripts/cover-backdrops/lostark/tracer-key.jpg",
+      "cover": "/images/covers/post-loa-tracer.jpg",
+      "game": "lostark",
+      "recorded_at": "2026-12-29T04:00:02Z"
+    },
+    {
+      "sha256": "fc6294690c72258824a8c396fc707933448f10253d5c76306de1578a02bd3720",
+      "source": "scripts/cover-backdrops/lostark/tracer-night.jpg",
+      "cover": "/images/covers/post-loa-tracer-build.jpg",
+      "game": "lostark",
+      "recorded_at": "2026-12-29T04:00:02Z"
+    },
+    {
+      "sha256": "9d1600810fc896fdd09cfd94091c5c36d2a2cc275e884b377d091408b684e3b3",
+      "source": "scripts/cover-backdrops/lostark/winter-festival.jpg",
+      "cover": "/images/covers/2026-12-28-lostark-winter-snow-festa-events-guide.jpg",
+      "game": "lostark",
+      "recorded_at": "2026-12-29T04:00:02Z"
+    },
+    {
+      "sha256": "b3c1f98663581113090310e5d48743aac41b4509bd15b41f3f3cd9ab34dd31a0",
+      "source": "external/s3_soulstream_constellation_art_1798516769619.jpg",
+      "cover": "/images/covers/2026-12-29-season3-combat-power-soulstream-growth-guide.jpg",
+      "game": "mabinogi-mobile",
+      "recorded_at": "2026-12-29T04:24:59Z"
+    }
+  ]
+}

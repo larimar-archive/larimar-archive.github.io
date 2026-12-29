@@ -70,18 +70,22 @@
 ## 5. SEO & 글 구성 포맷
 - **파일명:** `YYYY-MM-DD-english-kebab-slug.md`
 - **필수 프론트매터:** `title`, `description`(80~140자), `pubDate`(반드시 **시:분+09:00 포함**, 예: `2026-12-26T15:00:00+09:00` — 같은 날 여러 편 올려도 최근 등록순으로 정확히 정렬되도록 유지. 수정 시 `pubDate`는 건드리지 않고 `updatedDate`만 기록), `game`, `postType`(`패치요약` | `공략·가이드` | `육성·효율` | `이벤트·쿠폰` | `체크리스트` — 레이드·어비스·보스 실전 공략은 `공략·가이드`, 복귀·세팅·룬·물물교환·성장 효율 정리글은 `육성·효율`), `tags`(4~6개), `heroImage`(아래 자동 커버 생성기로 매 글마다 고유하게 생성한 `/images/covers/YYYY-MM-DD-<slug>.jpg` 또는 `.svg`), `heroAlt`, `larimarNote`, `officialSourceName`, `officialSourceUrl`, `draft: false`
-- **전용 커버 자동 생성 규칙 (커버 중복 재탕 금지!):**
-  - 기존 글에서 이미 사용 중인 `public/images/covers/` 파일을 그대로 재사용하지 말고, 매 글마다 저장소 내 `scripts/generate_cover.py`로 해당 글 전용 웹진 커버를 새로 생성하세요!
+- **전용 커버 1글 1고유 배경 원칙 (배경 이미지 재탕 전면 금지!):**
+  - 완성된 `public/images/covers/` 파일은 물론, **배경으로 한 번 사용한 공식 이미지나 직접 그린 일러스트도 다른 글에 절대 재사용하지 않습니다!** (`scripts/cover-backdrops/used_backdrops.json`에 SHA-256 해시와 경로가 자동 기록되며, `scripts/generate_cover.py`가 재탕 시도 시 자동으로 오류 종료해 차단합니다.)
+  - **1순위 (미사용 공식 이미지):** 아직 한 번도 사용하지 않은 새로운 공식 일러스트·패치 키비주얼·유튜브 HD 썸네일이 확보되면 `--source`로 전달해 합성합니다.
+  - **2순위 (공식·비공식 참고 기반 신규 일러스트 제작):** 미사용 공식 이미지가 없거나 원격 환경 제약으로 직접 내려받을 수 없을 때는, **해당 글 주제(보스·지역·시스템)의 공식/비공식 시각 자료를 참고해 매 글마다 완전히 새로운 16:9 전용 일러스트를 새로 생성(`generate_image`, 텍스트·로고 없음)**한 뒤 `--source <신규 이미지 경로> --original-art`로 합성합니다. **한 번 그린 일러스트 역시 다른 글에 절대 재탕하지 않습니다.**
   - 실행 예시:
     ```bash
     python3 scripts/generate_cover.py \
       --game <mabinogi-mobile|lostark> \
-      --badge "<짧은 영문 배지, 예: WINTER FESTIVAL>" \
+      --source "<미사용 공식 이미지 또는 이번에 새로 그린 16:9 일러스트 경로>" \
+      --original-art \
+      --badge "<짧은 영문 배지, 예: SEASON 3 GROWTH>" \
       --title "<짧은 한글 커버 제목 (10~20자)>" \
       --subtitle "<핵심 키워드 한 줄>" \
       --out "public/images/covers/YYYY-MM-DD-<slug>.jpg"
     ```
-  - 해당 패치/이벤트의 공식 이미지 파일이나 URL이 확보되면 `--source <파일경로 또는 URL>`을 함께 넘겨 새 공식 아트로 보정·합성할 수 있으며, 원격 환경에서 외부 이미지 다운로드가 막혀 있으면 `--backdrop auto`가 `scripts/cover-backdrops/<game>/`에서 주제에 맞는 고화질 배경을 자동 선택해 새 제목·배지·색상으로 전용 커버를 생성합니다. (리눅스 원격 VM에 한글 폰트나 Pillow가 없으면 스크립트가 자동으로 고해상도 `.svg` 커버를 생성하고 `GENERATED_COVER: /images/covers/...` 경로를 출력하므로, 출력된 실제 경로를 그대로 `heroImage`에 넣으세요!)
+  - 출력된 `GENERATED_COVER: /images/covers/...` 실제 경로를 `heroImage`에 지정하고, `scripts/cover-backdrops/used_backdrops.json` 변경분도 함께 커밋합니다.
 - **시각 자료 규칙 (삭막한 텍스트 금지 & 패턴별 전술 도식 분산 삽입):**
   - 글 상단 요약 인포그래픽 1장에만 그치지 말고, **레이드·어비스·던전·보스 공략 글은 반드시 패턴/구간별로 소제목을 세분화하고 본문 중간중간에 자체 제작 탑뷰 전술 도식 SVG를 3~4장 이상 분산 삽입**합니다! (패치요약·일반 가이드도 최소 1~2장 이상 삽입)
   - 전술 도식 SVG 구성 원칙: **🔴 빨간색 = 위험 장판/즉사 구역**, **🟢 초록/하늘색 = 안전지대/정답 위치**, **➡️ 밝은 화살표 = 파티원 이동·유인 동선**, **⭐ 강조 배지 = 브레이크·극딜 타이밍**으로 한눈에 직관적으로 이해되게 그립니다.
