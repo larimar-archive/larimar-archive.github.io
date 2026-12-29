@@ -10,8 +10,8 @@
   <rect x="18" y="18" width="924" height="444" rx="14" fill="none" stroke="#243b5c" stroke-width="1.5"/>
 
   <!-- Header -->
-  <rect x="36" y="34" width="196" height="28" rx="14" fill="#12312a" stroke="#34d399" stroke-width="1.2"/>
-  <text x="134" y="53" text-anchor="middle" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="13" font-weight="700">AUTO GROWTH &amp; BAG SAFETY</text>
+  <rect x="36" y="34" width="228" height="28" rx="14" fill="#12312a" stroke="#34d399" stroke-width="1.2"/>
+  <text x="150" y="53" text-anchor="middle" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="13" font-weight="700">AUTO GROWTH &amp; BAG SAFETY</text>
   <text x="36" y="90" fill="#f8fafc" font-family="'Noto Sans KR', sans-serif" font-size="24" font-weight="800">모험가 키우기 소모량 비교 &amp; 가방 정리(연어 초밥) 주의사항</text>
   <text x="36" y="114" fill="#94a3b8" font-family="'Noto Sans KR', sans-serif" font-size="14">시즌 3 오프라인 자동 성장 효율과 복귀 보상 '신비한 연어 초밥' 실수 방지 핵심 체크</text>
 

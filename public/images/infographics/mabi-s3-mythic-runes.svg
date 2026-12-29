@@ -37,7 +37,7 @@
     <text x="284" y="304" fill="#ffffff" font-size="18" font-weight="800">어둠이 내린 바다</text>
     <text x="284" y="330" fill="#fef08a" font-size="13" font-weight="700">• 최종 피해 +40% (치피-20%)</text>
     <text x="284" y="354" fill="#d8eeff" font-size="13">• 생존기/이동기 800% 피해</text>
-    <text x="284" y="378" fill="#fca5a5" font-size="13" font-weight="700">• 이동기→방어구 파괴(받피+10%)</text>
+    <text x="284" y="378" fill="#fca5a5" font-size="12" font-weight="700">• 이동기→방어구 파괴(받피+10%)</text>
 
     <rect x="488" y="252" width="204" height="168" rx="14" fill="#112242" stroke="#34d399" />
     <text x="504" y="278" fill="#6ee7b7" font-size="12.5" font-weight="800">방어구 · 용</text>

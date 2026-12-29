@@ -72,6 +72,6 @@
     <rect x="714" y="246" width="194" height="78" rx="8" fill="#173026" stroke="#34d399" />
     <text x="724" y="268" fill="#fde047" font-size="13" font-weight="800">⭐ 직후 '종 파괴' 극딜 타임!</text>
     <text x="724" y="290" fill="#dcfce7" font-size="12.5">1. 보라색 무력화 게이지 삭감</text>
-    <text x="724" y="310" fill="#dcfce7" font-size="12.5">2. 종 부위 파괴(파폭) → 긴 그로기</text>
+    <text x="724" y="310" fill="#dcfce7" font-size="11.5">2. 종 부위 파괴(파폭) → 긴 그로기</text>
   </g>
 </svg>

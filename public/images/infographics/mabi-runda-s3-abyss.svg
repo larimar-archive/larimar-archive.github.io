@@ -13,8 +13,8 @@
 
     <!-- Zone 1: Erilak -->
     <rect x="48" y="116" width="276" height="292" rx="16" fill="#0d2545" stroke="#38bdf8" stroke-width="1.5" />
-    <rect x="66" y="132" width="136" height="24" rx="12" fill="#0284c7" fill-opacity="0.3" />
-    <text x="134" y="149" text-anchor="middle" fill="#7dd3fc" font-size="12" font-weight="700">1구역 · 해저에 버려진 신전</text>
+    <rect x="66" y="132" width="184" height="24" rx="12" fill="#0284c7" fill-opacity="0.3" />
+    <text x="158" y="149" text-anchor="middle" fill="#7dd3fc" font-size="12" font-weight="700">1구역 · 해저에 버려진 신전</text>
     <text x="66" y="182" fill="#ffffff" font-size="20" font-weight="800">최종 보스: 에릴라크</text>
 
     <rect x="64" y="198" width="244" height="54" rx="10" fill="#10305a" />

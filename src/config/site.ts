@@ -65,6 +65,7 @@ export const SITE = {
   },
   social: {
     github: 'https://github.com/larimar-archive',
+    x: 'https://x.com/larimar_archive',
   },
 } as const;
 
