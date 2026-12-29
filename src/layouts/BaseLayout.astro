@@ -31,7 +31,9 @@ const {
 
 const pageTitle = title ? `${title} | ${SITE.title}` : `${SITE.title} — ${SITE.englishTitle}`;
 const canonicalURL = new URL(canonicalPath ?? Astro.url.pathname, SITE.url);
-const ogImageURL = new URL(ogImage ?? SITE.author.avatar, SITE.url);
+const ogImageURL = new URL(ogImage ?? SITE.ogImage, SITE.url);
+const logoURL = new URL(SITE.author.avatar, SITE.url);
+const isDefaultOg = !ogImage;
 const pathname = Astro.url.pathname;
 
 const navItems = [
@@ -49,6 +51,7 @@ const jsonLd =
         '@type': 'BlogPosting',
         headline: title ?? SITE.title,
         description,
+        image: ogImageURL.toString(),
         datePublished: pubDate?.toISOString(),
         dateModified: (updatedDate ?? pubDate)?.toISOString(),
         author: {
@@ -60,7 +63,7 @@ const jsonLd =
           name: SITE.title,
           logo: {
             '@type': 'ImageObject',
-            url: ogImageURL.toString(),
+            url: logoURL.toString(),
           },
         },
         mainEntityOfPage: canonicalURL.toString(),
@@ -114,8 +117,12 @@ const breadcrumbJsonLd =
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonicalURL.toString()} />
     <meta property="og:image" content={ogImageURL.toString()} />
+    <meta property="og:image:width" content={isDefaultOg ? '1200' : '1280'} />
+    <meta property="og:image:height" content={isDefaultOg ? '630' : '720'} />
+    <meta property="og:image:alt" content={pageTitle} />
     <meta property="og:locale" content={SITE.locale} />
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content={ogImageURL.toString()} />
 
     <!-- Korean Webfont (Pretendard) -->
     <link

@@ -36,6 +36,7 @@ export const SITE = {
   url: 'https://larimar-archive.github.io',
   lang: 'ko',
   locale: 'ko_KR',
+  ogImage: '/images/og-larimar-wide.jpg',
   author: {
     name: '루카 기록관',
     englishName: 'Luka',
