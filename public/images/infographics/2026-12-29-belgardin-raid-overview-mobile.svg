@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 840" width="420" height="840" role="img" aria-label="벨가르딘 2부 입장 컷 및 1·2관문 타임라인 모바일">
+  <defs>
+    <linearGradient id="bgBM1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#1b132a"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="420" height="840" rx="16" fill="url(#bgBM1)"/>
+  <rect x="12" y="12" width="396" height="816" rx="12" fill="none" stroke="#3b264d" stroke-width="1.5"/>
+
+  <rect x="24" y="26" width="184" height="28" rx="14" fill="#311528" stroke="#f87171" stroke-width="1.2"/>
+  <text x="116" y="45" text-anchor="middle" fill="#fca5a5" font-family="'Noto Sans KR', sans-serif" font-size="13" font-weight="800">SHADOW RAID II · PART 2</text>
+  <text x="24" y="82" fill="#f8fafc" font-family="'Noto Sans KR', sans-serif" font-size="22" font-weight="800">벨가르딘 2부 입장 컷 &amp; 기믹표</text>
+  <text x="24" y="106" fill="#cbd5e1" font-family="'Noto Sans KR', sans-serif" font-size="15">8인 2관문 · 1관 인간/2관 고대 (성 속성 취약)</text>
+
+  <!-- Difficulty Card -->
+  <rect x="24" y="124" width="372" height="224" rx="12" fill="#122138" stroke="#38bdf8" stroke-width="1.6"/>
+  <text x="40" y="152" fill="#7dd3fc" font-family="'Noto Sans KR', sans-serif" font-size="17" font-weight="800">2부 난이도별 입장 레벨 · 전투력</text>
+  <text x="40" y="182" fill="#34d399" font-family="'Noto Sans KR', sans-serif" font-size="15.5" font-weight="800">🟢 노말 (동료): Lv.1715 · 전투력 2,000</text>
+  <text x="40" y="204" fill="#cbd5e1" font-family="'Noto Sans KR', sans-serif" font-size="14">  40,000G 귀속 · 2관 360줄 삭제</text>
+  <text x="40" y="234" fill="#38bdf8" font-family="'Noto Sans KR', sans-serif" font-size="15.5" font-weight="800">🔵 하드 (동료/파티): Lv.1740 · 3,400</text>
+  <text x="40" y="264" fill="#fbbf24" font-family="'Noto Sans KR', sans-serif" font-size="15.5" font-weight="800">⭐ 마스터 (동료/파티): Lv.1765 · 5,700</text>
+  <text x="40" y="294" fill="#f87171" font-family="'Noto Sans KR', sans-serif" font-size="15.5" font-weight="800">🔴 나이트메어 (파티): Lv.1790 · 8,800</text>
+  <text x="40" y="324" fill="#fca5a5" font-family="'Noto Sans KR', sans-serif" font-size="14.5">• 혼돈 즉사: 하드 10스택 / 나메 6스택!</text>
+
+  <!-- Gate 1 -->
+  <rect x="24" y="364" width="372" height="202" rx="12" fill="#131c33" stroke="#38bdf8" stroke-width="1.6"/>
+  <text x="40" y="392" fill="#7dd3fc" font-family="'Noto Sans KR', sans-serif" font-size="17" font-weight="800">1관문 · 죽음의 계율자, 벨가르딘 (10분)</text>
+  <text x="40" y="422" fill="#fde047" font-family="'Noto Sans KR', sans-serif" font-size="15.5" font-weight="700">• 240줄: 1차 지형 축소 · 관 카운터/저가</text>
+  <text x="40" y="450" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="15.5">• 195줄: 70초 딜 타임어택 (관 레이저 회피)</text>
+  <text x="40" y="478" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="15.5">• 120줄: 2차 지형 축소 · 관 3개 뒤 엄폐</text>
+  <text x="40" y="506" fill="#fca5a5" font-family="'Noto Sans KR', sans-serif" font-size="15.5" font-weight="700">• 75줄: 1·6·11시 3체 동시 무력화 (핵심!)</text>
+  <text x="40" y="540" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="14.5">→ 홀딩 저스트 가드: 끝날 때까지 G키 유지!</text>
+
+  <!-- Gate 2 -->
+  <rect x="24" y="582" width="372" height="230" rx="12" fill="#1b142c" stroke="#f87171" stroke-width="1.6"/>
+  <text x="40" y="610" fill="#fca5a5" font-family="'Noto Sans KR', sans-serif" font-size="17" font-weight="800">2관문 · 페투스 안 크라그마 (13분·낙사)</text>
+  <text x="40" y="640" fill="#fde047" font-family="'Noto Sans KR', sans-serif" font-size="15.5" font-weight="700">• 360줄: 4방향 광신도 (구슬 2저가+카운터)</text>
+  <text x="40" y="668" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="15.5">• 320줄: 외곽 쫄→4광신도→크라그마 무력</text>
+  <text x="40" y="696" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="15.5">• 280줄: 저가 3회 카운터 참고 딜→외곽 안전</text>
+  <text x="40" y="724" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="15.5">• 240/140줄: 1·2차 지파 (낙사·잡기 주의)</text>
+  <text x="40" y="752" fill="#7dd3fc" font-family="'Noto Sans KR', sans-serif" font-size="15.5">• 200줄: 사이드뷰 무력화 (촉수·레이저 회피)</text>
+  <text x="40" y="782" fill="#fca5a5" font-family="'Noto Sans KR', sans-serif" font-size="15.5" font-weight="700">• 100줄: 피자 무력화 + 양옆 염동력 장판</text>
+</svg>

@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" role="img" aria-label="벨가르딘 1관문 120줄 관 뒤 엄폐 및 75줄 3체 동시 무력화 탑뷰 전술 도식">
+  <defs>
+    <linearGradient id="bgG1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#17192f"/>
+    </linearGradient>
+    <marker id="arrG1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#fde047"/>
+    </marker>
+  </defs>
+
+  <rect width="960" height="520" rx="18" fill="url(#bgG1)"/>
+  <rect x="18" y="18" width="924" height="484" rx="14" fill="none" stroke="#2c3554" stroke-width="1.5"/>
+
+  <rect x="36" y="34" width="168" height="28" rx="14" fill="#172d4a" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="120" y="53" text-anchor="middle" fill="#7dd3fc" font-family="'Noto Sans KR', sans-serif" font-size="13" font-weight="800">GATE 1 TOP-VIEW</text>
+  <text x="36" y="90" fill="#f8fafc" font-family="'Noto Sans KR', sans-serif" font-size="24" font-weight="800">1관문 핵심 전술 도식 — 120줄 관 엄폐 &amp; 75줄 3체 동시 무력화</text>
+  <text x="36" y="114" fill="#94a3b8" font-family="'Noto Sans KR', sans-serif" font-size="14">🔴 빨강 = 사령의 저주·위험 장판 | 🟢 초록 = 안전지대·엄폐 | ➡️ 화살표 = 이동·저가 방향 | ⭐ 무력화 마무리</text>
+
+  <!-- Left Arena: 240/120줄 Terrain Shrink & Coffin Cover -->
+  <rect x="36" y="136" width="434" height="346" rx="14" fill="#10182b" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="54" y="166" fill="#7dd3fc" font-family="'Noto Sans KR', sans-serif" font-size="16" font-weight="800">① 240줄·120줄 지형 축소 &amp; 관 3개 엄폐</text>
+
+  <!-- Outer Curse Zone (Red) -->
+  <circle cx="253" cy="306" r="120" fill="#ef4444" fill-opacity="0.22" stroke="#f87171" stroke-width="2.5" stroke-dasharray="7 5"/>
+  <text x="253" y="204" text-anchor="middle" fill="#fca5a5" font-family="'Noto Sans KR', sans-serif" font-size="11.5" font-weight="800">🔴 외곽: 지속 피해 + 사령의 저주(시야 제한)</text>
+
+  <!-- Inner Playable Zone -->
+  <circle cx="253" cy="306" r="88" fill="#15223b" stroke="#38bdf8" stroke-width="1.6"/>
+  <!-- Boss Blast Red Rays -->
+  <path d="M253 306 L195 235 L220 220 Z" fill="#ef4444" fill-opacity="0.35"/>
+  <path d="M253 306 L315 375 L285 390 Z" fill="#ef4444" fill-opacity="0.35"/>
+
+  <!-- 3 Coffins + Safe Pocket (Top-Right) -->
+  <rect x="285" y="246" width="14" height="28" rx="3" transform="rotate(35 292 260)" fill="#7f1d1d" stroke="#fca5a5" stroke-width="1.4"/>
+  <rect x="303" y="264" width="14" height="28" rx="3" transform="rotate(35 310 278)" fill="#7f1d1d" stroke="#fca5a5" stroke-width="1.4"/>
+  <path d="M294 238 L340 248 L328 294 L300 264 Z" fill="#34d399" fill-opacity="0.32" stroke="#34d399" stroke-width="2"/>
+  <text x="322" y="264" text-anchor="middle" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="11.5" font-weight="800">🟢 엄폐</text>
+
+  <!-- 3 Coffins + Safe Pocket (Bottom-Left) -->
+  <rect x="190" y="330" width="14" height="28" rx="3" transform="rotate(35 197 344)" fill="#7f1d1d" stroke="#fca5a5" stroke-width="1.4"/>
+  <rect x="208" y="348" width="14" height="28" rx="3" transform="rotate(35 215 362)" fill="#7f1d1d" stroke="#fca5a5" stroke-width="1.4"/>
+  <path d="M168 332 L198 358 L216 376 L176 372 Z" fill="#34d399" fill-opacity="0.32" stroke="#34d399" stroke-width="2"/>
+  <text x="188" y="362" text-anchor="middle" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="11.5" font-weight="800">🟢 엄폐</text>
+
+  <!-- Boss Center -->
+  <circle cx="253" cy="306" r="24" fill="#991b1b" stroke="#fde047" stroke-width="2.2"/>
+  <text x="253" y="303" text-anchor="middle" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="11" font-weight="800">벨가르딘</text>
+  <text x="253" y="317" text-anchor="middle" fill="#fde047" font-family="'Noto Sans KR', sans-serif" font-size="10" font-weight="700">마지막 저가</text>
+
+  <!-- Movement Arrows -->
+  <path d="M253 276 Q278 265 304 260" fill="none" stroke="#fde047" stroke-width="2.4" marker-end="url(#arrG1)"/>
+  <path d="M225 322 Q208 338 194 352" fill="none" stroke="#fde047" stroke-width="2.4" marker-end="url(#arrG1)"/>
+
+  <text x="54" y="452" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="12.5">• 120줄: 관 3개 뒤 안전지대(총 2곳) 엄폐 → 4방향 회피 → 보스 저가</text>
+  <text x="54" y="470" fill="#fca5a5" font-family="'Noto Sans KR', sans-serif" font-size="12">[하드·나메 주의] 숨기 직전·직후 관 저스트 가드 추가!</text>
+
+  <!-- Right Arena: 75줄 Simultaneous Stagger -->
+  <rect x="490" y="136" width="434" height="346" rx="14" fill="#10182b" stroke="#fbbf24" stroke-width="1.6"/>
+  <text x="508" y="166" fill="#fbbf24" font-family="'Noto Sans KR', sans-serif" font-size="16" font-weight="800">② 75줄 분신 3체 동시 무력화 (1·6·11시)</text>
+
+  <circle cx="707" cy="306" r="118" fill="#15223b" stroke="#475569" stroke-width="1.8"/>
+
+  <!-- 11 o'clock Clone -->
+  <circle cx="648" cy="252" r="24" fill="#3b1d5a" stroke="#fbbf24" stroke-width="2"/>
+  <text x="648" y="250" text-anchor="middle" fill="#fde047" font-family="'Noto Sans KR', sans-serif" font-size="11.5" font-weight="800">11시 분신</text>
+  <text x="648" y="264" text-anchor="middle" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="10" font-weight="700">⭐ 90% 대기</text>
+
+  <!-- 1 o'clock Clone -->
+  <circle cx="766" cy="252" r="24" fill="#3b1d5a" stroke="#fbbf24" stroke-width="2"/>
+  <text x="766" y="250" text-anchor="middle" fill="#fde047" font-family="'Noto Sans KR', sans-serif" font-size="11.5" font-weight="800">1시 분신</text>
+  <text x="766" y="264" text-anchor="middle" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="10" font-weight="700">⭐ 90% 대기</text>
+
+  <!-- 6 o'clock Main -->
+  <circle cx="707" cy="364" r="26" fill="#7f1d1d" stroke="#fbbf24" stroke-width="2.2"/>
+  <text x="707" y="362" text-anchor="middle" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="11.5" font-weight="800">6시 본체</text>
+  <text x="707" y="376" text-anchor="middle" fill="#fde047" font-family="'Noto Sans KR', sans-serif" font-size="10" font-weight="700">⭐ 동시 컷!</text>
+
+  <!-- Sync triangle -->
+  <polygon points="648,252 766,252 707,364" fill="none" stroke="#34d399" stroke-width="1.8" stroke-dasharray="5 4"/>
+  <text x="707" y="298" text-anchor="middle" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="12" font-weight="800">신호 맞춰 동시 무력!</text>
+  <text x="707" y="314" text-anchor="middle" fill="#fca5a5" font-family="'Noto Sans KR', sans-serif" font-size="11">(시차 크면 게이지 초기화)</text>
+
+  <!-- Outer Orbs incoming -->
+  <circle cx="595" cy="306" r="12" fill="#f87171" stroke="#fde047" stroke-width="2"/>
+  <line x1="609" y1="306" x2="646" y2="306" stroke="#fde047" stroke-width="2.5" marker-end="url(#arrG1)"/>
+  <text x="562" y="330" text-anchor="middle" fill="#fca5a5" font-family="'Noto Sans KR', sans-serif" font-size="11" font-weight="700">외곽 구슬</text>
+  <text x="562" y="344" text-anchor="middle" fill="#fde047" font-family="'Noto Sans KR', sans-serif" font-size="11" font-weight="700">저가 필수!</text>
+
+  <circle cx="819" cy="306" r="12" fill="#f87171" stroke="#fde047" stroke-width="2"/>
+  <line x1="805" y1="306" x2="768" y2="306" stroke="#fde047" stroke-width="2.5" marker-end="url(#arrG1)"/>
+  <text x="854" y="330" text-anchor="middle" fill="#fca5a5" font-family="'Noto Sans KR', sans-serif" font-size="11" font-weight="700">중앙 도달 시</text>
+  <text x="854" y="344" text-anchor="middle" fill="#fca5a5" font-family="'Noto Sans KR', sans-serif" font-size="11" font-weight="700">광역 피격!</text>
+
+  <text x="508" y="452" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="12.5">• 각 조 게이지 90%에서 멈춘 뒤 공대장 콜에 맞춰 회오리·무력기 투입</text>
+  <text x="508" y="470" fill="#fca5a5" font-family="'Noto Sans KR', sans-serif" font-size="12">[하드·나메] 반격 카운터 주의 · 나이트메어는 전원 협동 카운터!</text>
+</svg>

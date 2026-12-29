@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 510" width="960" height="510" role="img" aria-label="벨가르딘 2관문 280줄 공명, 200줄 사이드뷰, 100줄 염동력 피자 무력화 전술 도식">
+  <defs>
+    <linearGradient id="bgG2B" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#19132e"/>
+    </linearGradient>
+    <marker id="arrG2B" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#fde047"/>
+    </marker>
+  </defs>
+
+  <rect width="960" height="510" rx="18" fill="url(#bgG2B)"/>
+  <rect x="18" y="18" width="924" height="474" rx="14" fill="none" stroke="#3b264d" stroke-width="1.5"/>
+
+  <rect x="36" y="34" width="198" height="28" rx="14" fill="#2c163a" stroke="#a78bfa" stroke-width="1.2"/>
+  <text x="135" y="53" text-anchor="middle" fill="#d8b4fe" font-family="'Noto Sans KR', sans-serif" font-size="13" font-weight="800">GATE 2 · CHAKTHUM PHASE</text>
+  <text x="36" y="90" fill="#f8fafc" font-family="'Noto Sans KR', sans-serif" font-size="24" font-weight="800">2관문 후반 전술 도식 — 280줄 공명 · 200줄 사이드뷰 · 100줄 염동력 피자</text>
+  <text x="36" y="114" fill="#cbd5e1" font-family="'Noto Sans KR', sans-serif" font-size="14">300줄 차크툼 현현 이후 낙사 지형파괴(240·140줄)와 후반 3대 무력·생존 기믹 대응법</text>
+
+  <!-- Panel 1: 280줄 공명 -->
+  <rect x="36" y="136" width="286" height="336" rx="12" fill="#12172f" stroke="#fbbf24" stroke-width="1.6"/>
+  <text x="52" y="164" fill="#fde047" font-family="'Noto Sans KR', sans-serif" font-size="15.5" font-weight="800">① 280줄 · 공명 (카운터 참기)</text>
+
+  <circle cx="179" cy="272" r="78" fill="#18233e" stroke="#475569" stroke-width="1.5"/>
+  <!-- Red Laser Cone from Chakthum -->
+  <path d="M179 194 L120 330 L238 330 Z" fill="#ef4444" fill-opacity="0.38" stroke="#f87171" stroke-width="2"/>
+  <text x="179" y="294" text-anchor="middle" fill="#fca5a5" font-family="'Noto Sans KR', sans-serif" font-size="11.5" font-weight="800">🔴 차크툼 레이저</text>
+  <text x="179" y="310" text-anchor="middle" fill="#fde2e2" font-family="'Noto Sans KR', sans-serif" font-size="10.5">(딜 넣으면 폭 축소!)</text>
+
+  <!-- Safe Outer Pockets -->
+  <path d="M108 242 A78 78 0 0 0 118 320 L134 294 Z" fill="#34d399" fill-opacity="0.4" stroke="#34d399" stroke-width="1.8"/>
+  <path d="M250 242 A78 78 0 0 1 240 320 L224 294 Z" fill="#34d399" fill-opacity="0.4" stroke="#34d399" stroke-width="1.8"/>
+  <text x="116" y="274" text-anchor="middle" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="11" font-weight="800">🟢안전</text>
+  <text x="242" y="274" text-anchor="middle" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="11" font-weight="800">🟢안전</text>
+
+  <text x="52" y="382" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="12.5">• 저가 → 돌진 → 카운터 3회 반복</text>
+  <text x="52" y="404" fill="#fde047" font-family="'Noto Sans KR', sans-serif" font-size="12.5" font-weight="700">• 1·2회 카운터 참고 크라그마 딜!</text>
+  <text x="52" y="426" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="12.5">• 3회째 카운터 → 외곽 안전지대</text>
+  <text x="52" y="450" fill="#94a3b8" font-family="'Noto Sans KR', sans-serif" font-size="11.5">(서폿 초각·뎀감으로 1카 날먹도 가능)</text>
+
+  <!-- Panel 2: 200줄 사이드뷰 무력화 -->
+  <rect x="338" y="136" width="286" height="336" rx="12" fill="#12172f" stroke="#38bdf8" stroke-width="1.6"/>
+  <text x="354" y="164" fill="#7dd3fc" font-family="'Noto Sans KR', sans-serif" font-size="15.5" font-weight="800">② 200줄 · 사이드뷰 무력화</text>
+
+  <!-- Side-view arena box -->
+  <rect x="354" y="186" width="254" height="162" rx="10" fill="#16203a" stroke="#38bdf8" stroke-width="1.4"/>
+  <!-- Chakthum left -->
+  <rect x="360" y="196" width="66" height="142" rx="8" fill="#4c1d95" stroke="#c084fc" stroke-width="1.6"/>
+  <text x="393" y="264" text-anchor="middle" fill="#f3e8ff" font-family="'Noto Sans KR', sans-serif" font-size="12" font-weight="800">차크툼</text>
+  <text x="393" y="280" text-anchor="middle" fill="#d8b4fe" font-family="'Noto Sans KR', sans-serif" font-size="10">(상하 이동)</text>
+
+  <!-- Purple Beam -->
+  <rect x="426" y="218" width="176" height="16" fill="#a855f7" fill-opacity="0.45" stroke="#d8b4fe" stroke-width="1.2"/>
+  <text x="514" y="230" text-anchor="middle" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="10.5" font-weight="700">🔴 보라 레이저 (무력 피해 감소)</text>
+
+  <!-- Safe space front & back of Kragma -->
+  <rect x="444" y="250" width="52" height="84" rx="6" fill="#34d399" fill-opacity="0.28" stroke="#34d399" stroke-width="1.6"/>
+  <text x="470" y="294" text-anchor="middle" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="11" font-weight="800">🟢 앞</text>
+
+  <circle cx="530" cy="292" r="24" fill="#991b1b" stroke="#fbbf24" stroke-width="2"/>
+  <text x="530" y="290" text-anchor="middle" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="11" font-weight="800">크라그마</text>
+  <text x="530" y="303" text-anchor="middle" fill="#fde047" font-family="'Noto Sans KR', sans-serif" font-size="10">⭐ 무력</text>
+
+  <rect x="562" y="250" width="38" height="84" rx="6" fill="#34d399" fill-opacity="0.28" stroke="#34d399" stroke-width="1.6"/>
+  <text x="581" y="294" text-anchor="middle" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="11" font-weight="800">🟢 뒤</text>
+
+  <text x="354" y="382" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="12.5">• 크라그마 앞·뒤 공간 자유 이동 가능</text>
+  <text x="354" y="404" fill="#fca5a5" font-family="'Noto Sans KR', sans-serif" font-size="12.5" font-weight="700">• 좌/우 빛나는 촉수 반대쪽으로 회피!</text>
+  <text x="354" y="426" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="12.5">• 초록 장판(치유 감소) · 보라 빔 피하기</text>
+  <text x="354" y="450" fill="#94a3b8" font-family="'Noto Sans KR', sans-serif" font-size="11.5">(잡기 당하면 양쪽 넉백+내동댕이!)</text>
+
+  <!-- Panel 3: 100줄 염동력 피자 무력화 -->
+  <rect x="640" y="136" width="284" height="336" rx="12" fill="#12172f" stroke="#f87171" stroke-width="1.6"/>
+  <text x="656" y="164" fill="#fca5a5" font-family="'Noto Sans KR', sans-serif" font-size="15.5" font-weight="800">③ 100줄 · 염동력 피자 무력화</text>
+
+  <circle cx="782" cy="272" r="78" fill="#ef4444" fill-opacity="0.28" stroke="#f87171" stroke-width="2"/>
+  <line x1="782" y1="194" x2="782" y2="350" stroke="#f87171" stroke-width="1.5"/>
+  <line x1="704" y1="272" x2="860" y2="272" stroke="#f87171" stroke-width="1.5"/>
+
+  <!-- Telekinesis pads left & right -->
+  <circle cx="724" cy="272" r="18" fill="#0ea5e9" fill-opacity="0.45" stroke="#38bdf8" stroke-width="2"/>
+  <text x="724" y="276" text-anchor="middle" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="10.5" font-weight="800">염동력</text>
+
+  <circle cx="840" cy="272" r="18" fill="#0ea5e9" fill-opacity="0.45" stroke="#38bdf8" stroke-width="2"/>
+  <text x="840" y="276" text-anchor="middle" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="10.5" font-weight="800">염동력</text>
+
+  <circle cx="782" cy="272" r="22" fill="#991b1b" stroke="#fbbf24" stroke-width="2"/>
+  <text x="782" y="276" text-anchor="middle" fill="#fde047" font-family="'Noto Sans KR', sans-serif" font-size="11" font-weight="800">⭐ 무력</text>
+
+  <path d="M724 252 Q750 218 782 232" fill="none" stroke="#fde047" stroke-width="2.4" marker-end="url(#arrG2B)"/>
+
+  <text x="656" y="382" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="12.5">• 피자 장판(넉백·낙사) 피하며 무력화</text>
+  <text x="656" y="404" fill="#7dd3fc" font-family="'Noto Sans KR', sans-serif" font-size="12.5" font-weight="700">• 전방위 피자 시 양옆 염동력 장판!</text>
+  <text x="656" y="426" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="12.5">• 마우스 홀드 → 필드 원 조준 → 떼기</text>
+  <text x="656" y="450" fill="#fde047" font-family="'Noto Sans KR', sans-serif" font-size="11.5">(피격이상 면역기로 버티며 무력 가능!)</text>
+</svg>

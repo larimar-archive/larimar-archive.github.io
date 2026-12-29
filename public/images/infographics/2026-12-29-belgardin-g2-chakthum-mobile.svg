@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 820" width="420" height="820" role="img" aria-label="벨가르딘 2관문 280·200·100줄 차크툼 기믹 모바일 전술 도식">
+  <defs>
+    <linearGradient id="bgG2BM" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#19132e"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="420" height="820" rx="16" fill="url(#bgG2BM)"/>
+  <rect x="12" y="12" width="396" height="796" rx="12" fill="none" stroke="#3b264d" stroke-width="1.5"/>
+
+  <rect x="24" y="26" width="198" height="28" rx="14" fill="#2c163a" stroke="#a78bfa" stroke-width="1.2"/>
+  <text x="123" y="45" text-anchor="middle" fill="#d8b4fe" font-family="'Noto Sans KR', sans-serif" font-size="13" font-weight="800">GATE 2 · CHAKTHUM PHASE</text>
+  <text x="24" y="82" fill="#f8fafc" font-family="'Noto Sans KR', sans-serif" font-size="21" font-weight="800">2관문 후반 3대 기믹 공략</text>
+  <text x="24" y="106" fill="#cbd5e1" font-family="'Noto Sans KR', sans-serif" font-size="15">280줄 공명 · 200줄 사이드뷰 · 100줄 피자</text>
+
+  <!-- 280줄 -->
+  <rect x="24" y="124" width="372" height="198" rx="12" fill="#12172f" stroke="#fbbf24" stroke-width="1.6"/>
+  <text x="40" y="152" fill="#fde047" font-family="'Noto Sans KR', sans-serif" font-size="17" font-weight="800">① 280줄 · 공명 (카운터 참기)</text>
+  <text x="40" y="182" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="15">• 저가 → 돌진 → 카운터 총 3회 진행</text>
+  <text x="40" y="208" fill="#fde047" font-family="'Noto Sans KR', sans-serif" font-size="15" font-weight="700">• 1·2회 카운터 참고 크라그마에 계속 딜!</text>
+  <text x="40" y="234" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="15">• 딜량만큼 차크툼 레이저 폭이 좁아짐</text>
+  <text x="40" y="260" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="15">• 3회째 카운터 적중 → 🟢 외곽 안전지대!</text>
+  <text x="40" y="294" fill="#94a3b8" font-family="'Noto Sans KR', sans-serif" font-size="14">Tip: 서폿 초각·뎀감으로 1카 직후 딜타임도 가능</text>
+
+  <!-- 200줄 -->
+  <rect x="24" y="338" width="372" height="210" rx="12" fill="#12172f" stroke="#38bdf8" stroke-width="1.6"/>
+  <text x="40" y="366" fill="#7dd3fc" font-family="'Noto Sans KR', sans-serif" font-size="17" font-weight="800">② 200줄 · 사이드뷰 무력화</text>
+  <text x="40" y="396" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="15">• 카메라가 가로 사이드뷰로 전환</text>
+  <text x="40" y="422" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="15">• 크라그마 앞/뒤 넓은 공간으로 자유 이동</text>
+  <text x="40" y="448" fill="#fca5a5" font-family="'Noto Sans KR', sans-serif" font-size="15" font-weight="700">🔴 좌/우 빛나는 촉수 보고 반대쪽 회피!</text>
+  <text x="40" y="474" fill="#d8b4fe" font-family="'Noto Sans KR', sans-serif" font-size="15">• 차크툼 보라 빔(무력 감소) · 초록(치감) 회피</text>
+  <text x="40" y="514" fill="#fde047" font-family="'Noto Sans KR', sans-serif" font-size="15" font-weight="700">→ 240·140줄 2회 지형파괴: 흡인+3잡기 낙사 주의!</text>
+
+  <!-- 100줄 -->
+  <rect x="24" y="564" width="372" height="226" rx="12" fill="#12172f" stroke="#f87171" stroke-width="1.6"/>
+  <text x="40" y="592" fill="#fca5a5" font-family="'Noto Sans KR', sans-serif" font-size="17" font-weight="800">③ 100줄 · 염동력 피자 무력화</text>
+  <text x="40" y="622" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="15">• 중앙 크라그마 피자(넉백·낙사) 피하며 무력</text>
+  <text x="40" y="648" fill="#7dd3fc" font-family="'Noto Sans KR', sans-serif" font-size="15" font-weight="700">• 안전지대 없는 전방위 피자 → 양옆 염동력!</text>
+  <text x="40" y="674" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="15">• 공중 부양 후 마우스 홀드 → 원 조준 → 떼기</text>
+  <text x="40" y="702" fill="#fca5a5" font-family="'Noto Sans KR', sans-serif" font-size="14.5">🔴 시간 내 착지 실패 시 공중 속박+감금 레이저!</text>
+  <text x="40" y="736" fill="#fde047" font-family="'Noto Sans KR', sans-serif" font-size="15" font-weight="700">⭐ 피격이상 면역기로 안 뜨고 무력 유지 가능!</text>
+</svg>
