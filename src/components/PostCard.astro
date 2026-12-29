@@ -1,13 +1,15 @@
 ---
 import type { CollectionEntry } from 'astro:content';
-import { GAMES } from '../config/site';
+import { GAMES, getCategoryUrl } from '../config/site';
 
 interface Props {
   post: CollectionEntry<'posts'>;
+  hiddenByDefault?: boolean;
 }
 
-const { post } = Astro.props;
+const { post, hiddenByDefault = false } = Astro.props;
 const game = GAMES[post.data.game];
+const categoryUrl = getCategoryUrl(post.data.game, post.data.postType);
 const formattedDate = post.data.pubDate.toLocaleDateString('ko-KR', {
   timeZone: 'Asia/Seoul',
   year: 'numeric',
@@ -16,7 +18,11 @@ const formattedDate = post.data.pubDate.toLocaleDateString('ko-KR', {
 });
 ---
 
-<article class="post-card">
+<article
+  class:list={['post-card', { 'is-hidden-card': hiddenByDefault }]}
+  data-game={post.data.game}
+  data-post-type={post.data.postType}
+>
   {post.data.heroImage && (
     <a href={`/posts/${post.id}/`} class="post-thumb-link" tabindex="-1" aria-hidden="true">
       <img
@@ -31,8 +37,12 @@ const formattedDate = post.data.pubDate.toLocaleDateString('ko-KR', {
   <div class="post-card-body">
     <div>
       <div class="post-meta">
-        <span class={`badge badge-${post.data.game}`}>{game.shortName}</span>
-        <span class="badge badge-type">{post.data.postType}</span>
+        <a href={`/${post.data.game}/`} class={`badge badge-${post.data.game}`}>
+          {game.shortName}
+        </a>
+        <a href={categoryUrl} class="badge badge-type badge-link">
+          {post.data.postType}
+        </a>
         <time class="post-date" datetime={post.data.pubDate.toISOString()}>
           {formattedDate}
         </time>
@@ -48,7 +58,9 @@ const formattedDate = post.data.pubDate.toLocaleDateString('ko-KR', {
     {post.data.tags.length > 0 && (
       <div class="tag-list">
         {post.data.tags.slice(0, 4).map((tag) => (
-          <span class="tag-chip">#{tag}</span>
+          <a href={`/search/?q=${encodeURIComponent(tag)}`} class="tag-chip tag-chip-link">
+            #{tag}
+          </a>
         ))}
       </div>
     )}

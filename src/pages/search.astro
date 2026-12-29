@@ -1,7 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { GAMES } from '../config/site';
+import { CATEGORY_LIST, GAMES, getCategoryUrl } from '../config/site';
 
 const posts = (await getCollection('posts', ({ data }) => !data.draft))
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
@@ -12,6 +12,7 @@ const posts = (await getCollection('posts', ({ data }) => !data.draft))
     game: post.data.game,
     gameName: GAMES[post.data.game].name,
     postType: post.data.postType,
+    categoryUrl: getCategoryUrl(post.data.game, post.data.postType),
     tags: post.data.tags,
     heroImage: post.data.heroImage ?? '',
     heroAlt: post.data.heroAlt ?? post.data.title,
@@ -28,14 +29,14 @@ const posts = (await getCollection('posts', ({ data }) => !data.draft))
   <div class="search-header">
     <h1 class="article-title" style="margin-top: 0;">아카이브 검색</h1>
     <p class="article-lead" style="margin-bottom: 18px;">
-      게임 이름, 패치 키워드, 쿠폰, 보스 이름 등으로 바로 찾아볼 수 있어요.
+      게임 이름, 패치 키워드, 쿠폰, 보스 이름, 태그 등으로 바로 찾아볼 수 있어요.
     </p>
 
     <input
       id="archive-search"
       class="search-input"
       type="search"
-      placeholder="예: 용의 피, 룬다 어비스, 트레이서, 쿠폰, 휴식 게이지..."
+      placeholder="예: 용의 피, 룬다 어비스, 트레이서, 쿠폰, 소울스트림..."
       aria-label="글 검색"
       style="margin-bottom: 14px;"
     />
@@ -48,11 +49,11 @@ const posts = (await getCollection('posts', ({ data }) => !data.draft))
 
     <div class="filter-bar" role="group" aria-label="구분 필터">
       <button type="button" class="type-btn active" data-type="all">전체 구분</button>
-      <button type="button" class="type-btn" data-type="공략·가이드">공략·가이드</button>
-      <button type="button" class="type-btn" data-type="육성·효율">육성·효율</button>
-      <button type="button" class="type-btn" data-type="패치요약">패치요약</button>
-      <button type="button" class="type-btn" data-type="이벤트·쿠폰">이벤트·쿠폰</button>
-      <button type="button" class="type-btn" data-type="체크리스트">체크리스트</button>
+      {CATEGORY_LIST.map((cat) => (
+        <button type="button" class="type-btn" data-type={cat.postType}>
+          {cat.label}
+        </button>
+      ))}
     </div>
   </div>
 
@@ -114,6 +115,16 @@ const posts = (await getCollection('posts', ({ data }) => !data.draft))
         .replaceAll('"', '&quot;');
     }
 
+    function syncUrl() {
+      const params = new URLSearchParams();
+      const q = (input?.value || '').trim();
+      if (q) params.set('q', q);
+      if (activeGame !== 'all') params.set('game', activeGame);
+      if (activeType !== 'all') params.set('type', activeType);
+      const next = params.toString() ? `${window.location.pathname}?${params.toString()}` : window.location.pathname;
+      window.history.replaceState({}, '', next);
+    }
+
     function render(items) {
       countEl.textContent = `검색 결과 ${items.length}건`;
       if (items.length === 0) {
@@ -135,8 +146,8 @@ const posts = (await getCollection('posts', ({ data }) => !data.draft))
               <div class="post-card-body">
                 <div>
                   <div class="post-meta">
-                    <span class="badge badge-${escapeHtml(p.game)}">${escapeHtml(p.gameName)}</span>
-                    <span class="badge badge-type">${escapeHtml(p.postType)}</span>
+                    <a href="/${escapeHtml(p.game)}/" class="badge badge-${escapeHtml(p.game)}">${escapeHtml(p.gameName)}</a>
+                    <a href="${escapeHtml(p.categoryUrl)}" class="badge badge-type badge-link">${escapeHtml(p.postType)}</a>
                     <span class="post-date">${escapeHtml(p.date)}</span>
                   </div>
                   <h3 class="post-card-title">
@@ -145,16 +156,30 @@ const posts = (await getCollection('posts', ({ data }) => !data.draft))
                   <p class="post-card-desc">${escapeHtml(p.description)}</p>
                 </div>
                 <div class="tag-list">
-                  ${p.tags.slice(0, 4).map((t) => `<span class="tag-chip">#${escapeHtml(t)}</span>`).join('')}
+                  ${p.tags
+                    .slice(0, 4)
+                    .map(
+                      (t) =>
+                        `<button type="button" class="tag-chip tag-chip-link js-search-tag" data-tag="${escapeHtml(t)}">#${escapeHtml(t)}</button>`
+                    )
+                    .join('')}
                 </div>
               </div>
             </article>
           `;
         })
         .join('');
+
+      resultsEl.querySelectorAll('.js-search-tag').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          if (input) input.value = btn.getAttribute('data-tag') || '';
+          applyFilters(true);
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      });
     }
 
-    function applyFilters() {
+    function applyFilters(updateUrl = false) {
       const q = (input?.value || '').trim().toLowerCase();
       const filtered = posts.filter((p) => {
         if (activeGame !== 'all' && p.game !== activeGame) return false;
@@ -164,13 +189,31 @@ const posts = (await getCollection('posts', ({ data }) => !data.draft))
         return hay.includes(q);
       });
       render(filtered);
+      if (updateUrl) syncUrl();
     }
+
+    // Initialize from URL query parameters (?q=, ?game=, ?type=)
+    (function initFromQuery() {
+      const params = new URLSearchParams(window.location.search);
+      const q = params.get('q') || params.get('tag') || '';
+      const g = params.get('game');
+      const t = params.get('type');
+      if (q && input) input.value = q;
+      if (g && filterBtns.some((b) => b.dataset.game === g)) {
+        activeGame = g;
+        filterBtns.forEach((b) => b.classList.toggle('active', b.dataset.game === g));
+      }
+      if (t && typeBtns.some((b) => b.dataset.type === t)) {
+        activeType = t;
+        typeBtns.forEach((b) => b.classList.toggle('active', b.dataset.type === t));
+      }
+    })();
 
     filterBtns.forEach((btn) => {
       btn.addEventListener('click', () => {
         activeGame = btn.dataset.game || 'all';
         filterBtns.forEach((b) => b.classList.toggle('active', b === btn));
-        applyFilters();
+        applyFilters(true);
       });
     });
 
@@ -178,11 +221,11 @@ const posts = (await getCollection('posts', ({ data }) => !data.draft))
       btn.addEventListener('click', () => {
         activeType = btn.dataset.type || 'all';
         typeBtns.forEach((b) => b.classList.toggle('active', b === btn));
-        applyFilters();
+        applyFilters(true);
       });
     });
 
-    input?.addEventListener('input', applyFilters);
-    applyFilters();
+    input?.addEventListener('input', () => applyFilters(true));
+    applyFilters(false);
   </script>
 </BaseLayout>

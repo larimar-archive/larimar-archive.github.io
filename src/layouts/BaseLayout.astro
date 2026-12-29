@@ -2,6 +2,11 @@
 import '../styles/global.css';
 import { SITE } from '../config/site';
 
+interface BreadcrumbItem {
+  name: string;
+  href: string;
+}
+
 interface Props {
   title?: string;
   description?: string;
@@ -10,6 +15,7 @@ interface Props {
   pubDate?: Date;
   updatedDate?: Date;
   canonicalPath?: string;
+  breadcrumbs?: BreadcrumbItem[];
 }
 
 const {
@@ -20,6 +26,7 @@ const {
   pubDate,
   updatedDate,
   canonicalPath,
+  breadcrumbs = [],
 } = Astro.props;
 
 const pageTitle = title ? `${title} | ${SITE.title}` : `${SITE.title} — ${SITE.englishTitle}`;
@@ -66,6 +73,20 @@ const jsonLd =
         url: SITE.url,
         description,
       };
+
+const breadcrumbJsonLd =
+  breadcrumbs.length > 0
+    ? {
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        itemListElement: breadcrumbs.map((crumb, idx) => ({
+          '@type': 'ListItem',
+          position: idx + 1,
+          name: crumb.name,
+          item: new URL(crumb.href, SITE.url).toString(),
+        })),
+      }
+    : null;
 ---
 
 <!doctype html>
@@ -104,6 +125,9 @@ const jsonLd =
 
     <!-- Structured Data -->
     <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+    {breadcrumbJsonLd && (
+      <script type="application/ld+json" set:html={JSON.stringify(breadcrumbJsonLd)} />
+    )}
 
     <!-- Conditional AdSense -->
     {SITE.adsense.enabled && (

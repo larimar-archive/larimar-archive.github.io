@@ -1,0 +1,160 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PostCard from './PostCard.astro';
+import LarimarNote from './LarimarNote.astro';
+import CategoryTabs from './CategoryTabs.astro';
+import {
+  CATEGORY_LIST,
+  GAMES,
+  type CategoryMeta,
+  type GameId,
+  type PostType,
+} from '../config/site';
+
+interface Props {
+  gameId: GameId;
+  allGamePosts: CollectionEntry<'posts'>[];
+  category?: CategoryMeta;
+}
+
+const { gameId, allGamePosts, category } = Astro.props;
+const game = GAMES[gameId];
+
+const counts = Object.fromEntries(
+  CATEGORY_LIST.map((cat) => [
+    cat.postType,
+    allGamePosts.filter((p) => p.data.postType === cat.postType).length,
+  ])
+) as Record<PostType, number>;
+
+const visiblePosts = category
+  ? allGamePosts.filter((p) => p.data.postType === category.postType)
+  : allGamePosts;
+
+const INITIAL_VISIBLE = 9;
+const hasMore = visiblePosts.length > INITIAL_VISIBLE;
+
+const pageTitle = category ? `${game.name} ${category.label}` : game.name;
+const pageDescription = category
+  ? `${game.name} ${category.label} 모음 — ${category.description}`
+  : game.description;
+
+const noteLabel =
+  gameId === 'mabinogi-mobile'
+    ? category
+      ? `루카 기록관의 에린 ${category.label}`
+      : '루카 기록관의 에린 안내'
+    : category
+      ? `루카 기록관의 아크라시아 ${category.label}`
+      : '루카 기록관의 아크라시아 안내';
+
+const noteText = category
+  ? category.noteByGame[gameId]
+  : gameId === 'mabinogi-mobile'
+    ? '시즌 업데이트 요약, 신규 지역·레이드 공략, 복귀 모험가를 위한 육성·체크리스트를 공식 공지 기준으로 깔끔하게 모아두고 있어요.'
+    : '정기 업데이트 핵심 요약, 신규 레이드·클래스 공략, 놓치기 쉬운 쿠폰과 이벤트 일정을 공식 출처 기준으로 정리해 드려요.';
+
+const breadcrumbs = category
+  ? [
+      { name: '홈', href: '/' },
+      { name: game.name, href: `/${game.id}/` },
+      { name: category.label, href: `/${game.id}/${category.slug}/` },
+    ]
+  : [
+      { name: '홈', href: '/' },
+      { name: game.name, href: `/${game.id}/` },
+    ];
+---
+
+<BaseLayout title={pageTitle} description={pageDescription} breadcrumbs={breadcrumbs}>
+  <nav class="breadcrumb-nav" aria-label="현재 위치">
+    <a href="/">홈</a>
+    <span class="breadcrumb-sep" aria-hidden="true">›</span>
+    {category ? (
+      <>
+        <a href={`/${game.id}/`}>{game.name}</a>
+        <span class="breadcrumb-sep" aria-hidden="true">›</span>
+        <span class="breadcrumb-current" aria-current="page">{category.label}</span>
+      </>
+    ) : (
+      <span class="breadcrumb-current" aria-current="page">{game.name}</span>
+    )}
+  </nav>
+
+  <div class="section-head" style="margin-bottom: 10px;">
+    <div>
+      <span class={`badge badge-${game.id}`} style="margin-bottom: 8px;">{game.name}</span>
+      {category && (
+        <span class="badge badge-type" style="margin-left: 6px; margin-bottom: 8px;">
+          {category.label}
+        </span>
+      )}
+      <h1 class="article-title" style="margin-top: 6px;">
+        {category ? `${game.name} ${category.label} 모음` : `${game.name} 아카이브`}
+      </h1>
+      <p class="article-lead">{category ? category.description : game.description}</p>
+    </div>
+  </div>
+
+  <CategoryTabs
+    game={gameId}
+    activeSlug={category ? category.slug : 'all'}
+    counts={counts}
+    totalCount={allGamePosts.length}
+  />
+
+  <LarimarNote label={noteLabel} text={noteText} />
+
+  {visiblePosts.length === 0 ? (
+    <div class="empty-archive-box">
+      <p>아직 이 카테고리에 등록된 기록이 없어요. 곧 루카 기록관이 알찬 정리 글로 채워둘게요!</p>
+      <a href={`/${game.id}/`} class="load-more-btn" style="margin-top: 12px;">
+        {game.name} 전체 글 보기 →
+      </a>
+    </div>
+  ) : (
+    <>
+      <div class="post-grid" id="archive-post-grid">
+        {visiblePosts.map((post, idx) => (
+          <PostCard post={post} hiddenByDefault={idx >= INITIAL_VISIBLE} />
+        ))}
+      </div>
+
+      {hasMore && (
+        <div class="load-more-wrap">
+          <button
+            type="button"
+            id="archive-load-more"
+            class="load-more-btn"
+            data-step={INITIAL_VISIBLE}
+          >
+            더 보기 ({visiblePosts.length - INITIAL_VISIBLE}편 남음)
+          </button>
+        </div>
+      )}
+    </>
+  )}
+
+  {hasMore && (
+    <script is:inline>
+      (function () {
+        const btn = document.getElementById('archive-load-more');
+        const grid = document.getElementById('archive-post-grid');
+        if (!btn || !grid) return;
+        const step = Number(btn.getAttribute('data-step') || '9');
+
+        btn.addEventListener('click', () => {
+          const hidden = Array.from(grid.querySelectorAll('.post-card.is-hidden-card'));
+          hidden.slice(0, step).forEach((el) => el.classList.remove('is-hidden-card'));
+          const remaining = grid.querySelectorAll('.post-card.is-hidden-card').length;
+          if (remaining <= 0) {
+            btn.remove();
+          } else {
+            btn.textContent = `더 보기 (${remaining}편 남음)`;
+          }
+        });
+      })();
+    </script>
+  )}
+</BaseLayout>

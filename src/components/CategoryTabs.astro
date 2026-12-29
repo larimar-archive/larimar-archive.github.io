@@ -1,0 +1,38 @@
+---
+import { CATEGORY_LIST, type CategorySlug, type GameId, type PostType } from '../config/site';
+
+interface Props {
+  game: GameId;
+  activeSlug?: CategorySlug | 'all';
+  counts: Record<PostType, number>;
+  totalCount: number;
+}
+
+const { game, activeSlug = 'all', counts, totalCount } = Astro.props;
+---
+
+<nav class="category-tabs" aria-label="카테고리별 보기">
+  <a
+    href={`/${game}/`}
+    class:list={['cat-tab', { active: activeSlug === 'all' }]}
+    aria-current={activeSlug === 'all' ? 'page' : undefined}
+  >
+    <span>전체</span>
+    <span class="cat-tab-count">{totalCount}</span>
+  </a>
+
+  {CATEGORY_LIST.map((cat) => {
+    const count = counts[cat.postType] ?? 0;
+    const isActive = activeSlug === cat.slug;
+    return (
+      <a
+        href={`/${game}/${cat.slug}/`}
+        class:list={['cat-tab', { active: isActive }]}
+        aria-current={isActive ? 'page' : undefined}
+      >
+        <span>{cat.label}</span>
+        <span class="cat-tab-count">{count}</span>
+      </a>
+    );
+  })}
+</nav>

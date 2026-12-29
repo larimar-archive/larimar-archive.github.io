@@ -5,7 +5,7 @@ import LarimarNote from '../../components/LarimarNote.astro';
 import TableOfContents from '../../components/TableOfContents.astro';
 import AdSlot from '../../components/AdSlot.astro';
 import PostCard from '../../components/PostCard.astro';
-import { GAMES } from '../../config/site';
+import { CATEGORY_BY_TYPE, GAMES, getCategoryUrl } from '../../config/site';
 
 export async function getStaticPaths() {
   const posts = await getCollection('posts', ({ data }) => !data.draft);
@@ -18,6 +18,8 @@ export async function getStaticPaths() {
 const { post } = Astro.props;
 const { Content, headings } = await render(post);
 const game = GAMES[post.data.game];
+const category = CATEGORY_BY_TYPE[post.data.postType];
+const categoryUrl = getCategoryUrl(post.data.game, post.data.postType);
 
 const formattedPub = post.data.pubDate.toLocaleDateString('ko-KR', {
   timeZone: 'Asia/Seoul',
@@ -32,14 +34,23 @@ const formattedUpdated = post.data.updatedDate?.toLocaleDateString('ko-KR', {
   day: 'numeric',
 });
 
-const relatedPosts = (
+const sameGamePosts = (
   await getCollection(
     'posts',
     ({ data, id }) => !data.draft && id !== post.id && data.game === post.data.game
   )
-)
-  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
-  .slice(0, 2);
+).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+
+const sameCategoryPosts = sameGamePosts.filter((p) => p.data.postType === post.data.postType);
+const otherCategoryPosts = sameGamePosts.filter((p) => p.data.postType !== post.data.postType);
+const relatedPosts = [...sameCategoryPosts, ...otherCategoryPosts].slice(0, 3);
+
+const breadcrumbs = [
+  { name: '홈', href: '/' },
+  { name: game.name, href: `/${post.data.game}/` },
+  { name: category.label, href: categoryUrl },
+  { name: post.data.title, href: `/posts/${post.id}/` },
+];
 ---
 
 <BaseLayout
@@ -49,15 +60,26 @@ const relatedPosts = (
   ogImage={post.data.heroImage}
   pubDate={post.data.pubDate}
   updatedDate={post.data.updatedDate}
+  breadcrumbs={breadcrumbs}
 >
   <div class="article-layout">
     <article class="article-card">
+      <nav class="breadcrumb-nav" aria-label="현재 위치" style="margin-bottom: 14px;">
+        <a href="/">홈</a>
+        <span class="breadcrumb-sep" aria-hidden="true">›</span>
+        <a href={`/${post.data.game}/`}>{game.name}</a>
+        <span class="breadcrumb-sep" aria-hidden="true">›</span>
+        <a href={categoryUrl}>{category.label}</a>
+      </nav>
+
       <header class="article-header">
         <div class="post-meta">
           <a href={`/${post.data.game}/`} class={`badge badge-${post.data.game}`}>
             {game.name}
           </a>
-          <span class="badge badge-type">{post.data.postType}</span>
+          <a href={categoryUrl} class="badge badge-type badge-link">
+            {post.data.postType}
+          </a>
           <time class="post-date" datetime={post.data.pubDate.toISOString()}>
             {formattedPub}
             {formattedUpdated && ` (수정 ${formattedUpdated})`}
@@ -107,7 +129,9 @@ const relatedPosts = (
       {post.data.tags.length > 0 && (
         <div class="tag-list" style="margin-top: 20px;">
           {post.data.tags.map((tag) => (
-            <span class="tag-chip">#{tag}</span>
+            <a href={`/search/?q=${encodeURIComponent(tag)}`} class="tag-chip tag-chip-link">
+              #{tag}
+            </a>
           ))}
         </div>
       )}
@@ -126,8 +150,14 @@ const relatedPosts = (
   {relatedPosts.length > 0 && (
     <section style="margin-top: 38px;" aria-labelledby="related-heading">
       <div class="section-head">
-        <h2 id="related-heading" class="section-title">같은 게임의 다른 기록</h2>
-        <a href={`/${post.data.game}/`} class="section-sub">{game.name} 전체 보기 →</a>
+        <h2 id="related-heading" class="section-title">
+          {sameCategoryPosts.length > 0
+            ? `${game.name} · ${category.label} 추천 기록`
+            : '같은 게임의 다른 기록'}
+        </h2>
+        <a href={categoryUrl} class="section-sub">
+          {category.label} 전체 보기 →
+        </a>
       </div>
       <div class="post-grid">
         {relatedPosts.map((related) => (

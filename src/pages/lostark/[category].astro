@@ -1,0 +1,25 @@
+---
+import { getCollection, type CollectionEntry } from 'astro:content';
+import GameArchiveView from '../../components/GameArchiveView.astro';
+import { CATEGORY_LIST, type CategoryMeta } from '../../config/site';
+
+export async function getStaticPaths() {
+  const posts = (
+    await getCollection('posts', ({ data }) => !data.draft && data.game === 'lostark')
+  ).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+
+  return CATEGORY_LIST.map((category) => ({
+    params: { category: category.slug },
+    props: { category, posts },
+  }));
+}
+
+interface Props {
+  category: CategoryMeta;
+  posts: CollectionEntry<'posts'>[];
+}
+
+const { category, posts } = Astro.props;
+---
+
+<GameArchiveView gameId="lostark" allGamePosts={posts} category={category} />

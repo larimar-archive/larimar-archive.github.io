@@ -1,5 +1,14 @@
 export type GameId = 'mabinogi-mobile' | 'lostark';
 
+export type PostType =
+  | '공략·가이드'
+  | '육성·효율'
+  | '패치요약'
+  | '이벤트·쿠폰'
+  | '체크리스트';
+
+export type CategorySlug = 'guides' | 'growth' | 'patch' | 'events' | 'checklist';
+
 export interface GameMeta {
   id: GameId;
   name: string;
@@ -9,6 +18,14 @@ export interface GameMeta {
   accent: string;
   officialName: string;
   officialUrl: string;
+}
+
+export interface CategoryMeta {
+  slug: CategorySlug;
+  postType: PostType;
+  label: string;
+  description: string;
+  noteByGame: Record<GameId, string>;
 }
 
 export const SITE = {
@@ -76,3 +93,78 @@ export const GAMES: Record<GameId, GameMeta> = {
 };
 
 export const GAME_LIST: GameMeta[] = Object.values(GAMES);
+
+export const CATEGORY_LIST: CategoryMeta[] = [
+  {
+    slug: 'guides',
+    postType: '공략·가이드',
+    label: '공략·가이드',
+    description: '레이드·어비스·보스 핵심 패턴과 난이도별 대응법, 전술 도식을 정리한 실전 공략 모음이에요.',
+    noteByGame: {
+      'mabinogi-mobile':
+        '마비노기 모바일 시즌 3 레이드·어비스·필드 보스 패턴과 전술 도식을 난이도별로 차근차근 정리해 둔 실전 공략 서고예요.',
+      lostark:
+        '로스트아크 2부 그림자 레이드·어비스·주요 보스 관문별 기믹과 전술 도식을 한눈에 익힐 수 있는 실전 공략 모음이에요.',
+    },
+  },
+  {
+    slug: 'growth',
+    postType: '육성·효율',
+    label: '육성·효율',
+    description: '신규·복귀 모험가 세팅, 전투력 성장, 룬·재련·물물교환 효율을 한눈에 정리한 육성 아카이브예요.',
+    noteByGame: {
+      'mabinogi-mobile':
+        '시즌 3 전투력 육성, 소울스트림·숙련 연계, 고대·신화 룬 세팅과 일일·주간 물물교환 효율까지 핵심만 모아뒀어요.',
+      lostark:
+        '로스트아크 2부 16부위·슬롯 재련, 신규·복귀 성장 경로, 골드·보석·내실 효율을 시행착오 없이 따라갈 수 있게 정리했어요.',
+    },
+  },
+  {
+    slug: 'patch',
+    postType: '패치요약',
+    label: '패치요약',
+    description: '공식 업데이트 노트와 대형 시즌 개편 사항 중 꼭 알아야 할 변경점만 3분 요약으로 정리했어요.',
+    noteByGame: {
+      'mabinogi-mobile':
+        '마비노기 모바일 공식 패치노트와 시즌 3 주요 보상·시스템 개편 사항을 원문 검증 기준으로 깔끔하게 요약해 드려요.',
+      lostark:
+        '로스트아크 정기 점검과 2부 대형 업데이트, 밸런스·보상 개편 핵심만 빠르게 훑어볼 수 있게 정리해 두고 있어요.',
+    },
+  },
+  {
+    slug: 'events',
+    postType: '이벤트·쿠폰',
+    label: '이벤트·쿠폰',
+    description: '진행 중인 공식 이벤트 보상, 상점 교환 우선순위, 놓치기 쉬운 쿠폰 코드를 기한별로 모아뒀어요.',
+    noteByGame: {
+      'mabinogi-mobile':
+        '마비노기 모바일 시즌 3 진행 이벤트, 특별 상점 교환 우선순위, 놓치기 아까운 무료 보상과 쿠폰 정보를 모아뒀어요.',
+      lostark:
+        '로스트아크 윈터·시즌 이벤트, 아크 패스·교환 상점 우선순위와 공식 쿠폰 코드를 마감일 기준으로 정리해 드려요.',
+    },
+  },
+  {
+    slug: 'checklist',
+    postType: '체크리스트',
+    label: '체크리스트',
+    description: '일일·주간 초기화 루틴과 출발 직전 필수 점검 사항을 체크박스 형태로 빠르게 확인하세요.',
+    noteByGame: {
+      'mabinogi-mobile':
+        '시즌 3 기준 일일·주간 숙제(검은 구멍·소환의 결계·레이드·어비스)를 빠뜨리지 않도록 체크리스트로 정리했어요.',
+      lostark:
+        '로스트아크 2부 기준 수요일 초기화 전 꼭 챙겨야 할 일일·주간 숙제와 골드·상점 루틴 체크리스트를 모아뒀어요.',
+    },
+  },
+];
+
+export const CATEGORY_BY_SLUG: Record<CategorySlug, CategoryMeta> = Object.fromEntries(
+  CATEGORY_LIST.map((cat) => [cat.slug, cat])
+) as Record<CategorySlug, CategoryMeta>;
+
+export const CATEGORY_BY_TYPE: Record<PostType, CategoryMeta> = Object.fromEntries(
+  CATEGORY_LIST.map((cat) => [cat.postType, cat])
+) as Record<PostType, CategoryMeta>;
+
+export function getCategoryUrl(game: GameId, postType: PostType): string {
+  return `/${game}/${CATEGORY_BY_TYPE[postType].slug}/`;
+}

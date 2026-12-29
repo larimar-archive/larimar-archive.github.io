@@ -3,14 +3,22 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PostCard from '../components/PostCard.astro';
 import AdSlot from '../components/AdSlot.astro';
-import { SITE, GAME_LIST } from '../config/site';
+import { SITE, GAME_LIST, CATEGORY_LIST, type GameId, type PostType } from '../config/site';
 
 const allPosts = (await getCollection('posts', ({ data }) => !data.draft)).sort(
   (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
 );
 
-const countByGame = (gameId: string) =>
+const countByGame = (gameId: GameId) =>
   allPosts.filter((post) => post.data.game === gameId).length;
+
+const countByGameAndType = (gameId: GameId, postType: PostType) =>
+  allPosts.filter((post) => post.data.game === gameId && post.data.postType === postType).length;
+
+const countByType = (postType: PostType) =>
+  allPosts.filter((post) => post.data.postType === postType).length;
+
+const INITIAL_VISIBLE = 9;
 ---
 
 <BaseLayout>
@@ -48,19 +56,30 @@ const countByGame = (gameId: string) =>
   <section aria-labelledby="games-heading">
     <div class="section-head">
       <h2 id="games-heading" class="section-title">아카이브 섹션</h2>
-      <span class="section-sub desktop-only-inline">관심 있는 게임 기록만 모아볼 수 있어요</span>
+      <span class="section-sub desktop-only-inline">게임과 카테고리별로 원하는 기록만 바로 펼쳐보세요</span>
     </div>
 
     <div class="game-grid">
       {GAME_LIST.map((game) => (
-        <a href={`/${game.id}/`} class="game-card">
-          <div class="game-card-top">
-            <span class={`badge badge-${game.id}`}>{game.name}</span>
-            <span class="game-count">{countByGame(game.id)}편 →</span>
+        <div class="game-card">
+          <a href={`/${game.id}/`} class="game-card-main-link">
+            <div class="game-card-top">
+              <span class={`badge badge-${game.id}`}>{game.name}</span>
+              <span class="game-count">{countByGame(game.id)}편 →</span>
+            </div>
+            <h3>{game.tagline}</h3>
+            <p>{game.description}</p>
+          </a>
+
+          <div class="game-card-cats" aria-label={`${game.name} 카테고리 바로가기`}>
+            {CATEGORY_LIST.map((cat) => (
+              <a href={`/${game.id}/${cat.slug}/`} class="game-cat-chip">
+                <span>{cat.label}</span>
+                <span class="game-cat-num">{countByGameAndType(game.id, cat.postType)}</span>
+              </a>
+            ))}
           </div>
-          <h3>{game.tagline}</h3>
-          <p>{game.description}</p>
-        </a>
+        </div>
       ))}
     </div>
   </section>
@@ -73,10 +92,98 @@ const countByGame = (gameId: string) =>
       <a href="/search/" class="section-sub">전체 검색 →</a>
     </div>
 
-    <div class="post-grid">
-      {allPosts.map((post) => (
-        <PostCard post={post} />
+    <div class="category-tabs" role="tablist" aria-label="최신 기록 구분 필터" id="home-type-tabs">
+      <button type="button" class="cat-tab active" data-type="all" role="tab" aria-selected="true">
+        <span>전체</span>
+        <span class="cat-tab-count">{allPosts.length}</span>
+      </button>
+      {CATEGORY_LIST.map((cat) => (
+        <button
+          type="button"
+          class="cat-tab"
+          data-type={cat.postType}
+          role="tab"
+          aria-selected="false"
+        >
+          <span>{cat.label}</span>
+          <span class="cat-tab-count">{countByType(cat.postType)}</span>
+        </button>
       ))}
     </div>
+
+    <div class="post-grid" id="home-post-grid">
+      {allPosts.map((post, idx) => (
+        <PostCard post={post} hiddenByDefault={idx >= INITIAL_VISIBLE} />
+      ))}
+    </div>
+
+    {allPosts.length > INITIAL_VISIBLE && (
+      <div class="load-more-wrap" id="home-load-more-wrap">
+        <button
+          type="button"
+          id="home-load-more"
+          class="load-more-btn"
+          data-step={INITIAL_VISIBLE}
+        >
+          더 보기 ({allPosts.length - INITIAL_VISIBLE}편 남음)
+        </button>
+      </div>
+    )}
   </section>
+
+  <script is:inline>
+    (function () {
+      const tabsWrap = document.getElementById('home-type-tabs');
+      const grid = document.getElementById('home-post-grid');
+      const loadMoreWrap = document.getElementById('home-load-more-wrap');
+      const loadMoreBtn = document.getElementById('home-load-more');
+      if (!tabsWrap || !grid) return;
+
+      const tabs = Array.from(tabsWrap.querySelectorAll('.cat-tab'));
+      const cards = Array.from(grid.querySelectorAll('.post-card'));
+      const STEP = Number(loadMoreBtn?.getAttribute('data-step') || '9');
+      let activeType = 'all';
+      let visibleLimit = STEP;
+
+      function syncGrid() {
+        const matched = cards.filter((card) => {
+          const cardType = card.getAttribute('data-post-type') || '';
+          return activeType === 'all' || cardType === activeType;
+        });
+
+        cards.forEach((card) => card.classList.add('is-hidden-card'));
+        matched.slice(0, visibleLimit).forEach((card) => card.classList.remove('is-hidden-card'));
+
+        if (loadMoreWrap && loadMoreBtn) {
+          const remaining = matched.length - visibleLimit;
+          if (remaining > 0) {
+            loadMoreWrap.style.display = 'flex';
+            loadMoreBtn.textContent = `더 보기 (${remaining}편 남음)`;
+          } else {
+            loadMoreWrap.style.display = 'none';
+          }
+        }
+      }
+
+      tabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          activeType = tab.getAttribute('data-type') || 'all';
+          visibleLimit = STEP;
+          tabs.forEach((t) => {
+            const isActive = t === tab;
+            t.classList.toggle('active', isActive);
+            t.setAttribute('aria-selected', isActive ? 'true' : 'false');
+          });
+          syncGrid();
+        });
+      });
+
+      loadMoreBtn?.addEventListener('click', () => {
+        visibleLimit += STEP;
+        syncGrid();
+      });
+
+      syncGrid();
+    })();
+  </script>
 </BaseLayout>
