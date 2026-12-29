@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 820" width="420" height="820" role="img" aria-label="마비노기 모바일 시즌 3 신규·복귀 전투력 육성 로드맵 모바일">
+  <defs>
+    <linearGradient id="bgM1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1424"/>
+      <stop offset="100%" stop-color="#13243f"/>
+    </linearGradient>
+    <marker id="arrowM1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#7dd3fc"/>
+    </marker>
+  </defs>
+
+  <rect width="420" height="820" rx="16" fill="url(#bgM1)"/>
+  <rect x="12" y="12" width="396" height="796" rx="12" fill="none" stroke="#243b5c" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="24" y="26" width="164" height="28" rx="14" fill="#16304f" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="106" y="45" text-anchor="middle" fill="#7dd3fc" font-family="'Noto Sans KR', sans-serif" font-size="13" font-weight="700">SEASON 3 ROADMAP</text>
+  <text x="24" y="82" fill="#f8fafc" font-family="'Noto Sans KR', sans-serif" font-size="22" font-weight="800">시즌 3 전투력 육성 4단계</text>
+  <text x="24" y="106" fill="#94a3b8" font-family="'Noto Sans KR', sans-serif" font-size="15">공식 에린 노트 1·2탄 핵심 정착 순서</text>
+
+  <!-- Step 1 -->
+  <rect x="24" y="124" width="372" height="122" rx="12" fill="#122138" stroke="#38bdf8" stroke-width="1.8"/>
+  <text x="40" y="152" fill="#38bdf8" font-family="'Noto Sans KR', sans-serif" font-size="17" font-weight="800">STEP 1 · 복귀 가이드 &amp; 성장 챌린지</text>
+  <text x="40" y="178" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="15">• 판타지 라이프 [성장]: 룬 파편·재연소 촉매</text>
+  <text x="40" y="202" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="15">• 복귀(30일 미접속·Lv.85+): 14일 미션 진행</text>
+  <text x="40" y="226" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="15" font-weight="700">→ 신비한 연어 초밥 획득 · Lv.100 우선 달성</text>
+
+  <line x1="210" y1="248" x2="210" y2="266" stroke="#7dd3fc" stroke-width="3" marker-end="url(#arrowM1)"/>
+
+  <!-- Step 2 -->
+  <rect x="24" y="272" width="372" height="124" rx="12" fill="#122138" stroke="#34d399" stroke-width="1.8"/>
+  <text x="40" y="300" fill="#34d399" font-family="'Noto Sans KR', sans-serif" font-size="17" font-weight="800">STEP 2 · 소울스트림 (서버 전체 공유)</text>
+  <text x="40" y="326" fill="#fde047" font-family="'Noto Sans KR', sans-serif" font-size="15" font-weight="700">★ 생산량 항성 3종 우선 개방</text>
+  <text x="40" y="350" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="15">  크림노르 · 아주로 III · 다그다르</text>
+  <text x="40" y="374" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="15">• 월 06시 소울별 30회 골드 구매 챙기기</text>
+
+  <line x1="210" y1="398" x2="210" y2="416" stroke="#7dd3fc" stroke-width="3" marker-end="url(#arrowM1)"/>
+
+  <!-- Step 3 -->
+  <rect x="24" y="422" width="372" height="124" rx="12" fill="#122138" stroke="#fbbf24" stroke-width="1.8"/>
+  <text x="40" y="450" fill="#fbbf24" font-family="'Noto Sans KR', sans-serif" font-size="17" font-weight="800">STEP 3 · 숙련 연계 &amp; ★9~10 룬 세팅</text>
+  <text x="40" y="476" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="15">• 타 클래스 Lv.45+ 무기 보유 → 자동 연계</text>
+  <text x="40" y="500" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="15">• ★9+ 룬 마도 저항 확보 / 고대·원형룬 교체</text>
+  <text x="40" y="524" fill="#7dd3fc" font-family="'Noto Sans KR', sans-serif" font-size="15" font-weight="700">• 도감 랭커 채택률(%) 보고 기억 각인 전환</text>
+
+  <line x1="210" y1="548" x2="210" y2="566" stroke="#7dd3fc" stroke-width="3" marker-end="url(#arrowM1)"/>
+
+  <!-- Step 4 -->
+  <rect x="24" y="572" width="372" height="118" rx="12" fill="#16233d" stroke="#a78bfa" stroke-width="1.8"/>
+  <text x="40" y="600" fill="#c4b5fd" font-family="'Noto Sans KR', sans-serif" font-size="17" font-weight="800">STEP 4 · 시즌 3 어비스·레이드 입장 컷</text>
+  <text x="40" y="626" fill="#34d399" font-family="'Noto Sans KR', sans-serif" font-size="15" font-weight="700">크라테야: 입문 9.0만(압력 3,000) / 어려움 11.8만</text>
+  <text x="40" y="650" fill="#38bdf8" font-family="'Noto Sans KR', sans-serif" font-size="15" font-weight="700">룬다 어비스: 입문 9.3만(압력 2,500) / 어려움 11.1만</text>
+  <text x="40" y="674" fill="#cbd5e1" font-family="'Noto Sans KR', sans-serif" font-size="14.5">• 모험가 키우기 ON으로 미접속 중 자동 파밍</text>
+
+  <!-- Red Warning Box -->
+  <rect x="24" y="704" width="372" height="90" rx="12" fill="#2c141a" stroke="#f87171" stroke-width="1.6"/>
+  <text x="40" y="732" fill="#f87171" font-family="'Noto Sans KR', sans-serif" font-size="16" font-weight="800">🔴 실수 방지 필수 체크</text>
+  <text x="40" y="756" fill="#fde2e2" font-family="'Noto Sans KR', sans-serif" font-size="15">• 연어 초밥 전 장비·버프용 원석 🔒잠금 필수</text>
+  <text x="40" y="780" fill="#fca5a5" font-family="'Noto Sans KR', sans-serif" font-size="15">• 기억 각인은 동일 등급·희귀도(★10↔★10)만</text>
+</svg>
