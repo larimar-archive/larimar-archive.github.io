@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 820" width="420" height="820" role="img" aria-label="모험가 키우기 모드 소모량 및 신비한 연어 초밥 주의사항 모바일">
+  <defs>
+    <linearGradient id="bgM3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1424"/>
+      <stop offset="100%" stop-color="#142642"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="420" height="820" rx="16" fill="url(#bgM3)"/>
+  <rect x="12" y="12" width="396" height="796" rx="12" fill="none" stroke="#243b5c" stroke-width="1.5"/>
+
+  <rect x="24" y="26" width="196" height="28" rx="14" fill="#12312a" stroke="#34d399" stroke-width="1.2"/>
+  <text x="122" y="45" text-anchor="middle" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="13" font-weight="700">AUTO GROWTH &amp; BAG SAFETY</text>
+  <text x="24" y="82" fill="#f8fafc" font-family="'Noto Sans KR', sans-serif" font-size="21" font-weight="800">모험가 키우기 &amp; 연어 초밥 체크</text>
+  <text x="24" y="106" fill="#94a3b8" font-family="'Noto Sans KR', sans-serif" font-size="15">오프라인 자동 성장 소모량과 가방 정리 주의</text>
+
+  <!-- Section 1: Auto Growth Cards -->
+  <rect x="24" y="124" width="372" height="316" rx="12" fill="#101f36" stroke="#38bdf8" stroke-width="1.8"/>
+  <text x="40" y="152" fill="#7dd3fc" font-family="'Noto Sans KR', sans-serif" font-size="17" font-weight="800">🟢 모험가 키우기 · 1회 소모 자원</text>
+
+  <rect x="38" y="168" width="344" height="54" rx="8" fill="#162b49"/>
+  <text x="52" y="191" fill="#f8fafc" font-family="'Noto Sans KR', sans-serif" font-size="15.5" font-weight="800">심층 던전 (매우 어려움)</text>
+  <text x="52" y="213" fill="#fde047" font-family="'Noto Sans KR', sans-serif" font-size="14.5">공물 2 · 배터리 60 · 정령의 날개 10</text>
+
+  <rect x="38" y="230" width="344" height="54" rx="8" fill="#13243e"/>
+  <text x="52" y="253" fill="#f8fafc" font-family="'Noto Sans KR', sans-serif" font-size="15.5" font-weight="800">심층 던전 (어려움)</text>
+  <text x="52" y="275" fill="#fde047" font-family="'Noto Sans KR', sans-serif" font-size="14.5">공물 1 · 배터리 30 · 정령의 날개 5</text>
+
+  <rect x="38" y="292" width="344" height="54" rx="8" fill="#162b49"/>
+  <text x="52" y="315" fill="#f8fafc" font-family="'Noto Sans KR', sans-serif" font-size="15.5" font-weight="800">심층으로 뚫린 검은 구멍</text>
+  <text x="52" y="337" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="14.5">탐험 1회 · 배터리 25 · 정령의 날개 4</text>
+
+  <rect x="38" y="354" width="344" height="54" rx="8" fill="#13243e"/>
+  <text x="52" y="377" fill="#f8fafc" font-family="'Noto Sans KR', sans-serif" font-size="15.5" font-weight="800">일반 던전 · 사냥터</text>
+  <text x="52" y="399" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="14.5">은동전 10 · 배터리 20 · 정령의 날개 3</text>
+
+  <text x="40" y="428" fill="#94a3b8" font-family="'Noto Sans KR', sans-serif" font-size="14">⭐ 배터리: 일일 미션·접속·전투·멤버십 수급</text>
+
+  <!-- Section 2: Warning -->
+  <rect x="24" y="456" width="372" height="194" rx="12" fill="#2c141a" stroke="#f87171" stroke-width="1.8"/>
+  <text x="40" y="486" fill="#f87171" font-family="'Noto Sans KR', sans-serif" font-size="17" font-weight="800">🔴 신비한 연어 초밥 사용 전 필수 경고</text>
+  <text x="40" y="514" fill="#fde2e2" font-family="'Noto Sans KR', sans-serif" font-size="15">• 중요 아이템은 사용 전 반드시 🔒[잠금]!</text>
+  <text x="40" y="544" fill="#fde047" font-family="'Noto Sans KR', sans-serif" font-size="15.5" font-weight="700">미가공 원석 일괄 연금 체크 주의:</text>
+  <text x="40" y="572" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="15">• 데카 원석: 10 데카 / 스킬 위력 +50 (15분)</text>
+  <text x="40" y="598" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="15">• 골드 원석: 1만 골드 / 행운 +10 (15분)</text>
+  <text x="40" y="630" fill="#fca5a5" font-family="'Noto Sans KR', sans-serif" font-size="14.5">→ 버프용 원석은 체크 해제해 보호하세요!</text>
+
+  <!-- Section 3: Recommended Settings -->
+  <rect x="24" y="666" width="372" height="126" rx="12" fill="#102924" stroke="#34d399" stroke-width="1.6"/>
+  <text x="40" y="694" fill="#34d399" font-family="'Noto Sans KR', sans-serif" font-size="17" font-weight="800">🟢 환경 설정 추천 4종</text>
+  <text x="40" y="722" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="15">✓ FSD 자동 전투 · 검은 구멍 즉시 입장</text>
+  <text x="40" y="748" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="15">✓ 기간 임박 작은 은동전·공물 상자 자동 사용</text>
+  <text x="40" y="774" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="15">✓ 연금술 현재 클래스 방어구 필터 켜기</text>
+</svg>

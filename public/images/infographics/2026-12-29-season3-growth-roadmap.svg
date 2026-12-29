@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" role="img" aria-label="마비노기 모바일 시즌 3 신규·복귀 전투력 육성 4단계 로드맵">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1424"/>
+      <stop offset="100%" stop-color="#13243f"/>
+    </linearGradient>
+    <linearGradient id="accentSky" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <marker id="arrowSky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#7dd3fc"/>
+    </marker>
+  </defs>
+
+  <rect width="960" height="520" rx="18" fill="url(#bg1)"/>
+  <rect x="18" y="18" width="924" height="484" rx="14" fill="none" stroke="#243b5c" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="36" y="34" width="166" height="28" rx="14" fill="#16304f" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="119" y="53" text-anchor="middle" fill="#7dd3fc" font-family="'Noto Sans KR', 'Pretendard', sans-serif" font-size="13" font-weight="700">SEASON 3 ROADMAP</text>
+  <text x="36" y="92" fill="#f8fafc" font-family="'Noto Sans KR', 'Pretendard', sans-serif" font-size="25" font-weight="800">마비노기 모바일 시즌 3 신규·복귀 전투력 육성 4단계 로드맵</text>
+  <text x="36" y="116" fill="#94a3b8" font-family="'Noto Sans KR', 'Pretendard', sans-serif" font-size="14">공식 에린 노트 1·2탄 기준 · 소울스트림·숙련 연계·기억 각인·모험가 키우기 핵심 흐름</text>
+
+  <!-- Step 1 -->
+  <rect x="36" y="142" width="204" height="224" rx="12" fill="#122138" stroke="#38bdf8" stroke-width="1.8"/>
+  <rect x="52" y="156" width="84" height="24" rx="12" fill="#0ea5e9"/>
+  <text x="94" y="173" text-anchor="middle" fill="#071320" font-family="'Noto Sans KR', sans-serif" font-size="12" font-weight="800">STEP 1 기반</text>
+  <text x="52" y="206" fill="#f8fafc" font-family="'Noto Sans KR', sans-serif" font-size="17" font-weight="800">복귀·성장 챌린지</text>
+  <text x="52" y="232" fill="#cbd5e1" font-family="'Noto Sans KR', sans-serif" font-size="13">• 판타지 라이프 [성장]</text>
+  <text x="52" y="254" fill="#cbd5e1" font-family="'Noto Sans KR', sans-serif" font-size="13">  룬 파편 · 재연소 촉매</text>
+  <text x="52" y="280" fill="#34d399" font-family="'Noto Sans KR', sans-serif" font-size="13" font-weight="700">• 복귀 가이드 (Lv.85+)</text>
+  <text x="52" y="302" fill="#cbd5e1" font-family="'Noto Sans KR', sans-serif" font-size="13">  30일 미접속 / 14일 진행</text>
+  <text x="52" y="324" fill="#cbd5e1" font-family="'Noto Sans KR', sans-serif" font-size="13">  신비한 연어 초밥 획득</text>
+  <rect x="52" y="336" width="172" height="20" rx="6" fill="#0f2f2b"/>
+  <text x="138" y="350" text-anchor="middle" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="11.5" font-weight="700">Lv.100 미만 메인 퀘스트 우선</text>
+
+  <line x1="242" y1="254" x2="266" y2="254" stroke="#7dd3fc" stroke-width="3" marker-end="url(#arrowSky)"/>
+
+  <!-- Step 2 -->
+  <rect x="272" y="142" width="204" height="224" rx="12" fill="#122138" stroke="#34d399" stroke-width="1.8"/>
+  <rect x="288" y="156" width="94" height="24" rx="12" fill="#34d399"/>
+  <text x="335" y="173" text-anchor="middle" fill="#071320" font-family="'Noto Sans KR', sans-serif" font-size="12" font-weight="800">STEP 2 서버공유</text>
+  <text x="288" y="206" fill="#f8fafc" font-family="'Noto Sans KR', sans-serif" font-size="17" font-weight="800">소울스트림 개방</text>
+  <text x="288" y="232" fill="#cbd5e1" font-family="'Noto Sans KR', sans-serif" font-size="13">• 동일 서버 전 캐릭터 적용</text>
+  <text x="288" y="254" fill="#fbbf24" font-family="'Noto Sans KR', sans-serif" font-size="13" font-weight="700">★ 생산량 항성 3종 우선</text>
+  <text x="288" y="276" fill="#cbd5e1" font-family="'Noto Sans KR', sans-serif" font-size="13">  크림노르·아주로·다그다르</text>
+  <text x="288" y="298" fill="#cbd5e1" font-family="'Noto Sans KR', sans-serif" font-size="13">• 골드 할인 항성 3종 연계</text>
+  <text x="288" y="320" fill="#cbd5e1" font-family="'Noto Sans KR', sans-serif" font-size="13">• 월 06시 소울 30회 구매</text>
+  <rect x="288" y="336" width="172" height="20" rx="6" fill="#2c2410"/>
+  <text x="374" y="350" text-anchor="middle" fill="#fde047" font-family="'Noto Sans KR', sans-serif" font-size="11.5" font-weight="700">장기 스탯·골드 절약 핵심</text>
+
+  <line x1="478" y1="254" x2="502" y2="254" stroke="#7dd3fc" stroke-width="3" marker-end="url(#arrowSky)"/>
+
+  <!-- Step 3 -->
+  <rect x="508" y="142" width="204" height="224" rx="12" fill="#122138" stroke="#fbbf24" stroke-width="1.8"/>
+  <rect x="524" y="156" width="94" height="24" rx="12" fill="#fbbf24"/>
+  <text x="571" y="173" text-anchor="middle" fill="#1c1404" font-family="'Noto Sans KR', sans-serif" font-size="12" font-weight="800">STEP 3 전투력</text>
+  <text x="524" y="206" fill="#f8fafc" font-family="'Noto Sans KR', sans-serif" font-size="17" font-weight="800">숙련 연계 &amp; 룬 세팅</text>
+  <text x="524" y="232" fill="#cbd5e1" font-family="'Noto Sans KR', sans-serif" font-size="13">• 타 클래스 Lv.45+ 무기</text>
+  <text x="524" y="254" fill="#cbd5e1" font-family="'Noto Sans KR', sans-serif" font-size="13">  보유 시 공격력 자동 연계</text>
+  <text x="524" y="280" fill="#38bdf8" font-family="'Noto Sans KR', sans-serif" font-size="13" font-weight="700">• ★9+ 룬 마도 저항 확보</text>
+  <text x="524" y="302" fill="#cbd5e1" font-family="'Noto Sans KR', sans-serif" font-size="13">  ★10 전설 &lt; 고대·원형룬</text>
+  <text x="524" y="324" fill="#cbd5e1" font-family="'Noto Sans KR', sans-serif" font-size="13">  도감 랭커 채택률(%) 참고</text>
+  <rect x="524" y="336" width="172" height="20" rx="6" fill="#182b47"/>
+  <text x="610" y="350" text-anchor="middle" fill="#7dd3fc" font-family="'Noto Sans KR', sans-serif" font-size="11.5" font-weight="700">기억 각인으로 프리셋 전환</text>
+
+  <line x1="714" y1="254" x2="738" y2="254" stroke="#7dd3fc" stroke-width="3" marker-end="url(#arrowSky)"/>
+
+  <!-- Step 4 -->
+  <rect x="744" y="142" width="180" height="224" rx="12" fill="#16233d" stroke="#a78bfa" stroke-width="1.8"/>
+  <rect x="760" y="156" width="96" height="24" rx="12" fill="#a78bfa"/>
+  <text x="808" y="173" text-anchor="middle" fill="#13092b" font-family="'Noto Sans KR', sans-serif" font-size="12" font-weight="800">STEP 4 엔드목표</text>
+  <text x="760" y="206" fill="#f8fafc" font-family="'Noto Sans KR', sans-serif" font-size="17" font-weight="800">시즌 3 어비스·레이드</text>
+  <text x="760" y="232" fill="#34d399" font-family="'Noto Sans KR', sans-serif" font-size="13" font-weight="700">크라테야 레이드</text>
+  <text x="760" y="252" fill="#cbd5e1" font-family="'Noto Sans KR', sans-serif" font-size="12.5">입문 90,000 / 압력 3,000</text>
+  <text x="760" y="270" fill="#cbd5e1" font-family="'Noto Sans KR', sans-serif" font-size="12.5">어려움 118,000 / 압력 3,900</text>
+  <text x="760" y="298" fill="#38bdf8" font-family="'Noto Sans KR', sans-serif" font-size="13" font-weight="700">룬다 어비스</text>
+  <text x="760" y="318" fill="#cbd5e1" font-family="'Noto Sans KR', sans-serif" font-size="12.5">입문 93,000 / 압력 2,500</text>
+  <text x="760" y="336" fill="#cbd5e1" font-family="'Noto Sans KR', sans-serif" font-size="12.5">어려움 111,000 / 압력 3,200</text>
+
+  <!-- Bottom Banner: Key Warning & Auto Growth -->
+  <rect x="36" y="388" width="440" height="96" rx="12" fill="#0f2924" stroke="#34d399" stroke-width="1.4"/>
+  <text x="54" y="416" fill="#34d399" font-family="'Noto Sans KR', sans-serif" font-size="15" font-weight="800">🟢 오프라인 자동 성장 · 모험가 키우기 모드</text>
+  <text x="54" y="440" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="13">• 캐릭터 선택 화면에서 ON → 미접속 중 심층·사냥터·검은 구멍 자동 진행</text>
+  <text x="54" y="462" fill="#94a3b8" font-family="'Noto Sans KR', sans-serif" font-size="12.5">• 자동 나침반 배터리는 일일 미션·접속·전투·멤버십으로 수급</text>
+
+  <rect x="494" y="388" width="430" height="96" rx="12" fill="#2c141a" stroke="#f87171" stroke-width="1.4"/>
+  <text x="512" y="416" fill="#f87171" font-family="'Noto Sans KR', sans-serif" font-size="15" font-weight="800">🔴 초보·복귀 실수 방지 경고</text>
+  <text x="512" y="440" fill="#fde2e2" font-family="'Noto Sans KR', sans-serif" font-size="13">• 신비한 연어 초밥 사용 전 중요 장비·버프용 원석 반드시 🔒잠금 확인</text>
+  <text x="512" y="462" fill="#fca5a5" font-family="'Noto Sans KR', sans-serif" font-size="12.5">• 기억 각인은 동일 등급·희귀도(★10 전설↔전설, 신화↔신화)만 가능</text>
+</svg>

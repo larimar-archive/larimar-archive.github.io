@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 790" width="420" height="790" role="img" aria-label="소울스트림 항성 우선 개방 순서 모바일">
+  <defs>
+    <linearGradient id="bgM2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#091221"/>
+      <stop offset="100%" stop-color="#13223b"/>
+    </linearGradient>
+    <marker id="arrowM2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#fbbf24"/>
+    </marker>
+  </defs>
+
+  <rect width="420" height="790" rx="16" fill="url(#bgM2)"/>
+  <rect x="12" y="12" width="396" height="766" rx="12" fill="none" stroke="#243b5c" stroke-width="1.5"/>
+
+  <rect x="24" y="26" width="176" height="28" rx="14" fill="#1d2f4d" stroke="#fbbf24" stroke-width="1.2"/>
+  <text x="112" y="45" text-anchor="middle" fill="#fde047" font-family="'Noto Sans KR', sans-serif" font-size="13" font-weight="700">SOULSTREAM PRIORITY</text>
+  <text x="24" y="82" fill="#f8fafc" font-family="'Noto Sans KR', sans-serif" font-size="22" font-weight="800">소울스트림 우선 개방 순서</text>
+  <text x="24" y="106" fill="#94a3b8" font-family="'Noto Sans KR', sans-serif" font-size="15">동일 서버 전체 캐릭터 스탯·할인 공유</text>
+
+  <!-- Box 1 -->
+  <rect x="24" y="124" width="372" height="156" rx="12" fill="#101f36" stroke="#38bdf8" stroke-width="1.8"/>
+  <text x="40" y="152" fill="#7dd3fc" font-family="'Noto Sans KR', sans-serif" font-size="17" font-weight="800">1. 서버 합산 자동 생산 구조</text>
+  <text x="40" y="180" fill="#fca5a5" font-family="'Noto Sans KR', sans-serif" font-size="15" font-weight="700">🔴 붉은 소울 ← 서버 전투력 합산</text>
+  <text x="40" y="206" fill="#7dd3fc" font-family="'Noto Sans KR', sans-serif" font-size="15" font-weight="700">🔵 푸른 소울 ← 서버 생활력 합산</text>
+  <text x="40" y="232" fill="#fde047" font-family="'Noto Sans KR', sans-serif" font-size="15" font-weight="700">🟡 노란 소울 ← 서버 매력 합산</text>
+  <text x="40" y="260" fill="#cbd5e1" font-family="'Noto Sans KR', sans-serif" font-size="14.5">• 항성=3색 모두 필요 / 왜성=1색 필요</text>
+
+  <line x1="210" y1="282" x2="210" y2="300" stroke="#fbbf24" stroke-width="3" marker-end="url(#arrowM2)"/>
+
+  <!-- Box 2 -->
+  <rect x="24" y="306" width="372" height="148" rx="12" fill="#101f36" stroke="#34d399" stroke-width="1.8"/>
+  <text x="40" y="334" fill="#34d399" font-family="'Noto Sans KR', sans-serif" font-size="17" font-weight="800">★ 1순위 · 시간당 생산량 항성 3종</text>
+  <text x="40" y="364" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="15.5">🟢 붉은 하늘의 크림노르 (붉은 소울↑)</text>
+  <text x="40" y="392" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="15.5">🟢 아주로 III (푸른 소울↑)</text>
+  <text x="40" y="420" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="15.5">🟢 풍요의 중심 다그다르 (노란 소울↑)</text>
+  <text x="40" y="444" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="14">→ 일찍 열수록 복리처럼 소울이 누적!</text>
+
+  <line x1="210" y1="456" x2="210" y2="474" stroke="#fbbf24" stroke-width="3" marker-end="url(#arrowM2)"/>
+
+  <!-- Box 3 -->
+  <rect x="24" y="480" width="372" height="136" rx="12" fill="#101f36" stroke="#fbbf24" stroke-width="1.8"/>
+  <text x="40" y="508" fill="#fbbf24" font-family="'Noto Sans KR', sans-serif" font-size="17" font-weight="800">★ 2순위 · 골드 절약 항성 3종</text>
+  <text x="40" y="538" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="15.5">⭐ 황금의 아우룸 — 연금술 골드 할인</text>
+  <text x="40" y="566" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="15.5">⭐ 팅커리스 III — 장비 수리 비용 할인</text>
+  <text x="40" y="594" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="15.5">⭐ 글리파크 IV — 각인 강화 비용 할인</text>
+
+  <!-- Box 4 -->
+  <rect x="24" y="632" width="372" height="130" rx="12" fill="#2c141a" stroke="#f87171" stroke-width="1.6"/>
+  <text x="40" y="660" fill="#fde047" font-family="'Noto Sans KR', sans-serif" font-size="16" font-weight="800">주간 골드 구매 &amp; 🔴 주의사항</text>
+  <text x="40" y="688" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="15">• 매주 월요일 06시 소울별 30회 초기화</text>
+  <text x="40" y="714" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="15">• 1~600회 구간 1만 골드 시작 (최고 가성비)</text>
+  <text x="40" y="740" fill="#fca5a5" font-family="'Noto Sans KR', sans-serif" font-size="15">🔴 중앙에서 멀수록 소울 급증 → 최단 경로!</text>
+</svg>
