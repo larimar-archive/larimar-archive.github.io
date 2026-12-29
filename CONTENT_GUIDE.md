@@ -85,8 +85,8 @@
       --subtitle "<핵심 키워드 한 줄>" \
       --out "public/images/covers/YYYY-MM-DD-<slug>.jpg"
     ```
-  - **커버 텍스트 미니멀 원칙 (X 링크 카드 안전선 준수):** `scripts/generate_cover.py`는 일러스트를 가리지 않고 X 하단 검정 바(`y ≈ 605~700`)와 겹치지 않도록 **큰 흰색 한글 제목 1줄만 하단 안전선 위(`y ≈ 528~574`)에 깔끔하게 배치**합니다(`--badge`, `--subtitle` 인자는 호환성 유지를 위해 허용되나 이미지에 중복 출력하지 않음).
-  - 출력된 `GENERATED_COVER: /images/covers/...` 실제 경로를 `heroImage`에 지정하고, `scripts/cover-backdrops/used_backdrops.json` 변경분도 함께 커밋합니다.
+  - **블로그용 풀 커버 & X 공유 전용 커버 자동 이중 생성:** `scripts/generate_cover.py`는 한 번 실행 시 ① 블로그 표시용 풀 웹진 커버(`public/images/covers/...`, 브랜드 칩·영문 배지·제목·부제목 포함)와 ② X·SNS 링크 공유 전용 미니멀 커버(`public/images/covers-og/...`, 하단 X 검정 바와 겹치지 않도록 큰 흰색 한글 제목 1줄만 상향 배치)를 자동으로 함께 생성합니다. 커밋 시 두 파일 모두 함께 포함하세요.
+  - 출력된 `GENERATED_COVER: /images/covers/...` 실제 경로를 `heroImage`에 지정하고(`og:image`/`twitter:image`는 빌드 시 `/images/covers-og/...`로 자동 연결됨), `scripts/cover-backdrops/used_backdrops.json` 변경분도 함께 커밋합니다.
 - **시각 자료 규칙 (삭막한 텍스트 금지 & 패턴별 전술 도식 분산 삽입):**
   - 글 상단 요약 인포그래픽 1장에만 그치지 말고, **레이드·어비스·던전·보스 공략 글은 반드시 패턴/구간별로 소제목을 세분화하고 본문 중간중간에 자체 제작 탑뷰 전술 도식 SVG를 3~4장 이상 분산 삽입**합니다! (패치요약·일반 가이드도 최소 1~2장 이상 삽입)
   - 전술 도식 SVG 구성 원칙: **🔴 빨간색 = 위험 장판/즉사 구역**, **🟢 초록/하늘색 = 안전지대/정답 위치**, **➡️ 밝은 화살표 = 파티원 이동·유인 동선**, **⭐ 강조 배지 = 브레이크·극딜 타이밍**으로 한눈에 직관적으로 이해되게 그립니다.

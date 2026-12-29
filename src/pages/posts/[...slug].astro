@@ -1,4 +1,6 @@
 ---
+import fs from 'node:fs';
+import path from 'node:path';
 import { getCollection, render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import LarimarNote from '../../components/LarimarNote.astro';
@@ -57,13 +59,21 @@ const shareTextSummary = post.data.larimarNote ?? post.data.description;
 const xShareHref = `https://x.com/intent/tweet?text=${encodeURIComponent(
   `${post.data.title} | 라리마 아카이브`
 )}&url=${encodeURIComponent(canonicalShareUrl)}`;
+
+const ogCoverCandidate = post.data.heroImage.startsWith('/images/covers/')
+  ? post.data.heroImage.replace('/images/covers/', '/images/covers-og/')
+  : null;
+const shareOgImage =
+  ogCoverCandidate && fs.existsSync(path.join(process.cwd(), 'public', ogCoverCandidate.slice(1)))
+    ? ogCoverCandidate
+    : post.data.heroImage;
 ---
 
 <BaseLayout
   title={post.data.title}
   description={post.data.description}
   ogType="article"
-  ogImage={post.data.heroImage}
+  ogImage={shareOgImage}
   pubDate={post.data.pubDate}
   updatedDate={post.data.updatedDate}
   breadcrumbs={breadcrumbs}
