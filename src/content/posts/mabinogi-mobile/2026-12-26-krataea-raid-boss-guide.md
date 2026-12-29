@@ -4,7 +4,7 @@ description: "적염의 군주 크라테야 입문 vs 어려움 입장 스펙·�
 pubDate: 2026-12-26T10:24:00+09:00
 updatedDate: 2026-12-27T18:35:00+09:00
 game: mabinogi-mobile
-postType: 꿀팁·가이드
+postType: "공략·가이드"
 tags: ["마비노기모바일", "크라테야", "크라테야어려움", "시즌3레이드", "패링공략", "불꽃보다뜨거운"]
 heroImage: "/images/covers/post-mabi-krataea.jpg"
 heroAlt: "마비노기 모바일 시즌 3 적염의 군주 크라테야 레이드 공식 일러스트 보정 커버"

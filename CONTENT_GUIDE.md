@@ -69,7 +69,7 @@
 
 ## 5. SEO & 글 구성 포맷
 - **파일명:** `YYYY-MM-DD-english-kebab-slug.md`
-- **필수 프론트매터:** `title`, `description`(80~140자), `pubDate`(반드시 **시:분+09:00 포함**, 예: `2026-12-26T15:00:00+09:00` — 같은 날 여러 편 올려도 최근 등록순으로 정확히 정렬되도록 유지. 수정 시 `pubDate`는 건드리지 않고 `updatedDate`만 기록), `game`, `postType`(`패치요약` | `꿀팁·가이드` | `이벤트·쿠폰` | `체크리스트`), `tags`(4~6개), `heroImage`(아래 자동 커버 생성기로 매 글마다 고유하게 생성한 `/images/covers/YYYY-MM-DD-<slug>.jpg` 또는 `.svg`), `heroAlt`, `larimarNote`, `officialSourceName`, `officialSourceUrl`, `draft: false`
+- **필수 프론트매터:** `title`, `description`(80~140자), `pubDate`(반드시 **시:분+09:00 포함**, 예: `2026-12-26T15:00:00+09:00` — 같은 날 여러 편 올려도 최근 등록순으로 정확히 정렬되도록 유지. 수정 시 `pubDate`는 건드리지 않고 `updatedDate`만 기록), `game`, `postType`(`패치요약` | `공략·가이드` | `육성·효율` | `이벤트·쿠폰` | `체크리스트` — 레이드·어비스·보스 실전 공략은 `공략·가이드`, 복귀·세팅·룬·물물교환·성장 효율 정리글은 `육성·효율`), `tags`(4~6개), `heroImage`(아래 자동 커버 생성기로 매 글마다 고유하게 생성한 `/images/covers/YYYY-MM-DD-<slug>.jpg` 또는 `.svg`), `heroAlt`, `larimarNote`, `officialSourceName`, `officialSourceUrl`, `draft: false`
 - **전용 커버 자동 생성 규칙 (커버 중복 재탕 금지!):**
   - 기존 글에서 이미 사용 중인 `public/images/covers/` 파일을 그대로 재사용하지 말고, 매 글마다 저장소 내 `scripts/generate_cover.py`로 해당 글 전용 웹진 커버를 새로 생성하세요!
   - 실행 예시:

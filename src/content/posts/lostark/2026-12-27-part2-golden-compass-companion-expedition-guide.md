@@ -3,7 +3,7 @@ title: "로스트아크 2부 신규 주간 보상 3대장 완벽 정리: 황금 
 description: "로스트아크 2부 첫 수요일(12/30) 초기화 전 꼭 챙겨야 할 황금 나침반 주간 XP·보상 전투력 주의점, 동료 원정대(토벌·탐사·파견), 알데바란 모험 상단 두키 포인트·신뢰의 증서까지 정리했습니다."
 pubDate: 2026-12-27T15:02:00+09:00
 game: lostark
-postType: 꿀팁·가이드
+postType: "육성·효율"
 tags: ["로스트아크", "로아2부", "황금나침반", "동료원정대", "알데바란모험상단", "주간보상"]
 heroImage: "/images/covers/2026-12-27-part2-golden-compass-companion-expedition-guide.jpg"
 heroAlt: "로스트아크 2부 세이크리아 대륙 배경 위에 황금 나침반·동료 원정대·모험 상단 문구가 새겨진 전용 웹진 커버"

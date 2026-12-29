@@ -4,7 +4,7 @@ description: "해저에 버려진 신전(에릴라크), 환영의 닻(루피나)
 pubDate: 2026-12-26T00:38:00+09:00
 updatedDate: 2026-12-27T18:35:00+09:00
 game: mabinogi-mobile
-postType: 꿀팁·가이드
+postType: "공략·가이드"
 tags: ["마비노기모바일", "룬다어비스", "신규어비스", "에릴라크", "루피나", "샤일리스"]
 heroImage: "/images/covers/post-mabi-abyss.jpg"
 heroAlt: "마비노기 모바일 시즌 3 신규 룬다 어비스 3구역 보스 에릴라크 루피나 샤일리스 커버"

@@ -3,7 +3,7 @@ title: "마비노기 모바일 룬 시스템 완벽 입문: 각인 저주 주의
 description: "장비 룬 각인 방법과 실패 시 저주 주의사항, ☆8 이상 전설 룬 반환 규칙, 원형룬·고대룬·장신구 룬 세팅 우선순위를 알기 쉽게 정리했습니다."
 pubDate: 2026-12-26T00:29:00+09:00
 game: mabinogi-mobile
-postType: 꿀팁·가이드
+postType: "육성·효율"
 tags: ["마비노기모바일", "룬시스템", "룬각인", "고대룬", "원형룬", "장신구룬"]
 heroImage: "/images/covers/post-mabi-rune.jpg"
 heroAlt: "마비노기 모바일 나오와 부엉이 공식 아트워크 기반 룬 가이드 커버"

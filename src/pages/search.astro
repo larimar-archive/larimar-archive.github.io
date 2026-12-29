@@ -40,10 +40,19 @@ const posts = (await getCollection('posts', ({ data }) => !data.draft))
       style="margin-bottom: 14px;"
     />
 
-    <div class="filter-bar" role="group" aria-label="게임 필터">
-      <button type="button" class="filter-btn active" data-game="all">전체</button>
+    <div class="filter-bar" role="group" aria-label="게임 필터" style="margin-bottom: 10px;">
+      <button type="button" class="filter-btn active" data-game="all">전체 게임</button>
       <button type="button" class="filter-btn" data-game="mabinogi-mobile">마비노기 모바일</button>
       <button type="button" class="filter-btn" data-game="lostark">로스트아크</button>
+    </div>
+
+    <div class="filter-bar" role="group" aria-label="구분 필터">
+      <button type="button" class="type-btn active" data-type="all">전체 구분</button>
+      <button type="button" class="type-btn" data-type="공략·가이드">공략·가이드</button>
+      <button type="button" class="type-btn" data-type="육성·효율">육성·효율</button>
+      <button type="button" class="type-btn" data-type="패치요약">패치요약</button>
+      <button type="button" class="type-btn" data-type="이벤트·쿠폰">이벤트·쿠폰</button>
+      <button type="button" class="type-btn" data-type="체크리스트">체크리스트</button>
     </div>
   </div>
 
@@ -62,7 +71,8 @@ const posts = (await getCollection('posts', ({ data }) => !data.draft))
       gap: 8px;
       flex-wrap: wrap;
     }
-    .filter-btn {
+    .filter-btn,
+    .type-btn {
       padding: 7px 14px;
       border-radius: 999px;
       border: 1px solid var(--border-strong);
@@ -74,11 +84,13 @@ const posts = (await getCollection('posts', ({ data }) => !data.draft))
       cursor: pointer;
       transition: all 0.15s ease;
     }
-    .filter-btn:hover {
+    .filter-btn:hover,
+    .type-btn:hover {
       border-color: var(--brand);
       color: var(--brand-ink);
     }
-    .filter-btn.active {
+    .filter-btn.active,
+    .type-btn.active {
       background: var(--brand);
       border-color: var(--brand);
       color: #ffffff;
@@ -90,7 +102,9 @@ const posts = (await getCollection('posts', ({ data }) => !data.draft))
     const resultsEl = document.getElementById('search-results');
     const countEl = document.getElementById('search-count');
     const filterBtns = Array.from(document.querySelectorAll('.filter-btn'));
+    const typeBtns = Array.from(document.querySelectorAll('.type-btn'));
     let activeGame = 'all';
+    let activeType = 'all';
 
     function escapeHtml(value) {
       return String(value ?? '')
@@ -144,6 +158,7 @@ const posts = (await getCollection('posts', ({ data }) => !data.draft))
       const q = (input?.value || '').trim().toLowerCase();
       const filtered = posts.filter((p) => {
         if (activeGame !== 'all' && p.game !== activeGame) return false;
+        if (activeType !== 'all' && p.postType !== activeType) return false;
         if (!q) return true;
         const hay = `${p.title} ${p.description} ${p.gameName} ${p.postType} ${p.tags.join(' ')}`.toLowerCase();
         return hay.includes(q);
@@ -155,6 +170,14 @@ const posts = (await getCollection('posts', ({ data }) => !data.draft))
       btn.addEventListener('click', () => {
         activeGame = btn.dataset.game || 'all';
         filterBtns.forEach((b) => b.classList.toggle('active', b === btn));
+        applyFilters();
+      });
+    });
+
+    typeBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeType = btn.dataset.type || 'all';
+        typeBtns.forEach((b) => b.classList.toggle('active', b === btn));
         applyFilters();
       });
     });
