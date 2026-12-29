@@ -86,7 +86,7 @@ const breadcrumbs = category
     <div>
       <span class={`badge badge-${game.id}`} style="margin-bottom: 8px;">{game.name}</span>
       {category && (
-        <span class="badge badge-type" style="margin-left: 6px; margin-bottom: 8px;">
+        <span class:list={['badge', category.postType === '마감알림' ? 'badge-deadline' : 'badge-type']} style="margin-left: 6px; margin-bottom: 8px;">
           {category.label}
         </span>
       )}

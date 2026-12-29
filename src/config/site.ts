@@ -5,9 +5,10 @@ export type PostType =
   | '육성·효율'
   | '패치요약'
   | '이벤트·쿠폰'
+  | '마감알림'
   | '체크리스트';
 
-export type CategorySlug = 'guides' | 'growth' | 'patch' | 'events' | 'checklist';
+export type CategorySlug = 'guides' | 'growth' | 'patch' | 'events' | 'deadline' | 'checklist';
 
 export interface GameMeta {
   id: GameId;
@@ -146,6 +147,18 @@ export const CATEGORY_LIST: CategoryMeta[] = [
         '마비노기 모바일 시즌 3 진행 이벤트, 특별 상점 교환 우선순위, 놓치기 아까운 무료 보상과 쿠폰 정보를 모아뒀어요.',
       lostark:
         '로스트아크 윈터·시즌 이벤트, 아크 패스·교환 상점 우선순위와 공식 쿠폰 코드를 마감일 기준으로 정리해 드려요.',
+    },
+  },
+  {
+    slug: 'deadline',
+    postType: '마감알림',
+    label: '마감알림',
+    description: '정기점검 전날 종료되는 이벤트 보상, 교환 상점, 기간제 삭제 아이템을 놓치지 않게 미리 알려드려요.',
+    noteByGame: {
+      'mabinogi-mobile':
+        '매주 목요일 정기점검과 함께 끝나거나 삭제되는 이벤트·교환 상점·기간제 보상을 전날(수요일) 한눈에 점검해 드려요.',
+      lostark:
+        '매주 수요일 정기점검과 함께 종료되거나 삭제되는 이벤트 상점·쿠폰·기간제 보상을 전날(화요일) 미리 챙겨드려요.',
     },
   },
   {

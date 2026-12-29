@@ -147,7 +147,7 @@ const posts = (await getCollection('posts', ({ data }) => !data.draft))
                 <div>
                   <div class="post-meta">
                     <a href="/${escapeHtml(p.game)}/" class="badge badge-${escapeHtml(p.game)}">${escapeHtml(p.gameName)}</a>
-                    <a href="${escapeHtml(p.categoryUrl)}" class="badge badge-type badge-link">${escapeHtml(p.postType)}</a>
+                    <a href="${escapeHtml(p.categoryUrl)}" class="badge ${p.postType === '마감알림' ? 'badge-deadline' : 'badge-type'} badge-link">${escapeHtml(p.postType)}</a>
                     <span class="post-date">${escapeHtml(p.date)}</span>
                   </div>
                   <h3 class="post-card-title">

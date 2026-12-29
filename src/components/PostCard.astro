@@ -40,7 +40,14 @@ const formattedDate = post.data.pubDate.toLocaleDateString('ko-KR', {
         <a href={`/${post.data.game}/`} class={`badge badge-${post.data.game}`}>
           {game.shortName}
         </a>
-        <a href={categoryUrl} class="badge badge-type badge-link">
+        <a
+          href={categoryUrl}
+          class:list={[
+            'badge',
+            'badge-link',
+            post.data.postType === '마감알림' ? 'badge-deadline' : 'badge-type',
+          ]}
+        >
           {post.data.postType}
         </a>
         <time class="post-date" datetime={post.data.pubDate.toISOString()}>
