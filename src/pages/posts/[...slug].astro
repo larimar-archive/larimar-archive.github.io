@@ -5,6 +5,7 @@ import LarimarNote from '../../components/LarimarNote.astro';
 import TableOfContents from '../../components/TableOfContents.astro';
 import AdSlot from '../../components/AdSlot.astro';
 import PostCard from '../../components/PostCard.astro';
+import PostReactions from '../../components/PostReactions.astro';
 import { CATEGORY_BY_TYPE, GAMES, getCategoryUrl } from '../../config/site';
 
 export async function getStaticPaths() {
@@ -142,6 +143,8 @@ const breadcrumbs = [
         label="루카의 한마디"
         text="오늘 기록이 에린과 아크라시아 모험에 도움이 되었으면 좋겠어요. 다음 패치 때도 핵심만 빠르게 정리해서 남겨둘게요!"
       />
+
+      <PostReactions postId={post.id} />
     </article>
 
     <TableOfContents headings={headings} />
