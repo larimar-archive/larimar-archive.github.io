@@ -57,6 +57,7 @@ const jsonLd =
         author: {
           '@type': 'Person',
           name: SITE.author.name,
+          alternateName: [SITE.author.shortName, SITE.author.englishName, SITE.author.japaneseName],
         },
         publisher: {
           '@type': 'Organization',
