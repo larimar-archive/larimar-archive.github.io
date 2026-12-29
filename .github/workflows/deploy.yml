@@ -48,3 +48,52 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+      - name: Notify IndexNow (Bing / Naver / Search Engines)
+        continue-on-error: true
+        run: |
+          sleep 5
+          python3 - <<'PY'
+          import json, urllib.request, urllib.error, xml.etree.ElementTree as ET
+
+          HOST = "larimar-archive.github.io"
+          KEY = "a9cd8b0b6771a95ae96d95656669732c"
+          KEY_LOCATION = f"https://{HOST}/{KEY}.txt"
+          SITEMAP_URL = f"https://{HOST}/sitemap-0.xml"
+
+          with urllib.request.urlopen(SITEMAP_URL, timeout=15) as resp:
+              xml_data = resp.read()
+
+          root = ET.fromstring(xml_data)
+          ns = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+          urls = [loc.text.strip() for loc in root.findall("sm:url/sm:loc", ns) if loc.text]
+          print(f"Collected {len(urls)} URLs from {SITEMAP_URL}")
+
+          payload = json.dumps({
+              "host": HOST,
+              "key": KEY,
+              "keyLocation": KEY_LOCATION,
+              "urlList": urls,
+          }).encode("utf-8")
+
+          endpoints = [
+              "https://api.indexnow.org/indexnow",
+              "https://searchadvisor.naver.com/indexnow",
+          ]
+
+          for endpoint in endpoints:
+              req = urllib.request.Request(
+                  endpoint,
+                  data=payload,
+                  headers={"Content-Type": "application/json; charset=utf-8"},
+                  method="POST",
+              )
+              try:
+                  with urllib.request.urlopen(req, timeout=15) as resp:
+                      print(f"IndexNow OK [{endpoint}] -> HTTP {resp.status}")
+              except urllib.error.HTTPError as err:
+                  body = err.read().decode("utf-8", errors="ignore")[:200]
+                  print(f"IndexNow HTTP {err.code} [{endpoint}] -> {body}")
+              except Exception as exc:
+                  print(f"IndexNow WARN [{endpoint}] -> {exc}")
+          PY
