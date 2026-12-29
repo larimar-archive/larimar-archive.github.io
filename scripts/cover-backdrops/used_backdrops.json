@@ -126,6 +126,13 @@
       "cover": "/images/covers/2026-12-29-season3-combat-power-soulstream-growth-guide.jpg",
       "game": "mabinogi-mobile",
       "recorded_at": "2026-12-29T04:24:59Z"
+    },
+    {
+      "sha256": "a77bc802f7a3d48288a5e99f3ef7c55785ba08b9753380cbda334e02a96036d3",
+      "source": "external/belgardin_shadow_raid_art_1798525175231.jpg",
+      "cover": "/images/covers/2026-12-29-shadow-raid-belgardin-guide.jpg",
+      "game": "lostark",
+      "recorded_at": "2026-12-29T06:19:49Z"
     }
   ]
 }

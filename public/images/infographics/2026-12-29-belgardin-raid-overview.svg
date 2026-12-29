@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" role="img" aria-label="로스트아크 2부 그림자 레이드 죽음의 계율자 벨가르딘 난이도 및 1·2관문 핵심 타임라인">
+  <defs>
+    <linearGradient id="bgB1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#1b132a"/>
+    </linearGradient>
+    <marker id="arrB1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#7dd3fc"/>
+    </marker>
+  </defs>
+
+  <rect width="960" height="520" rx="18" fill="url(#bgB1)"/>
+  <rect x="18" y="18" width="924" height="484" rx="14" fill="none" stroke="#3b264d" stroke-width="1.5"/>
+
+  <rect x="36" y="34" width="184" height="28" rx="14" fill="#311528" stroke="#f87171" stroke-width="1.2"/>
+  <text x="128" y="53" text-anchor="middle" fill="#fca5a5" font-family="'Noto Sans KR', sans-serif" font-size="13" font-weight="800">SHADOW RAID II · PART 2</text>
+  <text x="36" y="90" fill="#f8fafc" font-family="'Noto Sans KR', sans-serif" font-size="25" font-weight="800">죽음의 계율자, 벨가르딘 — 2부 입장 컷 &amp; 1·2관문 기믹 타임라인</text>
+  <text x="36" y="114" fill="#cbd5e1" font-family="'Noto Sans KR', sans-serif" font-size="14">8인 2관문 (동료 모드 1인+NPC 지원) · 1관문 인간/성 취약(10분) · 2관문 고대/성 취약(13분)</text>
+
+  <!-- 4 Difficulty Cards -->
+  <rect x="36" y="136" width="212" height="106" rx="12" fill="#12233b" stroke="#34d399" stroke-width="1.6"/>
+  <text x="52" y="162" fill="#34d399" font-family="'Noto Sans KR', sans-serif" font-size="15" font-weight="800">🟢 노말 (동료 전용)</text>
+  <text x="52" y="188" fill="#f8fafc" font-family="'Noto Sans KR', sans-serif" font-size="14" font-weight="700">Lv. 1715 · 전투력 2,000</text>
+  <text x="52" y="210" fill="#cbd5e1" font-family="'Noto Sans KR', sans-serif" font-size="12.5">총 40,000G (전액 귀속)</text>
+  <text x="52" y="228" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="12">2관문 360줄 삭제 · 입문 추천</text>
+
+  <rect x="262" y="136" width="212" height="106" rx="12" fill="#12233b" stroke="#38bdf8" stroke-width="1.6"/>
+  <text x="278" y="162" fill="#38bdf8" font-family="'Noto Sans KR', sans-serif" font-size="15" font-weight="800">🔵 하드 (동료 / 파티)</text>
+  <text x="278" y="188" fill="#f8fafc" font-family="'Noto Sans KR', sans-serif" font-size="14" font-weight="700">Lv. 1740 · 전투력 3,400</text>
+  <text x="278" y="210" fill="#cbd5e1" font-family="'Noto Sans KR', sans-serif" font-size="12.5">1관 1.8조 / 2관 1.98조 (파티)</text>
+  <text x="278" y="228" fill="#7dd3fc" font-family="'Noto Sans KR', sans-serif" font-size="12">혼돈 10스택 즉사 · 반격 카운터</text>
+
+  <rect x="488" y="136" width="212" height="106" rx="12" fill="#1d1838" stroke="#fbbf24" stroke-width="1.6"/>
+  <text x="504" y="162" fill="#fbbf24" font-family="'Noto Sans KR', sans-serif" font-size="15" font-weight="800">⭐ 마스터 (동료 / 파티)</text>
+  <text x="504" y="188" fill="#f8fafc" font-family="'Noto Sans KR', sans-serif" font-size="14" font-weight="700">Lv. 1765 · 전투력 5,700</text>
+  <text x="504" y="210" fill="#cbd5e1" font-family="'Noto Sans KR', sans-serif" font-size="12.5">1관 4.2조 / 2관 4.62조 (파티)</text>
+  <text x="504" y="228" fill="#fde047" font-family="'Noto Sans KR', sans-serif" font-size="12">상위 숙련 구간 · 잡기 주의</text>
+
+  <rect x="714" y="136" width="210" height="106" rx="12" fill="#2c131d" stroke="#f87171" stroke-width="1.8"/>
+  <text x="730" y="162" fill="#f87171" font-family="'Noto Sans KR', sans-serif" font-size="15" font-weight="800">🔴 나이트메어 (파티)</text>
+  <text x="730" y="188" fill="#f8fafc" font-family="'Noto Sans KR', sans-serif" font-size="14" font-weight="700">Lv. 1790 · 전투력 8,800</text>
+  <text x="730" y="210" fill="#fde2e2" font-family="'Noto Sans KR', sans-serif" font-size="12.5">1관 8.42조 / 2관 9.27조</text>
+  <text x="730" y="228" fill="#fca5a5" font-family="'Noto Sans KR', sans-serif" font-size="12">혼돈 6스택 즉사 · 눈빛 전조 삭제</text>
+
+  <!-- Gate 1 Timeline -->
+  <rect x="36" y="264" width="888" height="102" rx="12" fill="#131c33" stroke="#38bdf8" stroke-width="1.4"/>
+  <text x="54" y="290" fill="#7dd3fc" font-family="'Noto Sans KR', sans-serif" font-size="15.5" font-weight="800">1관문 · 죽음의 계율자, 벨가르딘 (300줄 · 광폭화 10분 · 홀딩 저스트 가드 핵심)</text>
+
+  <rect x="54" y="304" width="194" height="48" rx="8" fill="#1a2c4a"/>
+  <text x="151" y="324" text-anchor="middle" fill="#fde047" font-family="'Noto Sans KR', sans-serif" font-size="13.5" font-weight="800">240줄 · 1차 지형 축소</text>
+  <text x="151" y="343" text-anchor="middle" fill="#cbd5e1" font-family="'Noto Sans KR', sans-serif" font-size="12">저가→4방향→관 카운터/저가</text>
+  <line x1="250" y1="328" x2="270" y2="328" stroke="#7dd3fc" stroke-width="2.5" marker-end="url(#arrB1)"/>
+
+  <rect x="276" y="304" width="194" height="48" rx="8" fill="#1a2c4a"/>
+  <text x="373" y="324" text-anchor="middle" fill="#fde047" font-family="'Noto Sans KR', sans-serif" font-size="13.5" font-weight="800">195줄 · 70초 딜 타임어택</text>
+  <text x="373" y="343" text-anchor="middle" fill="#cbd5e1" font-family="'Noto Sans KR', sans-serif" font-size="12">관 레이저 회피 + 분노 게이지</text>
+  <line x1="472" y1="328" x2="492" y2="328" stroke="#7dd3fc" stroke-width="2.5" marker-end="url(#arrB1)"/>
+
+  <rect x="498" y="304" width="194" height="48" rx="8" fill="#1a2c4a"/>
+  <text x="595" y="324" text-anchor="middle" fill="#fde047" font-family="'Noto Sans KR', sans-serif" font-size="13.5" font-weight="800">120줄 · 2차 지형 축소</text>
+  <text x="595" y="343" text-anchor="middle" fill="#cbd5e1" font-family="'Noto Sans KR', sans-serif" font-size="12">관 3개 뒤 엄폐 → 보스 저가</text>
+  <line x1="694" y1="328" x2="714" y2="328" stroke="#7dd3fc" stroke-width="2.5" marker-end="url(#arrB1)"/>
+
+  <rect x="720" y="304" width="188" height="48" rx="8" fill="#2c1624" stroke="#f87171" stroke-width="1.2"/>
+  <text x="814" y="324" text-anchor="middle" fill="#fca5a5" font-family="'Noto Sans KR', sans-serif" font-size="13.5" font-weight="800">75줄 · 3체 동시 무력화</text>
+  <text x="814" y="343" text-anchor="middle" fill="#fde2e2" font-family="'Noto Sans KR', sans-serif" font-size="12">1·6·11시 동시 마무리+구슬 저가</text>
+
+  <!-- Gate 2 Timeline -->
+  <rect x="36" y="382" width="888" height="104" rx="12" fill="#1b142c" stroke="#f87171" stroke-width="1.4"/>
+  <text x="54" y="408" fill="#fca5a5" font-family="'Noto Sans KR', sans-serif" font-size="15.5" font-weight="800">2관문 · 페투스 안 크라그마 (낙사 상시 활성 · 13분 · 촉수 잡기 &amp; 차크툼 협동 핵심)</text>
+
+  <rect x="54" y="422" width="154" height="50" rx="8" fill="#291a3d"/>
+  <text x="131" y="442" text-anchor="middle" fill="#fde047" font-family="'Noto Sans KR', sans-serif" font-size="13" font-weight="800">360줄 · 4제물 의식</text>
+  <text x="131" y="460" text-anchor="middle" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="11.5">2단 저가 구슬+카운터 장판</text>
+  <line x1="210" y1="447" x2="224" y2="447" stroke="#7dd3fc" stroke-width="2" marker-end="url(#arrB1)"/>
+
+  <rect x="229" y="422" width="154" height="50" rx="8" fill="#291a3d"/>
+  <text x="306" y="442" text-anchor="middle" fill="#fde047" font-family="'Noto Sans KR', sans-serif" font-size="13" font-weight="800">320줄 · 2차 의식</text>
+  <text x="306" y="460" text-anchor="middle" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="11.5">외곽→4광신도→무력·딜</text>
+  <line x1="385" y1="447" x2="399" y2="447" stroke="#7dd3fc" stroke-width="2" marker-end="url(#arrB1)"/>
+
+  <rect x="404" y="422" width="154" height="50" rx="8" fill="#291a3d"/>
+  <text x="481" y="442" text-anchor="middle" fill="#fde047" font-family="'Noto Sans KR', sans-serif" font-size="13" font-weight="800">280줄 · 공명(3저가)</text>
+  <text x="481" y="460" text-anchor="middle" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="11.5">카운터 참고 딜→외곽 안전</text>
+  <line x1="560" y1="447" x2="574" y2="447" stroke="#7dd3fc" stroke-width="2" marker-end="url(#arrB1)"/>
+
+  <rect x="579" y="422" width="156" height="50" rx="8" fill="#291a3d"/>
+  <text x="657" y="442" text-anchor="middle" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="13" font-weight="800">240·140 지파 / 200 시점</text>
+  <text x="657" y="460" text-anchor="middle" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="11.5">낙사 주의 · 사이드뷰 무력</text>
+  <line x1="737" y1="447" x2="751" y2="447" stroke="#7dd3fc" stroke-width="2" marker-end="url(#arrB1)"/>
+
+  <rect x="756" y="422" width="152" height="50" rx="8" fill="#2c1624" stroke="#f87171" stroke-width="1.2"/>
+  <text x="832" y="442" text-anchor="middle" fill="#fca5a5" font-family="'Noto Sans KR', sans-serif" font-size="13" font-weight="800">100줄 · 염동력 피자</text>
+  <text x="832" y="460" text-anchor="middle" fill="#fde2e2" font-family="'Noto Sans KR', sans-serif" font-size="11.5">공중 착지/피면 + 최종 무력</text>
+</svg>

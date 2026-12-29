@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" role="img" aria-label="벨가르딘 2관문 360줄 의식 저지 및 320줄 2차 의식 저지 탑뷰 전술 도식">
+  <defs>
+    <linearGradient id="bgG2A" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#1e122d"/>
+    </linearGradient>
+    <marker id="arrG2A" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#34d399"/>
+    </marker>
+    <marker id="arrGold2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#fde047"/>
+    </marker>
+  </defs>
+
+  <rect width="960" height="520" rx="18" fill="url(#bgG2A)"/>
+  <rect x="18" y="18" width="924" height="484" rx="14" fill="none" stroke="#3c2352" stroke-width="1.5"/>
+
+  <rect x="36" y="34" width="184" height="28" rx="14" fill="#2d1438" stroke="#f87171" stroke-width="1.2"/>
+  <text x="128" y="53" text-anchor="middle" fill="#fca5a5" font-family="'Noto Sans KR', sans-serif" font-size="13" font-weight="800">GATE 2 · RITUAL TACTICS</text>
+  <text x="36" y="90" fill="#f8fafc" font-family="'Noto Sans KR', sans-serif" font-size="24" font-weight="800">2관문 핵심 전술 도식 — 360줄 4광신도 의식 저지 &amp; 320줄 2차 의식</text>
+  <text x="36" y="114" fill="#cbd5e1" font-family="'Noto Sans KR', sans-serif" font-size="14">🔴 빨강 = 크라그마/위험 장판 | 🟢 초록 = 2단 저가 구슬(-30%) · 카운터 장판(-20%) | ➡️ 유도 각도</text>
+
+  <!-- Left: 360줄 4방향 광신도 -->
+  <rect x="36" y="136" width="470" height="346" rx="14" fill="#12142b" stroke="#f87171" stroke-width="1.6"/>
+  <text x="54" y="166" fill="#fca5a5" font-family="'Noto Sans KR', sans-serif" font-size="16" font-weight="800">① 360줄 의식 저지 (75초 · 광신도 1체당 분노 -25%)</text>
+
+  <circle cx="271" cy="306" r="118" fill="#191b38" stroke="#4c3366" stroke-width="1.8"/>
+  <!-- Boss Center -->
+  <circle cx="271" cy="306" r="24" fill="#7f1d1d" stroke="#f87171" stroke-width="2"/>
+  <text x="271" y="303" text-anchor="middle" fill="#ffffff" font-family="'Noto Sans KR', sans-serif" font-size="11" font-weight="800">크라그마</text>
+  <text x="271" y="317" text-anchor="middle" fill="#fca5a5" font-family="'Noto Sans KR', sans-serif" font-size="10">무적</text>
+
+  <!-- 4 Cultists at 12, 3, 6, 9 -->
+  <circle cx="271" cy="222" r="20" fill="#4c1d95" stroke="#fde047" stroke-width="2"/>
+  <text x="271" y="226" text-anchor="middle" fill="#fde047" font-family="'Noto Sans KR', sans-serif" font-size="11.5" font-weight="800">12시</text>
+
+  <circle cx="355" cy="306" r="20" fill="#4c1d95" stroke="#fde047" stroke-width="2"/>
+  <text x="355" y="310" text-anchor="middle" fill="#fde047" font-family="'Noto Sans KR', sans-serif" font-size="11.5" font-weight="800">3시</text>
+
+  <circle cx="271" cy="390" r="20" fill="#4c1d95" stroke="#fde047" stroke-width="2"/>
+  <text x="271" y="394" text-anchor="middle" fill="#fde047" font-family="'Noto Sans KR', sans-serif" font-size="11.5" font-weight="800">6시</text>
+
+  <circle cx="187" cy="306" r="20" fill="#4c1d95" stroke="#fde047" stroke-width="2"/>
+  <text x="187" y="310" text-anchor="middle" fill="#fde047" font-family="'Noto Sans KR', sans-serif" font-size="11.5" font-weight="800">9시</text>
+
+  <!-- Cone from 1 o'clock hitting 12 & 3 o'clock -->
+  <path d="M358 220 L256 218 L355 322 Z" fill="#34d399" fill-opacity="0.24" stroke="#34d399" stroke-width="2"/>
+  <circle cx="358" cy="220" r="11" fill="#0ea5e9" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="394" y="206" text-anchor="middle" fill="#7dd3fc" font-family="'Noto Sans KR', sans-serif" font-size="11" font-weight="800">1·7시 카운터</text>
+  <text x="398" y="220" text-anchor="middle" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="10.5">부채꼴 2~3명 적중!</text>
+
+  <!-- 2-step Just Guard Orb from 12/6 or 3/9 -->
+  <circle cx="136" cy="306" r="11" fill="#fde047" stroke="#ffffff" stroke-width="1.6"/>
+  <line x1="149" y1="306" x2="165" y2="306" stroke="#fde047" stroke-width="2.6" marker-end="url(#arrGold2)"/>
+  <text x="108" y="280" text-anchor="middle" fill="#fde047" font-family="'Noto Sans KR', sans-serif" font-size="11" font-weight="800">구슬 2회 저가</text>
+  <text x="108" y="294" text-anchor="middle" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="10.5">광신도 -30%</text>
+
+  <text x="54" y="452" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="12.5">• 15초 후 구슬(12·6시 ↔ 3·9시 20초 교차) 2회 저가 → 광신도 적중(-30%)</text>
+  <text x="54" y="470" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="12">• 1·7시 ↔ 5·11시 카운터 장판(-20%) / 동료 모드에서는 360줄 생략!</text>
+
+  <!-- Right: 320줄 2차 의식 저지 순서 -->
+  <rect x="524" y="136" width="400" height="346" rx="14" fill="#12142b" stroke="#38bdf8" stroke-width="1.6"/>
+  <text x="542" y="166" fill="#7dd3fc" font-family="'Noto Sans KR', sans-serif" font-size="16" font-weight="800">② 320줄 2차 의식 저지 (68초 · 처치 순서)</text>
+
+  <rect x="544" y="186" width="360" height="60" rx="10" fill="#1b2b4a" stroke="#38bdf8" stroke-width="1.4"/>
+  <text x="562" y="212" fill="#fde047" font-family="'Noto Sans KR', sans-serif" font-size="14" font-weight="800">STEP 1 · 크라그마 1차 무력화 &amp; 침묵 피자 회피</text>
+  <text x="562" y="234" fill="#cbd5e1" font-family="'Noto Sans KR', sans-serif" font-size="12.5">12·3·9시 중 등장 (피해 감소 4중첩 · 무력 실패 시 전방위 피자)</text>
+
+  <line x1="724" y1="248" x2="724" y2="266" stroke="#34d399" stroke-width="2.6" marker-end="url(#arrG2A)"/>
+
+  <rect x="544" y="272" width="360" height="60" rx="10" fill="#14322b" stroke="#34d399" stroke-width="1.4"/>
+  <text x="562" y="298" fill="#6ee7b7" font-family="'Noto Sans KR', sans-serif" font-size="14" font-weight="800">STEP 2 · 외곽 하위 광신도 먼저 처치</text>
+  <text x="562" y="320" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="12.5">연결된 하위 광신도를 잡아야 중간 4광신도에게 정상 딜!</text>
+
+  <line x1="724" y1="334" x2="724" y2="352" stroke="#34d399" stroke-width="2.6" marker-end="url(#arrG2A)"/>
+
+  <rect x="544" y="358" width="360" height="58" rx="10" fill="#2c1938" stroke="#fbbf24" stroke-width="1.4"/>
+  <text x="562" y="384" fill="#fde047" font-family="'Noto Sans KR', sans-serif" font-size="14" font-weight="800">STEP 3 · 중간 4광신도 처치 → ⭐ 본체 극딜!</text>
+  <text x="562" y="404" fill="#e2e8f0" font-family="'Noto Sans KR', sans-serif" font-size="12.5">4광신도 처치 시 피해 감소 4중첩 해제 → 분노 게이지 파훼</text>
+
+  <rect x="544" y="426" width="360" height="44" rx="8" fill="#2c141a" stroke="#f87171" stroke-width="1.2"/>
+  <text x="560" y="446" fill="#fca5a5" font-family="'Noto Sans KR', sans-serif" font-size="12" font-weight="800">🔴 [하드·나메] 결속의 제물(5초): 원 안 진입 시 공중 속박!</text>
+  <text x="560" y="463" fill="#fde2e2" font-family="'Noto Sans KR', sans-serif" font-size="11.5">동료 모드: 하위 광신도 없음 · 4광신도 같이 빨리 잡아주기</text>
+</svg>
