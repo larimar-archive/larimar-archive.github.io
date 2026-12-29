@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 620" width="420" height="620">
+  <defs>
+    <linearGradient id="mbg3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B1324"/>
+      <stop offset="100%" stop-color="#14233F"/>
+    </linearGradient>
+  </defs>
+  <rect width="420" height="620" rx="18" fill="url(#mbg3)"/>
+  <text x="20" y="42" fill="#34D399" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="13" font-weight="800">MORE REWARD &amp; ROSTER STRATEGY</text>
+  <text x="20" y="72" fill="#F8FAFC" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="21" font-weight="800">더보기 · 동료 · 6캐릭 핵심 공식</text>
+
+  <rect x="20" y="94" width="380" height="156" rx="12" fill="#0F1B31" stroke="#38BDF8" stroke-opacity="0.5"/>
+  <text x="36" y="124" fill="#38BDF8" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="17" font-weight="800">1. 더보기 소모 = 각 관문 골드의 32%</text>
+  <text x="36" y="156" fill="#E2E8F0" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="15">• 성당 마스터 16,000G / 세르카 나메 20,480G</text>
+  <text x="36" y="182" fill="#E2E8F0" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="15">• 벨가르딘 나메 24,000G (1·2관 합계)</text>
+  <text x="36" y="216" fill="#BAE6FD" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="14.5" font-weight="700">✓ 귀속 골드부터 먼저 차감됩니다!</text>
+
+  <rect x="20" y="266" width="380" height="156" rx="12" fill="#0F1B31" stroke="#F59E0B" stroke-opacity="0.55"/>
+  <text x="36" y="296" fill="#FBBF24" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="17" font-weight="800">2. 동료 모드 vs 파티 모드</text>
+  <text x="36" y="328" fill="#E2E8F0" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="15">• 동료 모드: 총액 동일, 100% 귀속 골드</text>
+  <text x="36" y="354" fill="#E2E8F0" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="15">• 파티 모드: 세르카·벨가 유통 25~100%</text>
+  <text x="36" y="388" fill="#FDE68A" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="14.5" font-weight="700">✓ 성당은 파티도 100% 귀속 → 동료 강추!</text>
+
+  <rect x="20" y="438" width="380" height="158" rx="12" fill="#0F1B31" stroke="#34D399" stroke-opacity="0.55"/>
+  <text x="36" y="468" fill="#34D399" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="17" font-weight="800">3. 6캐릭 지정 + 7번째 이상 부캐</text>
+  <text x="36" y="500" fill="#E2E8F0" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="15">• 지정 6캐릭: 파티 세르카·벨가로 유통 수급</text>
+  <text x="36" y="526" fill="#E2E8F0" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="15">• 7번째+ 부캐: 전액 귀속 골드 별도 수급</text>
+  <text x="36" y="560" fill="#A7F3D0" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="14.5" font-weight="700">✓ 귀속 골드로 슬롯 재련·더보기 자체 해결</text>
+</svg>

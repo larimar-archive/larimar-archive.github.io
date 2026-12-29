@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1324"/>
+      <stop offset="100%" stop-color="#14233F"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="360" rx="18" fill="url(#bg3)"/>
+  <rect x="16" y="16" width="928" height="328" rx="14" fill="none" stroke="#334155" stroke-width="1.5"/>
+
+  <text x="36" y="52" fill="#34D399" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="13.5" font-weight="800">MORE REWARD &amp; 6-CHAR GOLD STRATEGY</text>
+  <text x="36" y="80" fill="#F8FAFC" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="22" font-weight="800">더보기(32%) · 동료 모드 · 7번째 이상 부캐 귀속 골드 활용 공식</text>
+
+  <!-- Box 1 -->
+  <rect x="36" y="104" width="282" height="218" rx="12" fill="#0F1B31" stroke="#38BDF8" stroke-opacity="0.5"/>
+  <text x="54" y="136" fill="#38BDF8" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="17" font-weight="800">1. 더보기 소모 = 32% 고정</text>
+  <text x="54" y="168" fill="#E2E8F0" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="14">• 성당 마스터: 50,000G → 더보기 16,000G</text>
+  <text x="54" y="194" fill="#E2E8F0" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="14">• 세르카 나메: 64,000G → 더보기 20,480G</text>
+  <text x="54" y="220" fill="#E2E8F0" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="14">• 벨가 나메: 75,000G → 더보기 24,000G</text>
+  <rect x="52" y="244" width="250" height="60" rx="8" fill="#0284C7" fill-opacity="0.16"/>
+  <text x="64" y="268" fill="#BAE6FD" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="13" font-weight="700">귀속 골드 우선 차감!</text>
+  <text x="64" y="290" fill="#CBD5E1" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="12">귀속 골드가 남으면 거래 골드 0G 소모</text>
+
+  <!-- Box 2 -->
+  <rect x="339" y="104" width="282" height="218" rx="12" fill="#0F1B31" stroke="#F59E0B" stroke-opacity="0.55"/>
+  <text x="357" y="136" fill="#FBBF24" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="17" font-weight="800">2. 동료 vs 파티 선택 기준</text>
+  <text x="357" y="168" fill="#E2E8F0" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="14">• 동료 모드: 총 골드 동일 / 100% 귀속</text>
+  <text x="357" y="194" fill="#E2E8F0" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="14">• 파티 모드: 유통 골드 25% ~ 100%</text>
+  <text x="357" y="220" fill="#E2E8F0" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="14">• 단, 지평의 성당은 파티도 100% 귀속</text>
+  <rect x="355" y="244" width="250" height="60" rx="8" fill="#D97706" fill-opacity="0.16"/>
+  <text x="367" y="268" fill="#FDE68A" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="13" font-weight="700">시간 절약 팁</text>
+  <text x="367" y="290" fill="#FEF3C7" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="12">성당·비지정 부캐는 동료 모드가 압도적</text>
+
+  <!-- Box 3 -->
+  <rect x="642" y="104" width="282" height="218" rx="12" fill="#0F1B31" stroke="#34D399" stroke-opacity="0.55"/>
+  <text x="660" y="136" fill="#34D399" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="17" font-weight="800">3. 6캐릭 지정 + 7배럭 전략</text>
+  <text x="660" y="168" fill="#E2E8F0" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="14">• 상위 6캐릭: 파티 세르카·벨가 위주</text>
+  <text x="660" y="194" fill="#E2E8F0" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="14">• 7번째+ 부캐: 전액 귀속 골드 수령</text>
+  <text x="660" y="220" fill="#E2E8F0" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="14">• 귀속 골드 → 슬롯 재련·연마·더보기</text>
+  <rect x="658" y="244" width="250" height="60" rx="8" fill="#059669" fill-opacity="0.16"/>
+  <text x="670" y="268" fill="#A7F3D0" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="13" font-weight="700">6캐릭 지정 순서</text>
+  <text x="670" y="290" fill="#D1FAE5" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="12">유통 골드 비중이 높은 본캐 6인 우선 지정</text>
+</svg>

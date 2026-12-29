@@ -133,6 +133,13 @@
       "cover": "/images/covers/2026-12-29-shadow-raid-belgardin-guide.jpg",
       "game": "lostark",
       "recorded_at": "2026-12-29T07:32:41Z"
+    },
+    {
+      "sha256": "347de740cf8a0f0573c9a8953315bfde3732d65867037a23369aad850a888309",
+      "source": "scripts/cover-backdrops/lostark/loa-kadarum-islands.jpg",
+      "cover": "/images/covers/2026-12-29-part2-raid-gold-combat-power-table.jpg",
+      "game": "lostark",
+      "recorded_at": "2026-12-29T11:20:24Z"
     }
   ]
 }

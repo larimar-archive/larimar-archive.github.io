@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 820" width="420" height="820">
+  <defs>
+    <linearGradient id="mbg2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0C1427"/>
+      <stop offset="100%" stop-color="#172442"/>
+    </linearGradient>
+  </defs>
+  <rect width="420" height="820" rx="18" fill="url(#mbg2)"/>
+  <text x="20" y="42" fill="#38BDF8" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="13" font-weight="800">COMBAT POWER WEEKLY ROUTING</text>
+  <text x="20" y="72" fill="#F8FAFC" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="21" font-weight="800">전투력별 주 2회 최적 조합</text>
+
+  <!-- 5 Stacked Cards -->
+  <rect x="20" y="92" width="380" height="114" rx="12" fill="#0F1B31" stroke="#38BDF8" stroke-opacity="0.5"/>
+  <text x="36" y="118" fill="#7DD3FC" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="15" font-weight="800">전투력 1,250 ~ 1,999 (점핑 구간)</text>
+  <text x="384" y="118" text-anchor="end" fill="#BAE6FD" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="16" font-weight="800">60,000G</text>
+  <text x="36" y="148" fill="#F8FAFC" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="15" font-weight="700">세르카 동료 노말 + 성당 동료 노말</text>
+  <text x="36" y="176" fill="#94A3B8" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="13.5">전액 귀속 골드 · 2,000 달성 시 벨가 노말 교체(70~80K)</text>
+
+  <rect x="20" y="218" width="380" height="114" rx="12" fill="#0F1B31" stroke="#34D399" stroke-opacity="0.5"/>
+  <text x="36" y="244" fill="#6EE7B7" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="15" font-weight="800">전투력 2,650 ~ 3,399 (유통 입문)</text>
+  <text x="384" y="244" text-anchor="end" fill="#6EE7B7" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="16" font-weight="800">82,000G</text>
+  <text x="36" y="274" fill="#F8FAFC" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="15" font-weight="700">세르카 파티 하드 + 벨가 노말(or 성당 하드)</text>
+  <text x="36" y="302" fill="#94A3B8" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="13.5">유통 10,500G / 귀속 71,500G</text>
+
+  <rect x="20" y="344" width="380" height="118" rx="12" fill="#0F1B31" stroke="#F43F5E" stroke-opacity="0.7" stroke-width="1.6"/>
+  <text x="36" y="370" fill="#FDA4AF" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="15" font-weight="800">전투력 3,900 ~ 4,399 ★분기 구간</text>
+  <text x="384" y="370" text-anchor="end" fill="#FDA4AF" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="16" font-weight="800">92~100K</text>
+  <text x="36" y="400" fill="#F8FAFC" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="15" font-weight="700">벨가 파티 하드 + 성당 마스터(총 100K)</text>
+  <text x="36" y="428" fill="#FDE68A" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="13.5">유통 급할 땐 성당 대신 세르카 파티 하드(유통 35.5K)</text>
+
+  <rect x="20" y="474" width="380" height="114" rx="12" fill="#0F1B31" stroke="#A78BFA" stroke-opacity="0.6"/>
+  <text x="36" y="500" fill="#DDD6FE" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="15" font-weight="800">전투력 4,400 ~ 6,899 (성당 졸업)</text>
+  <text x="384" y="500" text-anchor="end" fill="#DDD6FE" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="16" font-weight="800">100~112K</text>
+  <text x="36" y="530" fill="#F8FAFC" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="15" font-weight="700">벨가 하드/마스터 + 세르카 파티 마스터</text>
+  <text x="36" y="558" fill="#94A3B8" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="13.5">유통 50,000G ~ 71,500G 안정 확보</text>
+
+  <rect x="20" y="600" width="380" height="122" rx="12" fill="#171E36" stroke="#FBBF24" stroke-width="2"/>
+  <text x="36" y="628" fill="#FEF08A" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="16" font-weight="800">★ 전투력 6,900 ~ 8,800+ (최상위)</text>
+  <text x="384" y="628" text-anchor="end" fill="#FBBF24" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="17" font-weight="800">126~139K</text>
+  <text x="36" y="658" fill="#FEF08A" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="15.5" font-weight="800">벨가르딘 나메(75K) + 세르카 나메(64K)</text>
+  <text x="36" y="688" fill="#FDE68A" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="14" font-weight="700">최대 139,000G (유통 123K / 귀속 16K)</text>
+
+  <rect x="20" y="738" width="380" height="62" rx="10" fill="#E11D48" fill-opacity="0.18" stroke="#FB7185"/>
+  <text x="210" y="764" text-anchor="middle" fill="#FFE4E6" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="14" font-weight="800">⚠ 성당·세르카 먼저 돌면 벨가 골드 증발!</text>
+  <text x="210" y="786" text-anchor="middle" fill="#FECDD3" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="13">반드시 최고 골드 레이드 2곳부터 입장하세요</text>
+</svg>

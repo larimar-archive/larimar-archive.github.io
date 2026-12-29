@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 510" width="960" height="510">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0C1427"/>
+      <stop offset="100%" stop-color="#172442"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="510" rx="18" fill="url(#bg2)"/>
+  <rect x="16" y="16" width="928" height="478" rx="14" fill="none" stroke="#334155" stroke-width="1.5"/>
+
+  <text x="36" y="52" fill="#38BDF8" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="14" font-weight="800">COMBAT POWER WEEKLY ROUTING</text>
+  <text x="36" y="80" fill="#F8FAFC" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="23" font-weight="800">내 전투력 구간별 주 2회 최적 레이드 조합 가이드</text>
+
+  <!-- Step Cards: 2 rows x 3 cols -->
+  <!-- Tier 1: 1,250~1,999 -->
+  <rect x="36" y="104" width="284" height="156" rx="12" fill="#0F1B31" stroke="#38BDF8" stroke-opacity="0.5"/>
+  <rect x="52" y="118" width="128" height="24" rx="12" fill="#0284C7" fill-opacity="0.28"/>
+  <text x="116" y="135" text-anchor="middle" fill="#BAE6FD" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="12.5" font-weight="800">전투력 1,250~1,999</text>
+  <text x="304" y="135" text-anchor="end" fill="#7DD3FC" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="14" font-weight="800">60,000G</text>
+  <text x="52" y="168" fill="#F8FAFC" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="14.5" font-weight="700">① 세르카 동료 노말 (30,000G)</text>
+  <text x="52" y="192" fill="#F8FAFC" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="14.5" font-weight="700">② 성당 동료 노말 (30,000G)</text>
+  <text x="52" y="224" fill="#94A3B8" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="12">유통 0G / 귀속 60,000G</text>
+  <text x="52" y="244" fill="#34D399" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="12" font-weight="700">✓ 점핑 직후 귀속 골드로 슬롯 강화</text>
+
+  <!-- Tier 2: 2,000~3,399 -->
+  <rect x="338" y="104" width="284" height="156" rx="12" fill="#0F1B31" stroke="#34D399" stroke-opacity="0.5"/>
+  <rect x="354" y="118" width="128" height="24" rx="12" fill="#059669" fill-opacity="0.28"/>
+  <text x="418" y="135" text-anchor="middle" fill="#A7F3D0" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="12.5" font-weight="800">전투력 2,650~3,399</text>
+  <text x="606" y="135" text-anchor="end" fill="#6EE7B7" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="14" font-weight="800">82,000G</text>
+  <text x="354" y="168" fill="#F8FAFC" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="14.5" font-weight="700">① 세르카 파티 하드 (42,000G)</text>
+  <text x="354" y="192" fill="#F8FAFC" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="14.5" font-weight="700">② 벨가 동료 노말 or 성당 하드 (40,000G)</text>
+  <text x="354" y="224" fill="#94A3B8" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="12">파티 기준 유통 10,500G / 귀속 71,500G</text>
+  <text x="354" y="244" fill="#34D399" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="12" font-weight="700">✓ 첫 거래 가능 골드 진입 구간</text>
+
+  <!-- Tier 3: 3,900~4,399 (분기 구간!) -->
+  <rect x="640" y="104" width="284" height="156" rx="12" fill="#0F1B31" stroke="#F43F5E" stroke-opacity="0.65" stroke-width="1.6"/>
+  <rect x="656" y="118" width="136" height="24" rx="12" fill="#E11D48" fill-opacity="0.28"/>
+  <text x="724" y="135" text-anchor="middle" fill="#FECDD3" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="12.5" font-weight="800">전투력 3,900~4,399</text>
+  <text x="908" y="135" text-anchor="end" fill="#FDA4AF" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="14" font-weight="800">92~100K</text>
+  <text x="656" y="168" fill="#F8FAFC" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="14.5" font-weight="700">① 벨가르딘 파티 하드 (50,000G)</text>
+  <text x="656" y="192" fill="#FDE68A" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="14" font-weight="700">② 총액: 성당 마스터 / 유통: 세르카 하드</text>
+  <text x="656" y="224" fill="#94A3B8" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="12">성당 선택 시 총 10만G(유통 2.5만G)</text>
+  <text x="656" y="244" fill="#FDA4AF" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="12" font-weight="700">★ 가장 고민 많은 핵심 분기 구간!</text>
+
+  <!-- Tier 4: 4,400~5,699 -->
+  <rect x="36" y="278" width="284" height="156" rx="12" fill="#0F1B31" stroke="#A78BFA" stroke-opacity="0.55"/>
+  <rect x="52" y="292" width="128" height="24" rx="12" fill="#7C3AED" fill-opacity="0.28"/>
+  <text x="116" y="309" text-anchor="middle" fill="#DDD6FE" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="12.5" font-weight="800">전투력 4,400~5,699</text>
+  <text x="304" y="309" text-anchor="end" fill="#DDD6FE" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="14" font-weight="800">100,000G</text>
+  <text x="52" y="342" fill="#F8FAFC" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="14.5" font-weight="700">① 벨가르딘 파티 하드 (50,000G)</text>
+  <text x="52" y="366" fill="#F8FAFC" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="14.5" font-weight="700">② 세르카 파티 마스터 (50,000G)</text>
+  <text x="52" y="398" fill="#94A3B8" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="12">유통 50,000G / 귀속 50,000G</text>
+  <text x="52" y="418" fill="#C4B5FD" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="12" font-weight="700">✓ 성당 졸업! 유통 골드 50% 고정</text>
+
+  <!-- Tier 5: 5,700~8,799 -->
+  <rect x="338" y="278" width="284" height="156" rx="12" fill="#0F1B31" stroke="#F59E0B" stroke-opacity="0.55"/>
+  <rect x="354" y="292" width="128" height="24" rx="12" fill="#D97706" fill-opacity="0.28"/>
+  <text x="418" y="309" text-anchor="middle" fill="#FDE68A" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="12.5" font-weight="800">전투력 6,900~8,799</text>
+  <text x="606" y="309" text-anchor="end" fill="#FBBF24" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="14" font-weight="800">126,000G</text>
+  <text x="354" y="342" fill="#F8FAFC" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="14.5" font-weight="700">① 세르카 파티 나이트메어 (64,000G)</text>
+  <text x="354" y="366" fill="#F8FAFC" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="14.5" font-weight="700">② 벨가르딘 파티 마스터 (62,000G)</text>
+  <text x="354" y="398" fill="#94A3B8" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="12">유통 94,500G / 귀속 31,500G</text>
+  <text x="354" y="418" fill="#FDE68A" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="12" font-weight="700">✓ 5,700 구간은 벨가 마스터+세르카 마스터 112K</text>
+
+  <!-- Tier 6: 8,800+ -->
+  <rect x="640" y="278" width="284" height="156" rx="12" fill="#171E36" stroke="#FBBF24" stroke-width="2"/>
+  <rect x="656" y="292" width="136" height="24" rx="12" fill="#F59E0B" fill-opacity="0.32"/>
+  <text x="724" y="309" text-anchor="middle" fill="#FEF08A" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="12.5" font-weight="800">★ 전투력 8,800+</text>
+  <text x="908" y="309" text-anchor="end" fill="#FBBF24" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="15" font-weight="800">139,000G</text>
+  <text x="656" y="342" fill="#FEF08A" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="14.5" font-weight="800">① 벨가르딘 파티 나메 (75,000G)</text>
+  <text x="656" y="366" fill="#F8FAFC" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="14.5" font-weight="700">② 세르카 파티 나메 (64,000G)</text>
+  <text x="656" y="398" fill="#FDE68A" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="12.5" font-weight="700">유통 123,000G / 귀속 16,000G</text>
+  <text x="656" y="418" fill="#FBBF24" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="12" font-weight="700">★ 로스트아크 2부 주간 최고 수익 조합</text>
+
+  <!-- Warning Bar -->
+  <rect x="36" y="448" width="888" height="36" rx="8" fill="#E11D48" fill-opacity="0.16" stroke="#FB7185" stroke-opacity="0.6"/>
+  <text x="480" y="471" text-anchor="middle" fill="#FFE4E6" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="13.5" font-weight="700">⚠ 주의: 주 2회 제한이므로 성당·세르카를 먼저 돌면 벨가르딘 골드 수령 기회가 사라집니다! 고액 레이드부터 입장하세요.</text>
+</svg>
