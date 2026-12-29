@@ -311,76 +311,34 @@ def render_jpg_with_pillow(
     overlay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     draw = ImageDraw.Draw(overlay)
 
-    # Smooth cinematic dark-navy bottom gradient scrim
-    grad_start = 240
+    # Subtle cinematic dark-navy bottom gradient scrim (keeps artwork vivid while making title pop)
+    grad_start = 320
     for y in range(grad_start, H):
         t = (y - grad_start) / (H - grad_start)
-        alpha = int(round(238 * (t ** 1.35)))
-        draw.line([(0, y), (W, y)], fill=(6, 18, 34, alpha))
-
-    # Subtle top vignette for watermark legibility
-    for y in range(0, 96):
-        t = 1.0 - (y / 96.0)
-        alpha = int(round(90 * (t ** 1.5)))
+        alpha = int(round(215 * (t ** 1.45)))
         draw.line([(0, y), (W, y)], fill=(6, 18, 34, alpha))
 
     ar, ag, ab = hex_to_rgb(accent_hex)
 
-    # Bottom luminous accent bar
-    draw.rectangle([0, H - 6, W, H], fill=(ar, ag, ab, 255))
+    # Subtle bottom luminous accent bar
+    draw.rectangle([0, H - 5, W, H], fill=(ar, ag, ab, 255))
 
-    # Top-left Larimar Archive brand chip (avoids official game logos on top-right)
-    brand_font = ImageFont.truetype(bold_font_path, 15)
-    brand_text = "LARIMAR ARCHIVE"
-    bb = draw.textbbox((0, 0), brand_text, font=brand_font)
-    bw = bb[2] - bb[0]
-    bx1 = 48
-    draw.rounded_rectangle(
-        [bx1, 26, bx1 + bw + 28, 56],
-        radius=15,
-        fill=(10, 26, 48, 185),
-        outline=(ar, ag, ab, 170),
-        width=1,
-    )
-    draw.text((bx1 + 14, 32), brand_text, font=brand_font, fill=(224, 242, 254, 240))
-
-    # Badge pill
-    badge_font = ImageFont.truetype(bold_font_path, 16)
-    badge_y = 532 if subtitle else 556
-    bg_box = draw.textbbox((0, 0), badge, font=badge_font)
-    badge_w = bg_box[2] - bg_box[0]
-    draw.rounded_rectangle(
-        [48, badge_y, 48 + badge_w + 28, badge_y + 34],
-        radius=8,
-        fill=(10, 26, 48, 225),
-        outline=(ar, ag, ab, 255),
-        width=2,
-    )
-    draw.text((62, badge_y + 7), badge, font=badge_font, fill=(ar, ag, ab, 255))
-
-    # Bold Korean Title (auto-shrink if long)
-    title_size = 44 if len(title) <= 20 else (38 if len(title) <= 26 else 34)
+    # Single bold Korean headline raised safely above X summary_large_image bottom bar (~140px clearance)
+    title_size = 46 if len(title) <= 18 else (42 if len(title) <= 24 else 36)
     title_font = ImageFont.truetype(bold_font_path, title_size)
-    title_y = badge_y + 44
-    draw.text((50, title_y + 2), title, font=title_font, fill=(0, 0, 0, 200))
+    tb = draw.textbbox((0, 0), title, font=title_font)
+    th = tb[3] - tb[1]
+    # Place bottom of headline around y = 574 (leaves ~146px clean space at bottom for X link card bar)
+    title_y = 574 - th - tb[1]
+
+    # Soft multi-pass shadow for crisp legibility over bright or dark artwork
+    for ox, oy, sa in ((0, 3, 185), (2, 4, 130), (0, 1, 140)):
+        draw.text((48 + ox, title_y + oy), title, font=title_font, fill=(4, 10, 22, sa))
     draw.text((48, title_y), title, font=title_font, fill=(255, 255, 255, 255))
-
-    # Optional subtitle line
-    if subtitle:
-        sub_font = ImageFont.truetype(reg_font_path, 20)
-        sub_y = title_y + title_size + 14
-        draw.text((50, sub_y + 1), subtitle, font=sub_font, fill=(0, 0, 0, 180))
-        draw.text((48, sub_y), subtitle, font=sub_font, fill=(203, 224, 245, 245))
-
-    # Copyright credit bottom-right
-    cred_font = ImageFont.truetype(reg_font_path, 14)
-    cb = draw.textbbox((0, 0), credit, font=cred_font)
-    cw_txt = cb[2] - cb[0]
-    draw.text((W - cw_txt - 34, H - 36), credit, font=cred_font, fill=(203, 224, 245, 195))
 
     out_img = Image.alpha_composite(canvas, overlay).convert("RGB")
     out_path.parent.mkdir(parents=True, exist_ok=True)
-    out_img.save(out_path, format="JPEG", quality=90, optimize=True)
+    out_img.save(out_path, format="JPEG", quality=92, optimize=True)
 
 
 def render_svg_cover(
@@ -395,14 +353,8 @@ def render_svg_cover(
     bg_hex: str,
 ):
     safe_title = html.escape(title)
-    safe_badge = html.escape(badge)
-    safe_sub = html.escape(subtitle)
-    safe_credit = html.escape(credit)
-    title_size = 44 if len(title) <= 20 else (38 if len(title) <= 26 else 33)
-    badge_w = max(140, int(len(badge) * 11.5) + 34)
-    badge_y = 528 if subtitle else 552
-    title_y = badge_y + 84
-    sub_y = title_y + 36
+    title_size = 46 if len(title) <= 18 else (42 if len(title) <= 24 else 36)
+    title_y = 568
 
     if img_bytes:
         b64 = base64.b64encode(img_bytes).decode("ascii")
@@ -418,13 +370,6 @@ def render_svg_cover(
   <path d="M0 460 Q 420 350 860 440 T 1280 390 L1280 720 L0 720 Z" fill="{accent_hex}" opacity="0.08"/>
 """
 
-    sub_svg = (
-        f'  <text x="48" y="{sub_y}" fill="#cbe0f5" font-size="21" font-weight="500" '
-        f'font-family="\'Pretendard\', \'Noto Sans KR\', \'Malgun Gothic\', sans-serif">{safe_sub}</text>'
-        if subtitle
-        else ""
-    )
-
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="{safe_title}">
   <defs>
     <linearGradient id="fallbackBg" x1="0" y1="0" x2="1" y2="1">
@@ -432,33 +377,19 @@ def render_svg_cover(
       <stop offset="55%" stop-color="{bg_hex}"/>
       <stop offset="100%" stop-color="#091d36"/>
     </linearGradient>
-    <linearGradient id="scrim" x1="0" y1="0.33" x2="0" y2="1">
+    <linearGradient id="scrim" x1="0" y1="0.44" x2="0" y2="1">
       <stop offset="0%" stop-color="#061222" stop-opacity="0"/>
-      <stop offset="55%" stop-color="#061222" stop-opacity="0.58"/>
-      <stop offset="100%" stop-color="#061222" stop-opacity="0.93"/>
-    </linearGradient>
-    <linearGradient id="topScrim" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#061222" stop-opacity="0.42"/>
-      <stop offset="100%" stop-color="#061222" stop-opacity="0"/>
+      <stop offset="55%" stop-color="#061222" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#061222" stop-opacity="0.86"/>
     </linearGradient>
     <filter id="txtShadow" x="-10%" y="-10%" width="120%" height="130%">
-      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#000000" flood-opacity="0.72"/>
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#000000" flood-opacity="0.78"/>
     </filter>
   </defs>
   {bg_layer}
-  <rect x="0" y="0" width="1280" height="100" fill="url(#topScrim)"/>
-  <rect x="0" y="220" width="1280" height="500" fill="url(#scrim)"/>
-  <rect x="0" y="714" width="1280" height="6" fill="{accent_hex}"/>
-
-  <rect x="48" y="26" width="164" height="30" rx="15" fill="#0a1a30" fill-opacity="0.74" stroke="{accent_hex}" stroke-opacity="0.7"/>
-  <text x="130" y="46" text-anchor="middle" fill="#e0f2fe" font-size="14" font-weight="700" letter-spacing="0.8" font-family="'Pretendard', 'Noto Sans KR', 'Malgun Gothic', sans-serif">LARIMAR ARCHIVE</text>
-
-  <rect x="48" y="{badge_y}" width="{badge_w}" height="34" rx="8" fill="#0a1a30" fill-opacity="0.88" stroke="{accent_hex}" stroke-width="2"/>
-  <text x="64" y="{badge_y + 23}" fill="{accent_hex}" font-size="16" font-weight="800" letter-spacing="0.6" font-family="'Pretendard', 'Noto Sans KR', 'Malgun Gothic', sans-serif">{safe_badge}</text>
-
+  <rect x="0" y="320" width="1280" height="400" fill="url(#scrim)"/>
+  <rect x="0" y="715" width="1280" height="5" fill="{accent_hex}"/>
   <text x="48" y="{title_y}" fill="#ffffff" font-size="{title_size}" font-weight="800" filter="url(#txtShadow)" font-family="'Pretendard', 'Noto Sans KR', 'Malgun Gothic', sans-serif">{safe_title}</text>
-{sub_svg}
-  <text x="1246" y="694" text-anchor="end" fill="#cbe0f5" fill-opacity="0.82" font-size="14" font-family="'Pretendard', 'Noto Sans KR', 'Malgun Gothic', sans-serif">{safe_credit}</text>
 </svg>
 """
     out_path.parent.mkdir(parents=True, exist_ok=True)
