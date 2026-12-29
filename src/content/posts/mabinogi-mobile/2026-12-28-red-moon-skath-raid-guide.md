@@ -4,7 +4,7 @@ description: "적월의 스카스 매우 어려움 입장 전투력 104,500과 �
 pubDate: 2026-12-28T08:50:00+09:00
 updatedDate: 2026-12-28T09:14:00+09:00
 game: mabinogi-mobile
-postType: 꿀팁·가이드
+postType: "공략·가이드"
 tags: ["마비노기모바일", "적월의스카스", "스카스레이드", "마비노기모바일레이드", "영혼순서", "보스공략"]
 heroImage: "/images/covers/2026-12-28-red-moon-skath-raid-guide.jpg"
 heroAlt: "마비노기 모바일 적월의 스카스 공식 비주얼 기반 레이드 공략 전용 웹진 커버"
