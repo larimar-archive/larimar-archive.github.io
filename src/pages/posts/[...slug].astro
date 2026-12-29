@@ -183,8 +183,15 @@ const xShareHref = `https://x.com/intent/tweet?text=${encodeURIComponent(
             rel="noopener noreferrer"
             class="share-btn"
           >
-            𝕏 X 공유
+            𝕏 공유
           </a>
+          <button
+            type="button"
+            class="share-btn"
+            data-share-insta={`[라리마 아카이브] ${post.data.title}\n${canonicalShareUrl}\n#라리마아카이브 ${post.data.tags.slice(0, 4).map((t) => `#${t.replace(/\s+/g, '')}`).join(' ')}`}
+          >
+            📷 인스타그램
+          </button>
           <button
             type="button"
             class="share-btn share-btn-native"
@@ -334,6 +341,17 @@ const xShareHref = `https://x.com/intent/tweet?text=${encodeURIComponent(
             await copyText(text);
             flashCopied(btn, '✓ 요약 복사됨!');
           } catch (_) {}
+        });
+      });
+
+      document.querySelectorAll('[data-share-insta]').forEach((btn) => {
+        btn.addEventListener('click', async () => {
+          const text = btn.getAttribute('data-share-insta') || window.location.href;
+          try {
+            await copyText(text);
+            flashCopied(btn, '✓ 복사됨! 인스타 열기');
+          } catch (_) {}
+          window.open('https://www.instagram.com/', '_blank', 'noopener,noreferrer');
         });
       });
 
