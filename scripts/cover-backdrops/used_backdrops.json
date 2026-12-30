@@ -161,6 +161,13 @@
       "cover": "/images/covers/2026-12-30-deadline-alert-dec31-maintenance-expiring-rewards.jpg",
       "game": "mabinogi-mobile",
       "recorded_at": "2026-12-30T09:04:34Z"
+    },
+    {
+      "sha256": "7987512f354f41ab89c2c83406615c62fab87265e6b018795d4be8d23fa15700",
+      "source": "scripts/cover-backdrops/mabinogi-mobile/mabi-dunbarton-festival.jpg",
+      "cover": "/images/covers/2026-12-30-mabi-2027-new-year-events-guide.jpg",
+      "game": "mabinogi-mobile",
+      "recorded_at": "2026-12-30T12:08:00Z"
     }
   ]
 }

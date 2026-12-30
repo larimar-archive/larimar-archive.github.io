@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 880" width="420" height="880" role="img" aria-label="콜헨 앞바다 해돋이 타임테이블 및 NPC 에반 주의사항 모바일 요약">
+  <defs>
+    <linearGradient id="mBg2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1628"/>
+      <stop offset="100%" stop-color="#172542"/>
+    </linearGradient>
+    <linearGradient id="mSun" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="50%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="420" height="880" rx="16" fill="url(#mBg2)"/>
+  <rect x="0" y="0" width="420" height="6" rx="3" fill="url(#mSun)"/>
+
+  <!-- Header -->
+  <rect x="20" y="20" width="182" height="28" rx="14" fill="#3b1d0c" stroke="#f59e0b" stroke-width="1"/>
+  <text x="111" y="39" text-anchor="middle" fill="#fde68a" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13" font-weight="700">TIMETABLE &amp; ROUTINE</text>
+  <text x="20" y="76" fill="#f8fafc" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="21" font-weight="800">해돋이 시간표 &amp; 주간 루틴</text>
+  <text x="20" y="100" fill="#94a3b8" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="14">콜헨 앞바다 · 12/31 밤 ~ 1/3(일) 00:10</text>
+
+  <!-- Sunrise 3 Steps -->
+  <g transform="translate(20, 118)">
+    <rect x="0" y="0" width="380" height="78" rx="12" fill="#172c4e" stroke="#38bdf8" stroke-width="1.5"/>
+    <text x="16" y="28" fill="#38bdf8" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="16" font-weight="800">23:58 · 이동 버튼 생성</text>
+    <text x="16" y="56" fill="#e2e8f0" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="14">퀘스트창 버튼 클릭 (사냥터·필보 제외)</text>
+
+    <polygon points="200,84 210,96 220,84" fill="#fbbf24"/>
+
+    <rect x="0" y="102" width="380" height="78" rx="12" fill="#172c4e" stroke="#f97316" stroke-width="1.5"/>
+    <text x="16" y="130" fill="#fdba74" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="16" font-weight="800">23:59 ~ 00:01 · 불꽃 축제</text>
+    <text x="16" y="158" fill="#fde68a" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="14">카운트다운 + Happy New Year 연출</text>
+
+    <polygon points="200,186 210,198 220,186" fill="#fbbf24"/>
+
+    <rect x="0" y="204" width="380" height="84" rx="12" fill="#172c4e" stroke="#fbbf24" stroke-width="1.5"/>
+    <text x="16" y="232" fill="#fbbf24" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="16" font-weight="800">00:02 ~ 00:10 · 신년 해돋이</text>
+    <text x="16" y="258" fill="#6ee7b7" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="14">길드 함선·비공개 채널 감상 가능</text>
+    <text x="16" y="278" fill="#cbd5e1" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13">(마지막 해돋이: 1/3(일) 00:10)</text>
+  </g>
+
+  <!-- Synergy Routine -->
+  <g transform="translate(20, 424)">
+    <rect x="0" y="0" width="380" height="236" rx="14" fill="#10203a" stroke="#34d399" stroke-width="1.5"/>
+    <text x="16" y="30" fill="#6ee7b7" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="17" font-weight="800">토벌 + 운세 동시 클리어 동선</text>
+
+    <rect x="16" y="46" width="348" height="52" rx="8" fill="#152c44"/>
+    <text x="28" y="68" fill="#7dd3fc" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="14" font-weight="700">1. 심층 던전 주 5회 (2주 총 10회)</text>
+    <text x="28" y="88" fill="#cbd5e1" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13">토벌 데카·증표 + 운세 심층 8회 동시 완료</text>
+
+    <rect x="16" y="108" width="348" height="52" rx="8" fill="#152c44"/>
+    <text x="28" y="130" fill="#c4b5fd" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="14" font-weight="700">2. 은동전 누적 120회 소모</text>
+    <text x="28" y="150" fill="#cbd5e1" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13">더블 루팅 소모량 전부 카운트 · 2주 넉넉</text>
+
+    <rect x="16" y="170" width="348" height="52" rx="8" fill="#152c44"/>
+    <text x="28" y="192" fill="#fbbf24" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="14" font-weight="700">3. 던전 20회: 은동전 없이도 인정</text>
+    <text x="28" y="212" fill="#cbd5e1" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13">일반·심층·요일 던전 모두 합산 카운트</text>
+  </g>
+
+  <!-- Critical Warning -->
+  <g transform="translate(20, 678)">
+    <rect x="0" y="0" width="380" height="182" rx="14" fill="#23121b" stroke="#ef4444" stroke-width="2"/>
+    <rect x="16" y="16" width="132" height="26" rx="13" fill="#dc2626"/>
+    <text x="82" y="34" text-anchor="middle" fill="#ffffff" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13" font-weight="800">실수 방지 경고</text>
+    <text x="16" y="68" fill="#fecaca" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="18" font-weight="800">NPC 에반 주간 정산 금지!</text>
+    <text x="16" y="96" fill="#f8fafc" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="14">어비스 3회·레이드 2회 전리품 미션은</text>
+    <text x="16" y="118" fill="#fca5a5" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="14" font-weight="700">NPC 에반 정산 시 횟수가 안 오릅니다.</text>
+    <text x="16" y="148" fill="#6ee7b7" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="14" font-weight="700">→ 직접 클리어 or 전리품 상자 구매!</text>
+    <text x="16" y="170" fill="#fde68a" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13">※ 1주차 보상은 1/7(목) 05:59 전 수령</text>
+  </g>
+</svg>
