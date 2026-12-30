@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 790" width="420" height="790" role="img" aria-label="로스트아크 12월 30일 엔드 콘텐츠 티어 4 장비 및 장신구 등급별 획득 확률 변경표 모바일">
+  <defs>
+    <linearGradient id="mbg1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d1526"/>
+      <stop offset="100%" stop-color="#14213d"/>
+    </linearGradient>
+    <linearGradient id="mRare" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+    <linearGradient id="mHero" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <linearGradient id="mLeg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="420" height="790" rx="16" fill="url(#mbg1)"/>
+  <rect x="10" y="10" width="400" height="770" rx="12" fill="none" stroke="#2c3e66" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="24" y="24" width="128" height="26" rx="13" fill="#1e3a5f" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="88" y="42" text-anchor="middle" fill="#7dd3fc" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" font-weight="700">12/30 패치 핵심</text>
+  <text x="24" y="76" fill="#f8fafc" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="19" font-weight="800">엔드 티어 4 드랍 확률 대폭 상향</text>
+  <text x="24" y="98" fill="#94a3b8" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13">동료/파티 모드 관문별 기존 vs 변경 비교</text>
+
+  <!-- Legend -->
+  <rect x="24" y="112" width="14" height="14" rx="3" fill="url(#mRare)"/>
+  <text x="44" y="124" fill="#cbd5e1" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13.5" font-weight="600">희귀</text>
+  <rect x="98" y="112" width="14" height="14" rx="3" fill="url(#mHero)"/>
+  <text x="118" y="124" fill="#cbd5e1" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13.5" font-weight="600">영웅</text>
+  <rect x="172" y="112" width="14" height="14" rx="3" fill="url(#mLeg)"/>
+  <text x="192" y="124" fill="#fde68a" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13.5" font-weight="700">전설</text>
+
+  <!-- Card 1 -->
+  <rect x="22" y="140" width="376" height="80" rx="10" fill="#111d34" stroke="#233557" stroke-width="1"/>
+  <text x="36" y="164" fill="#f8fafc" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="15.5" font-weight="700">지평의 성당 · 노말</text>
+  <text x="384" y="164" text-anchor="end" fill="#94a3b8" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5">기존: 희귀 100%</text>
+  <rect x="36" y="178" width="208" height="28" rx="5" fill="url(#mRare)"/>
+  <text x="140" y="197" text-anchor="middle" fill="#ffffff" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="700">희귀 60%</text>
+  <rect x="246" y="178" width="138" height="28" rx="5" fill="url(#mHero)"/>
+  <text x="315" y="197" text-anchor="middle" fill="#ffffff" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="700">영웅 40%</text>
+
+  <!-- Card 2 -->
+  <rect x="22" y="228" width="376" height="80" rx="10" fill="#13223e" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="36" y="252" fill="#fde68a" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="15.5" font-weight="800">지평의 성당 · 하드</text>
+  <text x="384" y="252" text-anchor="end" fill="#94a3b8" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5">기존: 희80 · 영20</text>
+  <rect x="36" y="266" width="208" height="28" rx="5" fill="url(#mHero)"/>
+  <text x="140" y="285" text-anchor="middle" fill="#ffffff" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="700">영웅 60%</text>
+  <rect x="246" y="266" width="138" height="28" rx="5" fill="url(#mLeg)"/>
+  <text x="315" y="285" text-anchor="middle" fill="#111827" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="800">전설 40%</text>
+
+  <!-- Card 3 -->
+  <rect x="22" y="316" width="376" height="80" rx="10" fill="#13223e" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="36" y="340" fill="#fde68a" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="15.5" font-weight="800">지평의 성당 · 마스터</text>
+  <text x="384" y="340" text-anchor="end" fill="#94a3b8" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5">기존: 영80 · 전20</text>
+  <rect x="36" y="354" width="138" height="28" rx="5" fill="url(#mHero)"/>
+  <text x="105" y="373" text-anchor="middle" fill="#ffffff" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="700">영웅 40%</text>
+  <rect x="176" y="354" width="208" height="28" rx="5" fill="url(#mLeg)"/>
+  <text x="280" y="373" text-anchor="middle" fill="#111827" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="800">전설 60% (3배)</text>
+
+  <!-- Card 4 -->
+  <rect x="22" y="404" width="376" height="80" rx="10" fill="#111d34" stroke="#233557" stroke-width="1"/>
+  <text x="36" y="428" fill="#f8fafc" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="15.5" font-weight="700">세르카 · 노말 (장신구)</text>
+  <text x="384" y="428" text-anchor="end" fill="#94a3b8" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5">기존: 희90 · 영10</text>
+  <rect x="36" y="442" width="208" height="28" rx="5" fill="url(#mRare)"/>
+  <text x="140" y="461" text-anchor="middle" fill="#ffffff" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="700">희귀 60%</text>
+  <rect x="246" y="442" width="138" height="28" rx="5" fill="url(#mHero)"/>
+  <text x="315" y="461" text-anchor="middle" fill="#ffffff" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="700">영웅 40%</text>
+
+  <!-- Card 5 -->
+  <rect x="22" y="492" width="376" height="80" rx="10" fill="#13223e" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="36" y="516" fill="#fde68a" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="15.5" font-weight="800">세르카 · 하드 (장신구)</text>
+  <text x="384" y="516" text-anchor="end" fill="#94a3b8" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5">기존: 영90 · 전10</text>
+  <rect x="36" y="530" width="208" height="28" rx="5" fill="url(#mHero)"/>
+  <text x="140" y="549" text-anchor="middle" fill="#ffffff" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="700">영웅 60%</text>
+  <rect x="246" y="530" width="138" height="28" rx="5" fill="url(#mLeg)"/>
+  <text x="315" y="549" text-anchor="middle" fill="#111827" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="800">전설 40%</text>
+
+  <!-- Card 6 -->
+  <rect x="22" y="580" width="376" height="80" rx="10" fill="#111d34" stroke="#233557" stroke-width="1"/>
+  <text x="36" y="604" fill="#f8fafc" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="15.5" font-weight="700">벨가르딘 · 노말 (장비)</text>
+  <text x="384" y="604" text-anchor="end" fill="#94a3b8" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5">기존: 희90 · 영10</text>
+  <rect x="36" y="618" width="208" height="28" rx="5" fill="url(#mRare)"/>
+  <text x="140" y="637" text-anchor="middle" fill="#ffffff" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="700">희귀 60%</text>
+  <rect x="246" y="618" width="138" height="28" rx="5" fill="url(#mHero)"/>
+  <text x="315" y="637" text-anchor="middle" fill="#ffffff" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="700">영웅 40%</text>
+
+  <!-- Card 7 -->
+  <rect x="22" y="668" width="376" height="80" rx="10" fill="#13223e" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="36" y="692" fill="#fde68a" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="15.5" font-weight="800">벨가르딘 · 하드 (장비)</text>
+  <text x="384" y="692" text-anchor="end" fill="#94a3b8" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5">기존: 영90 · 전10</text>
+  <rect x="36" y="706" width="208" height="28" rx="5" fill="url(#mHero)"/>
+  <text x="140" y="725" text-anchor="middle" fill="#ffffff" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="700">영웅 60%</text>
+  <rect x="246" y="706" width="138" height="28" rx="5" fill="url(#mLeg)"/>
+  <text x="315" y="725" text-anchor="middle" fill="#111827" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="800">전설 40%</text>
+
+  <text x="24" y="770" fill="#64748b" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12">출처: 로스트아크 12/30 공식 패치노트 · 라리마 아카이브</text>
+</svg>

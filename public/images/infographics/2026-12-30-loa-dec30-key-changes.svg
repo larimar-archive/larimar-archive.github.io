@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" role="img" aria-label="로스트아크 12월 30일 패치 핵심 변경 4대 포인트 및 낙원 증명 지옥 열쇠 판정 기준">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0e172a"/>
+      <stop offset="100%" stop-color="#172542"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="520" rx="18" fill="url(#bg2)"/>
+  <rect x="14" y="14" width="932" height="492" rx="14" fill="none" stroke="#2c3e66" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="34" y="30" width="146" height="28" rx="14" fill="#1e3a5f" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="107" y="49" text-anchor="middle" fill="#7dd3fc" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" font-weight="700">12/30 시스템 개편</text>
+  <text x="194" y="50" fill="#f8fafc" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="22" font-weight="800">접속 전 꼭 챙겨야 할 4대 핵심 변경 &amp; 주의사항</text>
+
+  <!-- Card 1 (Top Left - Green: 입장 & 전투력 UI) -->
+  <rect x="34" y="78" width="436" height="196" rx="12" fill="#111e35" stroke="#22c55e" stroke-width="1.5"/>
+  <rect x="52" y="94" width="108" height="26" rx="13" fill="#052e16" stroke="#4ade80" stroke-width="1"/>
+  <text x="106" y="112" text-anchor="middle" fill="#86efac" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700">입장 조건 완화</text>
+  <text x="172" y="113" fill="#f8fafc" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="16" font-weight="800">템렙 입장 제거 &amp; 전투력 UI 확대</text>
+  <text x="52" y="146" fill="#cbd5e1" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13.5">• 엔드 콘텐츠 입장 조건에서 아이템 레벨 완전 제거</text>
+  <text x="52" y="172" fill="#cbd5e1" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13.5">• 가디언 프론티어 입장 조건 및 확인 버튼 전면 삭제</text>
+  <text x="52" y="198" fill="#cbd5e1" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13.5">• 파티 찾기 라운지 &amp; 입장 UI 기준을 전투력으로 통일</text>
+  <text x="52" y="224" fill="#cbd5e1" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13.5">• 다른 캐릭터 바로 접속 목록에도 캐릭터별 전투력 표기</text>
+  <text x="52" y="254" fill="#4ade80" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700">→ 부캐 접속·파티 지원 시 전투력 확인이 한결 빨라짐</text>
+
+  <!-- Card 2 (Top Right - Red: 낙원 증명 지옥 열쇠 변경) -->
+  <rect x="490" y="78" width="436" height="196" rx="12" fill="#1d1426" stroke="#ef4444" stroke-width="1.5"/>
+  <rect x="508" y="94" width="114" height="26" rx="13" fill="#450a0a" stroke="#f87171" stroke-width="1"/>
+  <text x="565" y="112" text-anchor="middle" fill="#fca5a5" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700">주간 보상 주의</text>
+  <text x="634" y="113" fill="#f8fafc" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="16" font-weight="800">낙원 '증명' 지옥 열쇠 매주 참여 필수</text>
+  <text x="508" y="146" fill="#e2e8f0" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13.5">• 변경: 매주 본인 기록 단계 이상에 직접 도전해야 지급</text>
+  <rect x="508" y="160" width="194" height="68" rx="8" fill="#052e16" stroke="#22c55e" stroke-width="1"/>
+  <text x="522" y="182" fill="#86efac" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" font-weight="700">참여 인정 (열쇠 지급 O)</text>
+  <text x="522" y="202" fill="#dcfce7" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5">보스 처치 / 시간 끝까지 완주</text>
+  <text x="522" y="219" fill="#dcfce7" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5">(기록 미갱신도 정상 인정)</text>
+  <rect x="714" y="160" width="194" height="68" rx="8" fill="#450a0a" stroke="#ef4444" stroke-width="1"/>
+  <text x="728" y="182" fill="#fca5a5" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" font-weight="700">불인정 (열쇠 미지급 X)</text>
+  <text x="728" y="202" fill="#fee2e2" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5">[중단하기] 이탈 / 단순 사망</text>
+  <text x="728" y="219" fill="#fee2e2" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5">(사망 시 HP 갱신 때만 인정)</text>
+  <text x="508" y="254" fill="#fca5a5" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700">※ 배너·칭호(치장 보상)는 기존대로 참여 여부 무관 지급</text>
+
+  <!-- Card 3 (Bottom Left - Gold: 알데바란 상단 상향) -->
+  <rect x="34" y="292" width="436" height="186" rx="12" fill="#171f36" stroke="#f59e0b" stroke-width="1.5"/>
+  <rect x="52" y="308" width="108" height="26" rx="13" fill="#451a03" stroke="#fbbf24" stroke-width="1"/>
+  <text x="106" y="326" text-anchor="middle" fill="#fde68a" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700">보상 대폭 상향</text>
+  <text x="172" y="327" fill="#f8fafc" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="16" font-weight="800">알데바란 모험 상단 &amp; 두키 포인트</text>
+  <text x="52" y="360" fill="#cbd5e1" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13.5">• 장신구 마력 제어기 교환 제한: 1회 → 6회로 6배 상향</text>
+  <text x="52" y="386" fill="#cbd5e1" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13.5">• 우호 30 보상: 보구 마력 제어기 1 + 신뢰의 증서 1 상자</text>
+  <text x="52" y="412" fill="#cbd5e1" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13.5">• 시작의 반짝 상자 V(10→15개) · VI(10→20개) 증서 상향</text>
+  <text x="52" y="438" fill="#cbd5e1" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13.5">• 주간 두키 포인트 획득 제한 오류 수정 (500 → 1,000)</text>
+  <text x="52" y="464" fill="#fbbf24" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700">→ 반짝 반짝 탭 제어기 5회 추가 교환 꼭 챙기기</text>
+
+  <!-- Card 4 (Bottom Right - Cyan/Amber: 소급 보상 & 제재 경고) -->
+  <rect x="490" y="292" width="436" height="186" rx="12" fill="#131f36" stroke="#38bdf8" stroke-width="1.5"/>
+  <rect x="508" y="308" width="114" height="26" rx="13" fill="#082f49" stroke="#38bdf8" stroke-width="1"/>
+  <text x="565" y="326" text-anchor="middle" fill="#bae6fd" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700">소급 · 편의 · 주의</text>
+  <text x="634" y="327" fill="#f8fafc" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="16" font-weight="800">통합 보관함 소급 &amp; 채집 악용 경고</text>
+  <text x="508" y="360" fill="#cbd5e1" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13.5">• 럭키 보상 상자 I (3~9단계) 부족분 통합 보관함 소급</text>
+  <text x="508" y="386" fill="#cbd5e1" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13.5">• 크리스마스 핫타임 미달성 오류 → 페이토 주화 소급</text>
+  <text x="508" y="412" fill="#cbd5e1" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13.5">• 마법사·스페셜리스트(여) 인상 12/23 이전 원복</text>
+  <text x="508" y="438" fill="#cbd5e1" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13.5">• 통합 상점 최대 9,999개 구매 · 아크 그리드 젬 잠금 복구</text>
+  <text x="508" y="464" fill="#fca5a5" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700">⚠ 생활 채집 탈것 취소 버그 수정 + 악용 전수 조사 경고</text>
+
+  <text x="36" y="497" fill="#64748b" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12">출처: 로스트아크 공식 홈페이지 2026.12.30(수) 업데이트 내역 안내 · 라리마 아카이브</text>
+</svg>

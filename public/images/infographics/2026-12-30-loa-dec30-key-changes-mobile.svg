@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 860" width="420" height="860" role="img" aria-label="로스트아크 12월 30일 패치 핵심 변경 4대 포인트 모바일">
+  <defs>
+    <linearGradient id="mbg2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0e172a"/>
+      <stop offset="100%" stop-color="#172542"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="420" height="860" rx="16" fill="url(#mbg2)"/>
+  <rect x="10" y="10" width="400" height="840" rx="12" fill="none" stroke="#2c3e66" stroke-width="1.5"/>
+
+  <rect x="24" y="24" width="138" height="26" rx="13" fill="#1e3a5f" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="93" y="42" text-anchor="middle" fill="#7dd3fc" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" font-weight="700">12/30 시스템 개편</text>
+  <text x="24" y="76" fill="#f8fafc" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="19" font-weight="800">접속 전 필수 4대 변경 요약</text>
+
+  <!-- Card 1 -->
+  <rect x="22" y="96" width="376" height="162" rx="12" fill="#111e35" stroke="#22c55e" stroke-width="1.5"/>
+  <rect x="36" y="110" width="104" height="24" rx="12" fill="#052e16" stroke="#4ade80" stroke-width="1"/>
+  <text x="88" y="127" text-anchor="middle" fill="#86efac" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700">입장 조건 완화</text>
+  <text x="150" y="128" fill="#f8fafc" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="15.5" font-weight="800">템렙 제거 · 전투력 UI</text>
+  <text x="36" y="158" fill="#cbd5e1" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14">• 엔드 콘텐츠 아이템 레벨 조건 제거</text>
+  <text x="36" y="182" fill="#cbd5e1" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14">• 가디언 프론티어 입장 조건 전면 삭제</text>
+  <text x="36" y="206" fill="#cbd5e1" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14">• 파티 찾기·캐릭터 바로 접속 전투력 표기</text>
+  <text x="36" y="236" fill="#4ade80" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13.5" font-weight="700">→ 부캐 전환·파티 지원 편의성 대폭 개선</text>
+
+  <!-- Card 2 -->
+  <rect x="22" y="272" width="376" height="198" rx="12" fill="#1d1426" stroke="#ef4444" stroke-width="1.5"/>
+  <rect x="36" y="286" width="110" height="24" rx="12" fill="#450a0a" stroke="#f87171" stroke-width="1"/>
+  <text x="91" y="303" text-anchor="middle" fill="#fca5a5" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700">주간 보상 주의</text>
+  <text x="156" y="304" fill="#f8fafc" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="15.5" font-weight="800">낙원 '증명' 열쇠 변경</text>
+  <text x="36" y="334" fill="#e2e8f0" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14">매주 본인 기록 단계 이상 직접 도전 필수!</text>
+  <rect x="36" y="346" width="348" height="44" rx="8" fill="#052e16" stroke="#22c55e" stroke-width="1"/>
+  <text x="48" y="373" fill="#86efac" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13.5" font-weight="700">O 인정: 보스 처치 또는 제한 시간 완주</text>
+  <rect x="36" y="398" width="348" height="44" rx="8" fill="#450a0a" stroke="#ef4444" stroke-width="1"/>
+  <text x="48" y="425" fill="#fca5a5" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13.5" font-weight="700">X 불인정: [중단하기] / 기록 미갱신 사망</text>
+  <text x="36" y="460" fill="#cbd5e1" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5">※ 배너·칭호(치장 보상)는 참여 무관 기존 동일</text>
+
+  <!-- Card 3 -->
+  <rect x="22" y="484" width="376" height="164" rx="12" fill="#171f36" stroke="#f59e0b" stroke-width="1.5"/>
+  <rect x="36" y="498" width="104" height="24" rx="12" fill="#451a03" stroke="#fbbf24" stroke-width="1"/>
+  <text x="88" y="515" text-anchor="middle" fill="#fde68a" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700">보상 대폭 상향</text>
+  <text x="150" y="516" fill="#f8fafc" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="15.5" font-weight="800">알데바란 상단 · 두키</text>
+  <text x="36" y="546" fill="#cbd5e1" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14">• 장신구 마력 제어기 교환: 1회 → 6회</text>
+  <text x="36" y="570" fill="#cbd5e1" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14">• 우호 30 보상·신뢰의 증서 수량 증량</text>
+  <text x="36" y="594" fill="#cbd5e1" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14">• 주간 두키 포인트 제한 500 → 1,000</text>
+  <text x="36" y="626" fill="#fbbf24" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13.5" font-weight="700">→ 반짝 반짝 탭 추가 교환 꼭 챙기기</text>
+
+  <!-- Card 4 -->
+  <rect x="22" y="662" width="376" height="164" rx="12" fill="#131f36" stroke="#38bdf8" stroke-width="1.5"/>
+  <rect x="36" y="676" width="110" height="24" rx="12" fill="#082f49" stroke="#38bdf8" stroke-width="1"/>
+  <text x="91" y="693" text-anchor="middle" fill="#bae6fd" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700">소급 · 편의 · 경고</text>
+  <text x="156" y="694" fill="#f8fafc" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="15.5" font-weight="800">보관함 소급 &amp; 주요 수정</text>
+  <text x="36" y="724" fill="#cbd5e1" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14">• 럭키 상자 I(3~9단계)·핫타임 주화 소급</text>
+  <text x="36" y="748" fill="#cbd5e1" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14">• 마법사·스페셜리스트(여) 인상 원복</text>
+  <text x="36" y="772" fill="#cbd5e1" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14">• 통합 상점 9,999개 구매 · 젬 잠금 복구</text>
+  <text x="36" y="804" fill="#fca5a5" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" font-weight="700">⚠ 채집 탈것 취소 버그 수정 + 악용 조사 경고</text>
+
+  <text x="24" y="844" fill="#64748b" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12">출처: 로스트아크 12/30 공식 패치노트 · 라리마 아카이브</text>
+</svg>
