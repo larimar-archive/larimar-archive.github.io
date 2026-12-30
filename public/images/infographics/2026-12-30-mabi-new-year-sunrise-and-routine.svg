@@ -18,7 +18,7 @@
   <rect x="32" y="24" width="176" height="28" rx="14" fill="#3b1d0c" stroke="#f59e0b" stroke-width="1"/>
   <text x="120" y="43" text-anchor="middle" fill="#fde68a" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13" font-weight="700">TIMETABLE &amp; ROUTINE</text>
   <text x="224" y="44" fill="#94a3b8" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13">콜헨 앞바다 불꽃·해돋이 + 2주 동시 클리어 동선</text>
-  <text x="32" y="84" fill="#f8fafc" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="25" font-weight="800">신년 해돋이 시간표 &amp; NPC 에반 실수 방지 루틴</text>
+  <text x="32" y="84" fill="#f8fafc" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="25" font-weight="800">신년 해돋이 시간표 &amp; 주간 미션 카운팅 안내</text>
   <text x="928" y="82" text-anchor="end" fill="#64748b" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="12" font-weight="600">라리마 아카이브 · 루카 기록관</text>
 
   <!-- Section 1: Sunrise Timetable -->
@@ -54,7 +54,7 @@
   <text x="690" y="226" fill="#6ee7b7" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="12">길드 함선·비공개 채널 가능</text>
   <text x="690" y="246" fill="#94a3b8" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="11">마지막 해돋이: 1/3(일) 00:10</text>
 
-  <!-- Section 2 Bottom: Left = Efficient Routine, Right = Critical Warning -->
+  <!-- Section 2 Bottom: Left = Efficient Routine, Right = Accurate Counting Info -->
   <!-- Left Box -->
   <rect x="32" y="302" width="470" height="228" rx="14" fill="#10203a" stroke="#34d399" stroke-width="1.5"/>
   <text x="54" y="334" fill="#6ee7b7" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="16" font-weight="800">2. 토벌 + 운세 동시 클리어 최적 동선</text>
@@ -71,15 +71,16 @@
   <text x="70" y="484" fill="#fbbf24" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13" font-weight="700">STEP 3 · 던전 20회 부족분은 은동전 미사용 클리어 OK</text>
   <text x="70" y="502" fill="#cbd5e1" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="12">→ 일반·심층·요일 던전 합산 인정 (재화 없이 돌아도 카운트)</text>
 
-  <!-- Right Box: Red Warning -->
-  <rect x="520" y="302" width="408" height="228" rx="14" fill="#23121b" stroke="#ef4444" stroke-width="2"/>
-  <rect x="542" y="320" width="128" height="26" rx="13" fill="#dc2626"/>
-  <text x="606" y="338" text-anchor="middle" fill="#ffffff" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13" font-weight="800">실수 방지 경고</text>
-  <text x="542" y="374" fill="#fecaca" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="17" font-weight="800">NPC 에반 주간 정산 금지!</text>
-  <text x="542" y="404" fill="#f8fafc" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13">어비스 3회 · 레이드 2회 전리품 미션은</text>
-  <text x="542" y="426" fill="#fca5a5" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13" font-weight="700">NPC 에반 정산 시 횟수가 오르지 않습니다.</text>
+  <!-- Right Box: Accurate Mission Counting Info -->
+  <rect x="520" y="302" width="408" height="228" rx="14" fill="#132238" stroke="#38bdf8" stroke-width="1.8"/>
+  <rect x="542" y="320" width="136" height="26" rx="13" fill="#0369a1"/>
+  <text x="610" y="338" text-anchor="middle" fill="#e0f2fe" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13" font-weight="800">미션 카운팅 안내</text>
+  <text x="542" y="372" fill="#7dd3fc" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="16" font-weight="800">에반 주간 정산은 횟수 미포함</text>
+  <text x="542" y="400" fill="#e2e8f0" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13">월요일 에반 정산 수령은 평소대로 무방하나,</text>
+  <text x="542" y="422" fill="#fde68a" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13" font-weight="700">어비스·레이드 미션 횟수에는 합산되지 않아요.</text>
 
-  <rect x="542" y="446" width="364" height="66" rx="8" fill="#172b24" stroke="#34d399" stroke-width="1.2"/>
-  <text x="558" y="470" fill="#6ee7b7" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13" font-weight="700">정답: 직접 클리어 또는 전리품 상자 구매!</text>
-  <text x="558" y="494" fill="#d1fae5" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="12">1주차 보상은 반드시 1/7(목) 05:59 전 수령</text>
+  <rect x="542" y="442" width="364" height="72" rx="8" fill="#172b24" stroke="#34d399" stroke-width="1.2"/>
+  <text x="558" y="465" fill="#6ee7b7" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13" font-weight="700">인정: 직접 클리어(부캐 합산) · 전리품 상자 구매</text>
+  <text x="558" y="486" fill="#d1fae5" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="12">12/28 기클리어자: 1/4(월) 초기화 후 진행 가능</text>
+  <text x="558" y="505" fill="#fde68a" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="11">※ 1주차 보상 수령 마감: 1/7(목) 오전 5:59</text>
 </svg>
