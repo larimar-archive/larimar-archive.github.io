@@ -140,6 +140,13 @@
       "cover": "/images/covers/2026-12-29-part2-raid-gold-combat-power-table.jpg",
       "game": "lostark",
       "recorded_at": "2026-12-29T11:20:24Z"
+    },
+    {
+      "sha256": "fb1ab295d8d124375392c66ea04abe63307a42d1529a4f82379bf57d8e65bcad",
+      "source": "scripts/cover-backdrops/mabinogi-mobile/mabi-classes-group.jpg",
+      "cover": "/images/covers/2026-12-30-season3-jumping-up-85-ticket-burning-guide.jpg",
+      "game": "mabinogi-mobile",
+      "recorded_at": "2026-12-30T02:07:25Z"
     }
   ]
 }

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 760" width="420" height="760" role="img" aria-label="마비노기 모바일 시즌 3 점핑업 4단계 로드맵 모바일">
+  <defs>
+    <linearGradient id="bgM1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0a1628"/>
+      <stop offset="100%" stop-color="#0f233e"/>
+    </linearGradient>
+  </defs>
+  <rect width="420" height="760" rx="16" fill="url(#bgM1)"/>
+  <rect x="0" y="0" width="420" height="5" fill="#38bdf8"/>
+
+  <text x="22" y="34" fill="#7dd3fc" font-size="12" font-weight="800" font-family="'Pretendard','Noto Sans KR',sans-serif">SEASON 3 · JUMPING UP ROADMAP</text>
+  <text x="22" y="64" fill="#ffffff" font-size="20" font-weight="800" font-family="'Pretendard','Noto Sans KR',sans-serif">시즌 3 점핑업 4단계 최적 동선</text>
+  <text x="22" y="86" fill="#94a3b8" font-size="13" font-family="'Pretendard','Noto Sans KR',sans-serif">신규(12/17~) · 복귀(30일 미접속) 전용</text>
+
+  <!-- Step 1 -->
+  <rect x="20" y="104" width="380" height="128" rx="12" fill="#102540" stroke="#38bdf8" stroke-width="1.5"/>
+  <rect x="34" y="118" width="84" height="24" rx="12" fill="#0284c7"/>
+  <text x="76" y="135" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="800" font-family="'Pretendard','Noto Sans KR',sans-serif">STEP 01</text>
+  <text x="128" y="136" fill="#ffffff" font-size="16" font-weight="800" font-family="'Pretendard','Noto Sans KR',sans-serif">바쁘다 바빠, 점핑업!</text>
+  <text x="34" y="166" fill="#86efac" font-size="14" font-weight="700" font-family="'Pretendard','Noto Sans KR',sans-serif">「어떤 호의」 클리어 → 55레벨 티켓 사용</text>
+  <text x="34" y="190" fill="#e2e8f0" font-size="13.5" font-family="'Pretendard','Noto Sans KR',sans-serif">• 여신강림 1장 자동 완료 + 보상 소급 지급</text>
+  <text x="34" y="212" fill="#bae6fd" font-size="13.5" font-family="'Pretendard','Noto Sans KR',sans-serif">• 패션 티켓 10 + 펫 티켓 10 + 정령의 날개 400</text>
+
+  <text x="210" y="252" text-anchor="middle" fill="#38bdf8" font-size="18" font-weight="800" font-family="'Pretendard','Noto Sans KR',sans-serif">▼</text>
+
+  <!-- Step 2 -->
+  <rect x="20" y="260" width="380" height="128" rx="12" fill="#102935" stroke="#22c55e" stroke-width="1.6"/>
+  <rect x="34" y="274" width="84" height="24" rx="12" fill="#16a34a"/>
+  <text x="76" y="291" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="800" font-family="'Pretendard','Noto Sans KR',sans-serif">STEP 02</text>
+  <text x="128" y="292" fill="#ffffff" font-size="16" font-weight="800" font-family="'Pretendard','Noto Sans KR',sans-serif">한번 더! 점핑업!</text>
+  <text x="34" y="322" fill="#4ade80" font-size="14" font-weight="700" font-family="'Pretendard','Noto Sans KR',sans-serif">「심층을 향해서」 완료 → 85레벨 티켓 사용</text>
+  <text x="34" y="346" fill="#e2e8f0" font-size="13.5" font-family="'Pretendard','Noto Sans KR',sans-serif">• 여신강림 2~4장·외전 자동 완료 + 보상 소급</text>
+  <text x="34" y="368" fill="#bbf7d0" font-size="13.5" font-family="'Pretendard','Noto Sans KR',sans-serif">• 환생석(7일) + 미지의 ☆8 룬 4종 획득</text>
+
+  <text x="210" y="408" text-anchor="middle" fill="#22c55e" font-size="18" font-weight="800" font-family="'Pretendard','Noto Sans KR',sans-serif">▼</text>
+
+  <!-- Step 3 -->
+  <rect x="20" y="416" width="380" height="132" rx="12" fill="#1c2238" stroke="#a855f7" stroke-width="1.6"/>
+  <rect x="34" y="430" width="84" height="24" rx="12" fill="#9333ea"/>
+  <text x="76" y="447" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="800" font-family="'Pretendard','Noto Sans KR',sans-serif">STEP 03</text>
+  <text x="128" y="448" fill="#ffffff" font-size="16" font-weight="800" font-family="'Pretendard','Noto Sans KR',sans-serif">에린 버닝 챌린지</text>
+  <text x="34" y="478" fill="#d8b4fe" font-size="14" font-weight="700" font-family="'Pretendard','Noto Sans KR',sans-serif">100Lv · 전투력 8만 · 부스트 5,000pt 목표</text>
+  <text x="34" y="502" fill="#e2e8f0" font-size="13.5" font-family="'Pretendard','Noto Sans KR',sans-serif">• 출석 7일 ★10 전설 방어구 룬 상자 획득</text>
+  <text x="34" y="526" fill="#e9d5ff" font-size="13.5" font-family="'Pretendard','Noto Sans KR',sans-serif">• 6.5~8만 잔영 장비 풀셋 + 데카 500 + 200만G</text>
+
+  <text x="210" y="568" text-anchor="middle" fill="#f59e0b" font-size="18" font-weight="800" font-family="'Pretendard','Noto Sans KR',sans-serif">▼</text>
+
+  <!-- Step 4 -->
+  <rect x="20" y="576" width="380" height="162" rx="12" fill="#271d14" stroke="#f59e0b" stroke-width="1.8"/>
+  <rect x="34" y="590" width="114" height="24" rx="12" fill="#d97706"/>
+  <text x="91" y="607" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="800" font-family="'Pretendard','Noto Sans KR',sans-serif">STEP 04 · 1/14 마감</text>
+  <text x="158" y="608" fill="#ffffff" font-size="16" font-weight="800" font-family="'Pretendard','Noto Sans KR',sans-serif">각인 강화 지원</text>
+  <text x="34" y="638" fill="#fde68a" font-size="14" font-weight="700" font-family="'Pretendard','Noto Sans KR',sans-serif">가장 먼저 끝나는 이벤트! (2027.1.14 마감)</text>
+  <text x="34" y="662" fill="#e2e8f0" font-size="13.5" font-family="'Pretendard','Noto Sans KR',sans-serif">• 매일 강화 3회로 룬의 파편·촉매 누적 수급</text>
+  <text x="34" y="686" fill="#e2e8f0" font-size="13.5" font-family="'Pretendard','Noto Sans KR',sans-serif">• +12 각인 강화권 사용 시 5·8·10강 미션 인정</text>
+  <text x="34" y="714" fill="#fca5a5" font-size="13.5" font-weight="700" font-family="'Pretendard','Noto Sans KR',sans-serif">⚠ 일일 보상 미수령 시 06시 초기화와 함께 소멸!</text>
+</svg>

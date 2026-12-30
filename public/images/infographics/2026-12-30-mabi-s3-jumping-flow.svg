@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 460" width="960" height="460" role="img" aria-label="마비노기 모바일 시즌 3 신규·복귀 4단계 점핑업 로드맵">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a1628"/>
+      <stop offset="55%" stop-color="#0f233e"/>
+      <stop offset="100%" stop-color="#0b1a30"/>
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="460" rx="18" fill="url(#bgGrad)"/>
+  <rect x="0" y="0" width="960" height="5" rx="2" fill="url(#accentBar)"/>
+
+  <!-- Header -->
+  <text x="36" y="42" fill="#7dd3fc" font-size="13" font-weight="800" letter-spacing="1.2" font-family="'Pretendard','Noto Sans KR',sans-serif">MABINOGI MOBILE SEASON 3 · JUMPING UP ROADMAP</text>
+  <text x="36" y="74" fill="#ffffff" font-size="24" font-weight="800" font-family="'Pretendard','Noto Sans KR',sans-serif">신규·복귀 모험가 55 → 85 → 100레벨 점핑업 4단계 최적 동선</text>
+  <rect x="748" y="24" width="176" height="28" rx="14" fill="#0f2946" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="836" y="43" text-anchor="middle" fill="#bae6fd" font-size="12" font-weight="700" font-family="'Pretendard','Noto Sans KR',sans-serif">기간: ~ 2027.3.25(목)</text>
+
+  <!-- Step 1 Card -->
+  <rect x="36" y="102" width="204" height="252" rx="14" fill="#102540" stroke="#38bdf8" stroke-width="1.6"/>
+  <rect x="52" y="118" width="84" height="24" rx="12" fill="#0284c7"/>
+  <text x="94" y="135" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="800" font-family="'Pretendard','Noto Sans KR',sans-serif">STEP 01</text>
+  <text x="52" y="170" fill="#ffffff" font-size="17" font-weight="800" font-family="'Pretendard','Noto Sans KR',sans-serif">바쁘다 바빠, 점핑업!</text>
+  <text x="52" y="196" fill="#7dd3fc" font-size="13" font-weight="700" font-family="'Pretendard','Noto Sans KR',sans-serif">목표: 55레벨 즉시 도달</text>
+  <line x1="52" y1="210" x2="224" y2="210" stroke="#1e3a5f" stroke-width="1"/>
+  <text x="52" y="232" fill="#e2e8f0" font-size="12.5" font-family="'Pretendard','Noto Sans KR',sans-serif">• 메인 퀘스트 진행</text>
+  <text x="52" y="254" fill="#86efac" font-size="12.5" font-weight="700" font-family="'Pretendard','Noto Sans KR',sans-serif">• 「어떤 호의」 클리어</text>
+  <text x="52" y="276" fill="#e2e8f0" font-size="12.5" font-family="'Pretendard','Noto Sans KR',sans-serif">• 55레벨 티켓 수령·사용</text>
+  <rect x="50" y="298" width="176" height="40" rx="8" fill="#0b1b30" stroke="#38bdf8" stroke-opacity="0.5"/>
+  <text x="138" y="315" text-anchor="middle" fill="#bae6fd" font-size="11.5" font-weight="700" font-family="'Pretendard','Noto Sans KR',sans-serif">여신강림 1장 자동 완료</text>
+  <text x="138" y="331" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="'Pretendard','Noto Sans KR',sans-serif">+ 펫 티켓 10 · 패션 티켓 10</text>
+
+  <!-- Arrow 1->2 -->
+  <path d="M 244 228 L 260 228" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="266,228 256,221 256,235" fill="#38bdf8"/>
+
+  <!-- Step 2 Card -->
+  <rect x="270" y="102" width="204" height="252" rx="14" fill="#102935" stroke="#22c55e" stroke-width="1.8"/>
+  <rect x="286" y="118" width="84" height="24" rx="12" fill="#16a34a"/>
+  <text x="328" y="135" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="800" font-family="'Pretendard','Noto Sans KR',sans-serif">STEP 02</text>
+  <text x="286" y="170" fill="#ffffff" font-size="17" font-weight="800" font-family="'Pretendard','Noto Sans KR',sans-serif">한번 더! 점핑업!</text>
+  <text x="286" y="196" fill="#4ade80" font-size="13" font-weight="700" font-family="'Pretendard','Noto Sans KR',sans-serif">목표: 85레벨 + 환생석</text>
+  <line x1="286" y1="210" x2="458" y2="210" stroke="#1e403a" stroke-width="1"/>
+  <text x="286" y="232" fill="#e2e8f0" font-size="12.5" font-family="'Pretendard','Noto Sans KR',sans-serif">• 각인·분해·수리·룬승급</text>
+  <text x="286" y="254" fill="#86efac" font-size="12.5" font-weight="700" font-family="'Pretendard','Noto Sans KR',sans-serif">• 「심층을 향해서」 완료</text>
+  <text x="286" y="276" fill="#e2e8f0" font-size="12.5" font-family="'Pretendard','Noto Sans KR',sans-serif">• 85레벨 티켓 + 환생석</text>
+  <rect x="284" y="298" width="176" height="40" rx="8" fill="#0b1f1c" stroke="#22c55e" stroke-opacity="0.55"/>
+  <text x="372" y="315" text-anchor="middle" fill="#bbf7d0" font-size="11.5" font-weight="700" font-family="'Pretendard','Noto Sans KR',sans-serif">여신강림 2~4장 외전 완료</text>
+  <text x="372" y="331" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="'Pretendard','Noto Sans KR',sans-serif">+ 미지의 ☆8 룬 4종 획득</text>
+
+  <!-- Arrow 2->3 -->
+  <path d="M 478 228 L 494 228" stroke="#22c55e" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="500,228 490,221 490,235" fill="#22c55e"/>
+
+  <!-- Step 3 Card -->
+  <rect x="504" y="102" width="204" height="252" rx="14" fill="#1c2238" stroke="#a855f7" stroke-width="1.6"/>
+  <rect x="520" y="118" width="84" height="24" rx="12" fill="#9333ea"/>
+  <text x="562" y="135" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="800" font-family="'Pretendard','Noto Sans KR',sans-serif">STEP 03</text>
+  <text x="520" y="170" fill="#ffffff" font-size="17" font-weight="800" font-family="'Pretendard','Noto Sans KR',sans-serif">에린 버닝 챌린지</text>
+  <text x="520" y="196" fill="#d8b4fe" font-size="13" font-weight="700" font-family="'Pretendard','Noto Sans KR',sans-serif">목표: 100Lv · 투력 8만</text>
+  <line x1="520" y1="210" x2="692" y2="210" stroke="#312e59" stroke-width="1"/>
+  <text x="520" y="232" fill="#e2e8f0" font-size="12.5" font-family="'Pretendard','Noto Sans KR',sans-serif">• 출석 7일 ★10 방어구룬</text>
+  <text x="520" y="254" fill="#e9d5ff" font-size="12.5" font-weight="700" font-family="'Pretendard','Noto Sans KR',sans-serif">• 6.5~8만 잔영 장비 풀셋</text>
+  <text x="520" y="276" fill="#e2e8f0" font-size="12.5" font-family="'Pretendard','Noto Sans KR',sans-serif">• 부스트 5,000pt 달성</text>
+  <rect x="518" y="298" width="176" height="40" rx="8" fill="#14142b" stroke="#a855f7" stroke-opacity="0.55"/>
+  <text x="606" y="315" text-anchor="middle" fill="#e9d5ff" font-size="11.5" font-weight="700" font-family="'Pretendard','Noto Sans KR',sans-serif">★10 전설 룬 + 200만 골드</text>
+  <text x="606" y="331" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="'Pretendard','Noto Sans KR',sans-serif">+ 4,000pt 데카 500개</text>
+
+  <!-- Arrow 3->4 -->
+  <path d="M 712 228 L 728 228" stroke="#f59e0b" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="734,228 724,221 724,235" fill="#f59e0b"/>
+
+  <!-- Step 4 Card -->
+  <rect x="738" y="102" width="186" height="252" rx="14" fill="#271d14" stroke="#f59e0b" stroke-width="1.8"/>
+  <rect x="754" y="118" width="96" height="24" rx="12" fill="#d97706"/>
+  <text x="802" y="135" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="800" font-family="'Pretendard','Noto Sans KR',sans-serif">STEP 04 · 급함</text>
+  <text x="754" y="170" fill="#ffffff" font-size="17" font-weight="800" font-family="'Pretendard','Noto Sans KR',sans-serif">각인 강화 지원</text>
+  <text x="754" y="196" fill="#fde68a" font-size="13" font-weight="700" font-family="'Pretendard','Noto Sans KR',sans-serif">마감: 2027.1.14(목)</text>
+  <line x1="754" y1="210" x2="908" y2="210" stroke="#4a351c" stroke-width="1"/>
+  <text x="754" y="232" fill="#e2e8f0" font-size="12.5" font-family="'Pretendard','Noto Sans KR',sans-serif">• 일일 3회 강화 시도</text>
+  <text x="754" y="254" fill="#fde047" font-size="12.5" font-weight="700" font-family="'Pretendard','Noto Sans KR',sans-serif">• 10강·13강·15강 도전</text>
+  <text x="754" y="276" fill="#e2e8f0" font-size="12.5" font-family="'Pretendard','Noto Sans KR',sans-serif">• +12 강화권도 인정!</text>
+  <rect x="752" y="298" width="158" height="40" rx="8" fill="#1c140c" stroke="#f59e0b" stroke-opacity="0.55"/>
+  <text x="831" y="315" text-anchor="middle" fill="#fef08a" font-size="11.5" font-weight="700" font-family="'Pretendard','Noto Sans KR',sans-serif">강화 재연소 촉매 대량</text>
+  <text x="831" y="331" text-anchor="middle" fill="#fca5a5" font-size="11" font-weight="700" font-family="'Pretendard','Noto Sans KR',sans-serif">일일 보상 06시 소멸 주의</text>
+
+  <!-- Bottom Tip Strip -->
+  <rect x="36" y="376" width="888" height="58" rx="12" fill="#0d1e36" stroke="#38bdf8" stroke-opacity="0.45"/>
+  <text x="58" y="401" fill="#fde047" font-size="13.5" font-weight="800" font-family="'Pretendard','Noto Sans KR',sans-serif">⭐ 핵심 팁: 4개 이벤트 모두 대상은 「12/17 0시 이후 신규 계정」 또는 「30일 이상 미접속 복귀 계정」이에요!</text>
+  <text x="58" y="422" fill="#cbd5e1" font-size="12.5" font-family="'Pretendard','Noto Sans KR',sans-serif">서버 단위 1회 진행이므로 반드시 본캐(주력 클래스)로 접속한 상태에서 「장비 지원 상자」와 「잔영 지원 상자」를 수령·개봉하세요.</text>
+</svg>

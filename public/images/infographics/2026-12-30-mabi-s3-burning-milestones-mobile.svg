@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 790" width="420" height="790" role="img" aria-label="에린 버닝 챌린지 핵심 보상 및 실수 방지 4가지 모바일">
+  <defs>
+    <linearGradient id="bgM2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1526"/>
+      <stop offset="100%" stop-color="#12213a"/>
+    </linearGradient>
+  </defs>
+  <rect width="420" height="790" rx="16" fill="url(#bgM2)"/>
+  <rect x="0" y="0" width="420" height="5" fill="#a855f7"/>
+
+  <text x="22" y="34" fill="#c084fc" font-size="12" font-weight="800" font-family="'Pretendard','Noto Sans KR',sans-serif">ERINN BURNING CHALLENGE</text>
+  <text x="22" y="64" fill="#ffffff" font-size="20" font-weight="800" font-family="'Pretendard','Noto Sans KR',sans-serif">버닝 챌린지 보상 &amp; 실수 방지</text>
+
+  <!-- Boost Points Box -->
+  <rect x="20" y="84" width="380" height="248" rx="12" fill="#101f36" stroke="#38bdf8" stroke-width="1.4"/>
+  <text x="36" y="114" fill="#7dd3fc" font-size="15.5" font-weight="800" font-family="'Pretendard','Noto Sans KR',sans-serif">⭐ 버닝 부스트 포인트 보상</text>
+
+  <rect x="34" y="128" width="352" height="32" rx="7" fill="#162a47"/>
+  <text x="48" y="149" fill="#93c5fd" font-size="13.5" font-weight="800" font-family="'Pretendard','Noto Sans KR',sans-serif">1,000pt</text>
+  <text x="122" y="149" fill="#f1f5f9" font-size="13.5" font-family="'Pretendard','Noto Sans KR',sans-serif">★9 에픽 방어구 룬 상자 1개</text>
+
+  <rect x="34" y="166" width="352" height="32" rx="7" fill="#162a47"/>
+  <text x="48" y="187" fill="#fde047" font-size="13.5" font-weight="800" font-family="'Pretendard','Noto Sans KR',sans-serif">2,000pt</text>
+  <text x="122" y="187" fill="#f1f5f9" font-size="13.5" font-family="'Pretendard','Noto Sans KR',sans-serif">골드 2,000,000개</text>
+
+  <rect x="34" y="204" width="352" height="32" rx="7" fill="#13313a" stroke="#22c55e"/>
+  <text x="48" y="225" fill="#4ade80" font-size="13.5" font-weight="800" font-family="'Pretendard','Noto Sans KR',sans-serif">3,000pt</text>
+  <text x="122" y="225" fill="#bbf7d0" font-size="13.5" font-weight="700" font-family="'Pretendard','Noto Sans KR',sans-serif">★10 전설 장신구 룬 계열 선택</text>
+
+  <rect x="34" y="242" width="352" height="32" rx="7" fill="#162a47"/>
+  <text x="48" y="263" fill="#7dd3fc" font-size="13.5" font-weight="800" font-family="'Pretendard','Noto Sans KR',sans-serif">4,000pt</text>
+  <text x="122" y="263" fill="#f1f5f9" font-size="13.5" font-family="'Pretendard','Noto Sans KR',sans-serif">데카 500개</text>
+
+  <rect x="34" y="280" width="352" height="32" rx="7" fill="#281d3d" stroke="#c084fc"/>
+  <text x="48" y="301" fill="#e9d5ff" font-size="13.5" font-weight="800" font-family="'Pretendard','Noto Sans KR',sans-serif">5,000pt</text>
+  <text x="122" y="301" fill="#f3e8ff" font-size="13.5" font-weight="700" font-family="'Pretendard','Noto Sans KR',sans-serif">★10 전설 무기 룬 상자 1개</text>
+
+  <!-- Combat Power Box -->
+  <rect x="20" y="348" width="380" height="122" rx="12" fill="#102935" stroke="#22c55e" stroke-width="1.4"/>
+  <text x="36" y="378" fill="#86efac" font-size="15.5" font-weight="800" font-family="'Pretendard','Noto Sans KR',sans-serif">🟢 전투력 6.5만~8만 잔영 장비 풀셋</text>
+  <text x="36" y="404" fill="#e2e8f0" font-size="13.5" font-family="'Pretendard','Noto Sans KR',sans-serif">• 65,000: 잔영 방어구 5부위 지원 상자</text>
+  <text x="36" y="428" fill="#e2e8f0" font-size="13.5" font-family="'Pretendard','Noto Sans KR',sans-serif">• 70,000: ★10 전설 무기 + 엠블럼 룬 상자</text>
+  <text x="36" y="452" fill="#e2e8f0" font-size="13.5" font-family="'Pretendard','Noto Sans KR',sans-serif">• 75,000 / 80,000: 잔영 장신구 + 잔영 무기</text>
+
+  <!-- 4 Warnings Box -->
+  <rect x="20" y="486" width="380" height="284" rx="12" fill="#23141c" stroke="#ef4444" stroke-width="1.6"/>
+  <text x="36" y="516" fill="#fca5a5" font-size="15.5" font-weight="800" font-family="'Pretendard','Noto Sans KR',sans-serif">🔴 수령·개봉 전 실수 방지 4가지</text>
+
+  <text x="36" y="546" fill="#fecaca" font-size="14" font-weight="800" font-family="'Pretendard','Noto Sans KR',sans-serif">1. 은동전·공물 상자 만료: 4일 23시간 59분</text>
+  <text x="36" y="568" fill="#cbd5e1" font-size="13" font-family="'Pretendard','Noto Sans KR',sans-serif">획득 즉시 기간이 줄어드니 필요할 때 수령하세요.</text>
+
+  <text x="36" y="600" fill="#fecaca" font-size="14" font-weight="800" font-family="'Pretendard','Noto Sans KR',sans-serif">2. 지원 상자는 개봉 시점 클래스로 지급</text>
+  <text x="36" y="622" fill="#cbd5e1" font-size="13" font-family="'Pretendard','Noto Sans KR',sans-serif">잔영 방어구·무기 상자는 본캐 클래스 확인 후 개봉!</text>
+
+  <text x="36" y="654" fill="#fde68a" font-size="14" font-weight="800" font-family="'Pretendard','Noto Sans KR',sans-serif">3. 버닝 룬 상자엔 시즌 3 신규 룬 미포함</text>
+  <text x="36" y="676" fill="#cbd5e1" font-size="13" font-family="'Pretendard','Noto Sans KR',sans-serif">아껴두지 말고 전투력 상승 발판으로 바로 쓰세요.</text>
+
+  <text x="36" y="708" fill="#86efac" font-size="14" font-weight="800" font-family="'Pretendard','Noto Sans KR',sans-serif">4. 주간 미션은 전리품 상자 사용 시 인정</text>
+  <text x="36" y="730" fill="#cbd5e1" font-size="13" font-family="'Pretendard','Noto Sans KR',sans-serif">검은 구멍·소환의 결계·필드보스는 직접 플레이 후</text>
+  <text x="36" y="750" fill="#cbd5e1" font-size="13" font-family="'Pretendard','Noto Sans KR',sans-serif">상자를 열어야 카운트됩니다.</text>
+</svg>
