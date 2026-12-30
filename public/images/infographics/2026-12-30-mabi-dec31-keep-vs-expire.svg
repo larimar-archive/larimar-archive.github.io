@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-label="마비노기 모바일 1월 초까지 여유 있는 이벤트 구분 및 12월 31일 정기점검 보상 요약">
+  <defs>
+    <linearGradient id="dlBg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0e172a"/>
+      <stop offset="100%" stop-color="#13253a"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="440" rx="18" fill="url(#dlBg2)"/>
+  <rect x="14" y="14" width="932" height="412" rx="14" fill="none" stroke="#2c4466" stroke-width="1.5"/>
+
+  <rect x="34" y="30" width="142" height="28" rx="14" fill="#052e16" stroke="#4ade80" stroke-width="1.2"/>
+  <text x="105" y="49" text-anchor="middle" fill="#86efac" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" font-weight="700">안심 구분 &amp; 점검 보상</text>
+  <text x="190" y="51" fill="#f8fafc" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="21.5" font-weight="800">내일 안 끝나는 겨울 이벤트 vs 12/31 점검 후 보상</text>
+
+  <!-- Left Card: 여유 있는 이벤트 -->
+  <rect x="34" y="78" width="444" height="316" rx="14" fill="#0f2128" stroke="#22c55e" stroke-width="1.5"/>
+  <rect x="52" y="96" width="136" height="26" rx="13" fill="#052e16" stroke="#4ade80" stroke-width="1"/>
+  <text x="120" y="114" text-anchor="middle" fill="#86efac" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700">내일 안 끝남 · 여유</text>
+  <text x="200" y="115" fill="#f8fafc" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="16" font-weight="800">1월 이후까지 유지되는 주요 상점·재화</text>
+
+  <rect x="52" y="138" width="408" height="72" rx="10" fill="#0c1824" stroke="#1e3a4c" stroke-width="1"/>
+  <text x="68" y="164" fill="#4ade80" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="800">~ 2027.1.7(목) 05:59 까지</text>
+  <text x="68" y="190" fill="#cbd5e1" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13.5">스노우 상점 · 겨울 축제 출석/미션 · 원데이 클래스 · 눈덩이</text>
+
+  <rect x="52" y="220" width="408" height="72" rx="10" fill="#0c1824" stroke="#1e3a4c" stroke-width="1"/>
+  <text x="68" y="246" fill="#38bdf8" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="800">~ 2027.1.14(목) 05:59 까지</text>
+  <text x="68" y="272" fill="#cbd5e1" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13.5">포근한 붉은 양털 · 언덕 위의 불빛 · 각인 강화 지원</text>
+
+  <rect x="52" y="302" width="408" height="72" rx="10" fill="#0c1824" stroke="#1e3a4c" stroke-width="1"/>
+  <text x="68" y="328" fill="#c084fc" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="800">~ 2027.6.24(목) 05:59 까지</text>
+  <text x="68" y="354" fill="#cbd5e1" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13.5">에린 상점 · 에린 여정 증표 (온타임 우편만 먼저 꺼내 두기!)</text>
+
+  <!-- Right Card: 12/31 점검 보상 -->
+  <rect x="496" y="78" width="430" height="316" rx="14" fill="#131e36" stroke="#38bdf8" stroke-width="1.5"/>
+  <rect x="514" y="96" width="128" height="26" rx="13" fill="#082f49" stroke="#38bdf8" stroke-width="1"/>
+  <text x="578" y="114" text-anchor="middle" fill="#bae6fd" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700">12/31 점검 보상</text>
+  <text x="654" y="115" fill="#f8fafc" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="16" font-weight="800">오전 11시 점검 후 챙길 무료 보상</text>
+
+  <rect x="514" y="138" width="394" height="170" rx="10" fill="#0d1527" stroke="#253b63" stroke-width="1"/>
+  <text x="530" y="166" fill="#fde68a" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="700">• 작은 은동전 상자 10개 (1/5 23:59까지 사용)</text>
+  <text x="530" y="196" fill="#e2e8f0" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14">• 골드 70,000개</text>
+  <text x="530" y="226" fill="#e2e8f0" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14">• 정령의 날개 200개</text>
+  <text x="530" y="256" fill="#e2e8f0" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14">• 저주 해제 물약 3개</text>
+  <text x="530" y="286" fill="#e2e8f0" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14">• 티르코네일 고급 요리 선택 상자 1개</text>
+
+  <rect x="514" y="320" width="394" height="54" rx="10" fill="#1e293b" stroke="#fbbf24" stroke-width="1"/>
+  <text x="530" y="343" fill="#fde68a" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" font-weight="700">접속 지급: 2027.1.1(금) 23:59까지 접속 시</text>
+  <text x="530" y="363" fill="#cbd5e1" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5">우편 만료: 1/3(일) 23:59 · 은동전 상자 만료: 1/5(화) 23:59</text>
+
+  <text x="36" y="414" fill="#64748b" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12">출처: 마비노기 모바일 12/31(목) 정기점검 안내(#3611081) · 라리마 아카이브</text>
+</svg>

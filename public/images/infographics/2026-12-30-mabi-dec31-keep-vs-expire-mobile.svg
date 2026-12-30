@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 710" width="420" height="710" role="img" aria-label="마비노기 모바일 1월 이후 유지 이벤트 및 12/31 점검 보상 모바일">
+  <defs>
+    <linearGradient id="mdlBg2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0e172a"/>
+      <stop offset="100%" stop-color="#13253a"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="420" height="710" rx="16" fill="url(#mdlBg2)"/>
+  <rect x="10" y="10" width="400" height="690" rx="12" fill="none" stroke="#2c4466" stroke-width="1.5"/>
+
+  <rect x="24" y="24" width="136" height="26" rx="13" fill="#052e16" stroke="#4ade80" stroke-width="1.2"/>
+  <text x="92" y="42" text-anchor="middle" fill="#86efac" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" font-weight="700">안심 구분 &amp; 보상</text>
+  <text x="24" y="76" fill="#f8fafc" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="18.5" font-weight="800">여유 있는 이벤트 &amp; 12/31 점검 보상</text>
+
+  <!-- Card 1 -->
+  <rect x="22" y="96" width="376" height="286" rx="12" fill="#0f2128" stroke="#22c55e" stroke-width="1.5"/>
+  <text x="36" y="124" fill="#86efac" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="15.5" font-weight="800">내일 안 끝나는 주요 이벤트 (안심)</text>
+
+  <rect x="36" y="138" width="348" height="70" rx="8" fill="#0c1824" stroke="#1e3a4c" stroke-width="1"/>
+  <text x="48" y="162" fill="#4ade80" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="800">~ 2027.1.7(목) 05:59</text>
+  <text x="48" y="188" fill="#cbd5e1" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13.5">스노우 상점 · 겨울 출석/미션 · 원데이 클래스</text>
+
+  <rect x="36" y="218" width="348" height="70" rx="8" fill="#0c1824" stroke="#1e3a4c" stroke-width="1"/>
+  <text x="48" y="242" fill="#38bdf8" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="800">~ 2027.1.14(목) 05:59</text>
+  <text x="48" y="268" fill="#cbd5e1" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13.5">붉은 양털 · 언덕 위의 불빛 · 각인 강화 지원</text>
+
+  <rect x="36" y="298" width="348" height="70" rx="8" fill="#0c1824" stroke="#1e3a4c" stroke-width="1"/>
+  <text x="48" y="322" fill="#c084fc" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="800">~ 2027.6.24(목) 05:59</text>
+  <text x="48" y="348" fill="#cbd5e1" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13.5">에린 상점 · 에린 여정 증표 (우편만 먼저 수령!)</text>
+
+  <!-- Card 2 -->
+  <rect x="22" y="396" width="376" height="274" rx="12" fill="#131e36" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="36" y="424" fill="#bae6fd" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="15.5" font-weight="800">12/31(목) 점검 후 무료 보상 (11시~)</text>
+
+  <text x="36" y="456" fill="#fde68a" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="700">• 작은 은동전 상자 10개 (1/5까지 사용)</text>
+  <text x="36" y="484" fill="#e2e8f0" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14">• 골드 70,000개</text>
+  <text x="36" y="512" fill="#e2e8f0" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14">• 정령의 날개 200개</text>
+  <text x="36" y="540" fill="#e2e8f0" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14">• 저주 해제 물약 3개 · 고급 요리 선택 상자 1개</text>
+
+  <rect x="36" y="564" width="348" height="88" rx="8" fill="#1e293b" stroke="#fbbf24" stroke-width="1"/>
+  <text x="48" y="590" fill="#fde68a" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13.5" font-weight="700">수령 마감: 2027.1.1(금) 23:59까지 접속</text>
+  <text x="48" y="614" fill="#cbd5e1" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13">• 우편 만료: 2027.1.3(일) 23:59</text>
+  <text x="48" y="636" fill="#cbd5e1" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13">• 은동전 상자 사용 기한: 2027.1.5(화) 23:59</text>
+
+  <text x="24" y="690" fill="#64748b" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12">출처: 마비노기 모바일 12/31 공식 공지 · 라리마 아카이브</text>
+</svg>
