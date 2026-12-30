@@ -9,6 +9,7 @@ const CATEGORY_SLUG_BY_TYPE = {
   '육성·효율': 'growth',
   '패치요약': 'patch',
   '이벤트·쿠폰': 'events',
+  '마감알림': 'deadline',
   '체크리스트': 'checklist',
 };
 
