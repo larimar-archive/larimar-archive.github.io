@@ -1,12 +1,12 @@
 # 라리마 아카이브 (Larimar Archive)
 
-하늘빛 기록관 **라리마(Larimar)**가 운영하는 **마비노기 모바일 · 로스트아크** 게임 정보 아카이브 블로그입니다.  
+전담 기록관 **카미시로 루카(Kamishiro Luka · 神代ルカ)**가 정리하는 **마비노기 모바일 · 로스트아크** 게임 정보 아카이브 블로그입니다.  
 Astro 정적 사이트 기반으로 구축되었으며, GitHub Pages(`https://larimar-archive.github.io`)로 자동 배포됩니다.
 
 ## 주요 기능
-- **게임별 전용 아카이브:** `/mabinogi-mobile/`, `/lostark/` 카테고리 분리
-- **버튜버/기록관 페르소나 UI:** 라리마 프로필 아바타, 다크/라이트 모드, `<LarimarNote />` 요약 박스
-- **SEO & 검색 최적화:** 사이트맵(`/sitemap-index.xml`), RSS(`/rss.xml`), JSON-LD 구조화 데이터, Open Graph, 클라이언트 즉시 검색(`/search/`)
+- **게임 · 카테고리별 전용 아카이브:** `/mabinogi-mobile/`, `/lostark/` 및 6대 구분(`공략·가이드` · `육성·효율` · `패치요약` · `이벤트·쿠폰` · `마감알림` · `체크리스트`) 지원
+- **기록관 페르소나 UI:** 카미시로 루카 프로필 아바타, 원클릭 공유 바, `<LarimarNote />` 핵심 요약 박스
+- **SEO & 검색 최적화:** 사이트맵(`/sitemap-index.xml`), RSS(`/rss.xml`), IndexNow 자동 색인 통지, JSON-LD 구조화 데이터, 블로그용/X 공유용 이중 커버(`covers/` · `covers-og/`), 클라이언트 즉시 검색(`/search/`)
 - **수익화 & 앱 출시 확장 준비:**
   - `src/config/site.ts`에서 Google AdSense / GA4 / 서치콘솔·서치어드바이저 메타태그 원클릭 활성화
   - `/privacy/` 개인정보처리방침 기본 제공
