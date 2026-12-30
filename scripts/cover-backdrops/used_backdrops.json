@@ -154,6 +154,13 @@
       "cover": "/images/covers/2026-12-30-dec30-patch-endgame-drop-rate-paradise-summary.jpg",
       "game": "lostark",
       "recorded_at": "2026-12-30T07:07:15Z"
+    },
+    {
+      "sha256": "e5cab779b239a1857360da7e34ad9fdc88d163e447ef18f2c7ea6de7452a34dc",
+      "source": "scripts/cover-backdrops/mabinogi-mobile/mabi-glan-night-village.jpg",
+      "cover": "/images/covers/2026-12-30-deadline-alert-dec31-maintenance-expiring-rewards.jpg",
+      "game": "mabinogi-mobile",
+      "recorded_at": "2026-12-30T09:04:34Z"
     }
   ]
 }

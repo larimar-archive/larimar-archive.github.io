@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 790" width="420" height="790" role="img" aria-label="마비노기 모바일 12월 30일~31일 마감 타임라인 모바일">
+  <defs>
+    <linearGradient id="mdlBg1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a1020"/>
+      <stop offset="100%" stop-color="#131c33"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="420" height="790" rx="16" fill="url(#mdlBg1)"/>
+  <rect x="10" y="10" width="400" height="770" rx="12" fill="none" stroke="#4c2c4a" stroke-width="1.5"/>
+
+  <rect x="24" y="24" width="122" height="26" rx="13" fill="#450a0a" stroke="#f87171" stroke-width="1.2"/>
+  <text x="85" y="42" text-anchor="middle" fill="#fecaca" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" font-weight="800">긴급 마감 알림</text>
+  <text x="24" y="76" fill="#f8fafc" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="19" font-weight="800">12/30~31 시간대별 마감 정리</text>
+  <text x="24" y="98" fill="#cbd5e1" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13">12/31 정기점검(06:00~11:00) 전후 필수 확인</text>
+
+  <!-- Step 1 -->
+  <rect x="22" y="116" width="376" height="196" rx="12" fill="#24111b" stroke="#ef4444" stroke-width="1.6"/>
+  <rect x="36" y="130" width="348" height="32" rx="8" fill="#7f1d1d"/>
+  <text x="210" y="151" text-anchor="middle" fill="#ffffff" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14.5" font-weight="800">① 오늘 밤 12/30(수) 23:59 마감</text>
+  <text x="36" y="186" fill="#fca5a5" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14.5" font-weight="800">눈꽃 온타임 [2차 · 12/25] 우편 소멸!</text>
+  <text x="36" y="210" fill="#e2e8f0" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13.5">• 겨울 축제 행운 상자 3 · 에린 여정 증표 2</text>
+  <text x="36" y="232" fill="#e2e8f0" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13.5">• 눈덩이 5 · 캠프파이어 3 · 50,000골드</text>
+  <text x="36" y="264" fill="#f8fafc" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="700">넥슨에센셜 포토 리뷰 구매 기한 종료</text>
+  <text x="36" y="286" fill="#cbd5e1" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13">• 오늘 밤 구매분까지 3천원 캐시 대상 인정</text>
+
+  <!-- Step 2 -->
+  <rect x="22" y="326" width="376" height="176" rx="12" fill="#211812" stroke="#f97316" stroke-width="1.6"/>
+  <rect x="36" y="340" width="348" height="32" rx="8" fill="#9a3412"/>
+  <text x="210" y="361" text-anchor="middle" fill="#ffffff" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14.5" font-weight="800">② 내일 새벽 12/31(목) 05:59 (점검 전)</text>
+  <text x="36" y="396" fill="#fdba74" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14.5" font-weight="800">눈꽃 스페셜 패키지 4종 &amp; 누적 보상 종료</text>
+  <text x="36" y="420" fill="#e2e8f0" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13.5">• 스페셜 / 각인 강화 / 보석 세공 / 던전 탐험</text>
+  <text x="36" y="446" fill="#fca5a5" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13.5" font-weight="700">⚠ 미수령 누적 구매 보상은 05:59 이후 소멸</text>
+  <text x="36" y="478" fill="#7dd3fc" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13">※ 정기점검: 12/31(목) 06:00 ~ 11:00 진행</text>
+
+  <!-- Step 3 -->
+  <rect x="22" y="516" width="376" height="236" rx="12" fill="#171e30" stroke="#eab308" stroke-width="1.6"/>
+  <rect x="36" y="530" width="348" height="32" rx="8" fill="#854d0e"/>
+  <text x="210" y="551" text-anchor="middle" fill="#ffffff" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14.5" font-weight="800">③ 내일 밤 12/31(목) 23:59 연말 마감</text>
+  <text x="36" y="588" fill="#fef08a" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="700">• 손자국메달 온타임 (무료 행운 +5 타이틀)</text>
+  <text x="48" y="610" fill="#cbd5e1" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13">접속 시 서버 우편 지급 (우편 1/5 만료)</text>
+  <text x="36" y="640" fill="#f8fafc" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="700">• 눈꽃 온타임 [3차 · 12/26] 우편 만료</text>
+  <text x="48" y="662" fill="#cbd5e1" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13">행운 상자 1 · 눈사람 물약 3 · 50,000골드</text>
+  <text x="36" y="692" fill="#f8fafc" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="700">• 모험가의 기록 12월 &amp; 넥슨에센셜 마감</text>
+  <text x="48" y="714" fill="#cbd5e1" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13">3천원 굿즈 쿠폰 삭제 · 7만원 타이틀 종료</text>
+  <text x="48" y="736" fill="#cbd5e1" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13">[12월 겨울나기] 스샷 응모 (네이버페이 1만)</text>
+
+  <text x="24" y="772" fill="#94a3b8" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12">출처: 마비노기 모바일 12/31 공식 공지 · 라리마 아카이브</text>
+</svg>
