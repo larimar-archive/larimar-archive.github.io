@@ -49,7 +49,7 @@
     <text x="16" y="28" fill="#7dd3fc" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="16" font-weight="800">1. 마족 토벌 미션 (주간 초기화)</text>
     <text x="16" y="52" fill="#e2e8f0" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="14">• ~1/14 05:59 (목 06:00 초기화 · 2회 수령)</text>
     <text x="16" y="76" fill="#fbbf24" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="14" font-weight="700">• 2주 합계: 데카 1,600 + 여정 증표 24</text>
-    <text x="16" y="100" fill="#fca5a5" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="14" font-weight="700">※ NPC 에반 주간 정산 시 횟수 미인정!</text>
+    <text x="16" y="100" fill="#cbd5e1" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="14">※ 에반 주간 정산은 횟수 미포함</text>
   </g>
 
   <!-- 2 -->

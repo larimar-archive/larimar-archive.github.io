@@ -61,7 +61,7 @@
     <text x="16" y="57" fill="#7dd3fc" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="12" font-weight="600">기간: 12/31 점검 후 ~ 1/14 05:59 (매주 목 06:00 초기화)</text>
     <text x="16" y="84" fill="#e2e8f0" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13">• 심층 5회 + 어비스 전리품 3회 + 레이드 전리품 2회</text>
     <text x="16" y="108" fill="#fbbf24" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13" font-weight="700">• 주당 데카 800 + 여정 증표 12개 (2주 2배 수령)</text>
-    <text x="16" y="132" fill="#fca5a5" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="12" font-weight="700">※ NPC 에반 주간 전리품 정산은 미션 횟수 미인정!</text>
+    <text x="16" y="132" fill="#94a3b8" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="12">※ 에반 주간 정산은 횟수 미포함 (직접 클리어·상자 구매 인정)</text>
   </g>
 
   <!-- Card 2: 운세 보고 가라냥 -->
