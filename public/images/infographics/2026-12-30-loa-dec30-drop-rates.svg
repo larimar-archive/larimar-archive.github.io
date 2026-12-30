@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="로스트아크 12월 30일 엔드 콘텐츠 티어 4 장비 및 장신구 등급별 획득 확률 변경표">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1526"/>
+      <stop offset="100%" stop-color="#14213d"/>
+    </linearGradient>
+    <linearGradient id="barRare" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+    <linearGradient id="barHero" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <linearGradient id="barLeg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="560" rx="18" fill="url(#bg1)"/>
+  <rect x="14" y="14" width="932" height="532" rx="14" fill="none" stroke="#2c3e66" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="34" y="30" width="136" height="28" rx="14" fill="#1e3a5f" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="102" y="49" text-anchor="middle" fill="#7dd3fc" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" font-weight="700">12/30 패치 핵심</text>
+  <text x="184" y="50" fill="#f8fafc" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="22" font-weight="800">엔드 콘텐츠 티어 4 장비·장신구 획득 확률 상향</text>
+  <text x="36" y="76" fill="#94a3b8" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13.5">동료/파티 모드 관문별 보상 확률 비교 (기존 대비 영웅·전설 등급 대폭 상향)</text>
+
+  <!-- Legend -->
+  <rect x="652" y="56" width="14" height="14" rx="3" fill="url(#barRare)"/>
+  <text x="672" y="68" fill="#cbd5e1" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" font-weight="600">희귀</text>
+  <rect x="720" y="56" width="14" height="14" rx="3" fill="url(#barHero)"/>
+  <text x="740" y="68" fill="#cbd5e1" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" font-weight="600">영웅</text>
+  <rect x="788" y="56" width="14" height="14" rx="3" fill="url(#barLeg)"/>
+  <text x="808" y="68" fill="#fde68a" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" font-weight="700">전설</text>
+
+  <!-- Column Headers -->
+  <rect x="34" y="92" width="892" height="32" rx="8" fill="#182744"/>
+  <text x="52" y="113" fill="#94a3b8" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" font-weight="700">콘텐츠 · 난이도</text>
+  <text x="234" y="113" fill="#94a3b8" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" font-weight="700">기존 확률</text>
+  <text x="414" y="113" fill="#38bdf8" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" font-weight="700">12/30 변경 확률 (시각화)</text>
+  <text x="790" y="113" fill="#fbbf24" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" font-weight="700">핵심 체감</text>
+
+  <!-- Row 1: 지평의 성당 노말 -->
+  <rect x="34" y="132" width="892" height="50" rx="8" fill="#111d34" stroke="#233557" stroke-width="1"/>
+  <text x="50" y="153" fill="#f1f5f9" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="700">지평의 성당 · 노말</text>
+  <text x="50" y="172" fill="#94a3b8" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12">티어 4 장비 / 장신구</text>
+  <text x="234" y="162" fill="#cbd5e1" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13">희귀 100%</text>
+  <rect x="414" y="145" width="210" height="24" rx="4" fill="url(#barRare)"/>
+  <text x="519" y="162" text-anchor="middle" fill="#ffffff" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700">희귀 60%</text>
+  <rect x="626" y="145" width="140" height="24" rx="4" fill="url(#barHero)"/>
+  <text x="696" y="162" text-anchor="middle" fill="#ffffff" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700">영웅 40%</text>
+  <rect x="786" y="144" width="126" height="26" rx="13" fill="#2e1065" stroke="#a855f7" stroke-width="1"/>
+  <text x="849" y="162" text-anchor="middle" fill="#e9d5ff" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700">영웅 0% → 40%</text>
+
+  <!-- Row 2: 지평의 성당 하드 -->
+  <rect x="34" y="188" width="892" height="50" rx="8" fill="#13223e" stroke="#3b5280" stroke-width="1.2"/>
+  <text x="50" y="209" fill="#f8fafc" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="700">지평의 성당 · 하드</text>
+  <text x="50" y="228" fill="#94a3b8" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12">티어 4 장비 / 장신구</text>
+  <text x="234" y="218" fill="#cbd5e1" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13">희귀 80% · 영웅 20%</text>
+  <rect x="414" y="201" width="210" height="24" rx="4" fill="url(#barHero)"/>
+  <text x="519" y="218" text-anchor="middle" fill="#ffffff" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700">영웅 60%</text>
+  <rect x="626" y="201" width="140" height="24" rx="4" fill="url(#barLeg)"/>
+  <text x="696" y="218" text-anchor="middle" fill="#111827" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="800">전설 40%</text>
+  <rect x="786" y="200" width="126" height="26" rx="13" fill="#451a03" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="849" y="218" text-anchor="middle" fill="#fde68a" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700">희귀 삭제·전설 40%</text>
+
+  <!-- Row 3: 지평의 성당 마스터 -->
+  <rect x="34" y="244" width="892" height="50" rx="8" fill="#111d34" stroke="#233557" stroke-width="1"/>
+  <text x="50" y="265" fill="#f8fafc" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="700">지평의 성당 · 마스터</text>
+  <text x="50" y="284" fill="#94a3b8" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12">티어 4 장비 / 장신구</text>
+  <text x="234" y="274" fill="#cbd5e1" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13">영웅 80% · 전설 20%</text>
+  <rect x="414" y="257" width="140" height="24" rx="4" fill="url(#barHero)"/>
+  <text x="484" y="274" text-anchor="middle" fill="#ffffff" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700">영웅 40%</text>
+  <rect x="556" y="257" width="210" height="24" rx="4" fill="url(#barLeg)"/>
+  <text x="661" y="274" text-anchor="middle" fill="#111827" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="800">전설 60%</text>
+  <rect x="786" y="256" width="126" height="26" rx="13" fill="#451a03" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="849" y="274" text-anchor="middle" fill="#fde68a" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700">전설 3배 (60%)</text>
+
+  <!-- Row 4: 세르카 노말 -->
+  <rect x="34" y="300" width="892" height="50" rx="8" fill="#111d34" stroke="#233557" stroke-width="1"/>
+  <text x="50" y="321" fill="#f1f5f9" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="700">세르카 · 노말</text>
+  <text x="50" y="340" fill="#94a3b8" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12">티어 4 장신구</text>
+  <text x="234" y="330" fill="#cbd5e1" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13">희귀 90% · 영웅 10%</text>
+  <rect x="414" y="313" width="210" height="24" rx="4" fill="url(#barRare)"/>
+  <text x="519" y="330" text-anchor="middle" fill="#ffffff" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700">희귀 60%</text>
+  <rect x="626" y="313" width="140" height="24" rx="4" fill="url(#barHero)"/>
+  <text x="696" y="330" text-anchor="middle" fill="#ffffff" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700">영웅 40%</text>
+  <rect x="786" y="312" width="126" height="26" rx="13" fill="#2e1065" stroke="#a855f7" stroke-width="1"/>
+  <text x="849" y="330" text-anchor="middle" fill="#e9d5ff" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700">영웅 4배 (40%)</text>
+
+  <!-- Row 5: 세르카 하드 -->
+  <rect x="34" y="356" width="892" height="50" rx="8" fill="#13223e" stroke="#3b5280" stroke-width="1.2"/>
+  <text x="50" y="377" fill="#f8fafc" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="700">세르카 · 하드</text>
+  <text x="50" y="396" fill="#94a3b8" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12">티어 4 장신구</text>
+  <text x="234" y="386" fill="#cbd5e1" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13">영웅 90% · 전설 10%</text>
+  <rect x="414" y="369" width="210" height="24" rx="4" fill="url(#barHero)"/>
+  <text x="519" y="386" text-anchor="middle" fill="#ffffff" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700">영웅 60%</text>
+  <rect x="626" y="369" width="140" height="24" rx="4" fill="url(#barLeg)"/>
+  <text x="696" y="386" text-anchor="middle" fill="#111827" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="800">전설 40%</text>
+  <rect x="786" y="368" width="126" height="26" rx="13" fill="#451a03" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="849" y="386" text-anchor="middle" fill="#fde68a" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700">전설 4배 (40%)</text>
+
+  <!-- Row 6: 벨가르딘 노말 -->
+  <rect x="34" y="412" width="892" height="50" rx="8" fill="#111d34" stroke="#233557" stroke-width="1"/>
+  <text x="50" y="433" fill="#f1f5f9" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="700">벨가르딘 · 노말</text>
+  <text x="50" y="452" fill="#94a3b8" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12">티어 4 장비</text>
+  <text x="234" y="442" fill="#cbd5e1" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13">희귀 90% · 영웅 10%</text>
+  <rect x="414" y="425" width="210" height="24" rx="4" fill="url(#barRare)"/>
+  <text x="519" y="442" text-anchor="middle" fill="#ffffff" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700">희귀 60%</text>
+  <rect x="626" y="425" width="140" height="24" rx="4" fill="url(#barHero)"/>
+  <text x="696" y="442" text-anchor="middle" fill="#ffffff" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700">영웅 40%</text>
+  <rect x="786" y="424" width="126" height="26" rx="13" fill="#2e1065" stroke="#a855f7" stroke-width="1"/>
+  <text x="849" y="442" text-anchor="middle" fill="#e9d5ff" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700">영웅 4배 (40%)</text>
+
+  <!-- Row 7: 벨가르딘 하드 -->
+  <rect x="34" y="468" width="892" height="50" rx="8" fill="#13223e" stroke="#3b5280" stroke-width="1.2"/>
+  <text x="50" y="489" fill="#f8fafc" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="700">벨가르딘 · 하드</text>
+  <text x="50" y="508" fill="#94a3b8" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12">티어 4 장비</text>
+  <text x="234" y="498" fill="#cbd5e1" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13">영웅 90% · 전설 10%</text>
+  <rect x="414" y="481" width="210" height="24" rx="4" fill="url(#barHero)"/>
+  <text x="519" y="498" text-anchor="middle" fill="#ffffff" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700">영웅 60%</text>
+  <rect x="626" y="481" width="140" height="24" rx="4" fill="url(#barLeg)"/>
+  <text x="696" y="498" text-anchor="middle" fill="#111827" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="800">전설 40%</text>
+  <rect x="786" y="480" width="126" height="26" rx="13" fill="#451a03" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="849" y="498" text-anchor="middle" fill="#fde68a" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700">전설 4배 (40%)</text>
+
+  <!-- Footer -->
+  <text x="36" y="537" fill="#64748b" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12">출처: 로스트아크 공식 홈페이지 2026.12.30(수) 업데이트 내역 안내 · 라리마 아카이브</text>
+</svg>

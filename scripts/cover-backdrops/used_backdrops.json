@@ -147,6 +147,13 @@
       "cover": "/images/covers/2026-12-30-season3-jumping-up-85-ticket-burning-guide.jpg",
       "game": "mabinogi-mobile",
       "recorded_at": "2026-12-30T02:07:25Z"
+    },
+    {
+      "sha256": "58833c14442faef4ab66acfc461f79323fa42267fd541559f8bd36d47c73019e",
+      "source": "scripts/cover-backdrops/lostark/loa-sea-of-aldebaran.jpg",
+      "cover": "/images/covers/2026-12-30-dec30-patch-endgame-drop-rate-paradise-summary.jpg",
+      "game": "lostark",
+      "recorded_at": "2026-12-30T07:07:15Z"
     }
   ]
 }
