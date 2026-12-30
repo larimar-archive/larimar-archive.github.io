@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 880" width="420" height="880" role="img" aria-label="마비노기 모바일 2027 신년 맞이 이벤트 4종 핵심 보상 모바일 요약">
+  <defs>
+    <linearGradient id="mBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1628"/>
+      <stop offset="100%" stop-color="#13233f"/>
+    </linearGradient>
+    <linearGradient id="mAcc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="420" height="880" rx="16" fill="url(#mBg)"/>
+  <rect x="0" y="0" width="420" height="6" rx="3" fill="url(#mAcc)"/>
+
+  <!-- Header -->
+  <rect x="20" y="20" width="144" height="28" rx="14" fill="#1e3a5f" stroke="#38bdf8" stroke-width="1"/>
+  <text x="92" y="39" text-anchor="middle" fill="#7dd3fc" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13" font-weight="700">2027 NEW YEAR</text>
+  <text x="20" y="76" fill="#f8fafc" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="22" font-weight="800">신년 이벤트 4종 보상 총합</text>
+  <text x="20" y="100" fill="#94a3b8" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="14">12/31(목) 점검 후 시작 · 라리마 아카이브</text>
+
+  <!-- 2x2 KPI Grid -->
+  <g transform="translate(20, 118)">
+    <rect x="0" y="0" width="184" height="96" rx="12" fill="#13294b" stroke="#38bdf8" stroke-width="1.5"/>
+    <text x="14" y="26" fill="#7dd3fc" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13" font-weight="700">무료 데카 (2주)</text>
+    <text x="14" y="58" fill="#ffffff" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="22" font-weight="800">1,600 데카</text>
+    <text x="14" y="84" fill="#94a3b8" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="12">주당 800 × 2주</text>
+
+    <rect x="196" y="0" width="184" height="96" rx="12" fill="#13294b" stroke="#fbbf24" stroke-width="1.5"/>
+    <text x="210" y="26" fill="#fde68a" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13" font-weight="700">에린 여정 증표</text>
+    <text x="210" y="58" fill="#fbbf24" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="22" font-weight="800">총 27개</text>
+    <text x="210" y="84" fill="#94a3b8" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="12">토벌 24 + 출석 3</text>
+
+    <rect x="0" y="108" width="184" height="96" rx="12" fill="#13294b" stroke="#a78bfa" stroke-width="1.5"/>
+    <text x="14" y="134" fill="#ddd6fe" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13" font-weight="700">룬 프리즘·세공기</text>
+    <text x="14" y="166" fill="#c4b5fd" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="21" font-weight="800">12개 / 10개</text>
+    <text x="14" y="192" fill="#94a3b8" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="12">스타프리즘 상자 3</text>
+
+    <rect x="196" y="108" width="184" height="96" rx="12" fill="#13294b" stroke="#34d399" stroke-width="1.5"/>
+    <text x="210" y="134" fill="#a7f3d0" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13" font-weight="700">에픽 촉매·골드</text>
+    <text x="210" y="166" fill="#34d399" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="21" font-weight="800">4개 · 113만G</text>
+    <text x="210" y="192" fill="#94a3b8" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="12">용지·주괴 판매 포함</text>
+  </g>
+
+  <!-- Stacked 4 Event Cards -->
+  <!-- 1 -->
+  <g transform="translate(20, 340)">
+    <rect x="0" y="0" width="380" height="118" rx="12" fill="#10203a" stroke="#1e3a5f" stroke-width="1.5"/>
+    <text x="16" y="28" fill="#7dd3fc" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="16" font-weight="800">1. 마족 토벌 미션 (주간 초기화)</text>
+    <text x="16" y="52" fill="#e2e8f0" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="14">• ~1/14 05:59 (목 06:00 초기화 · 2회 수령)</text>
+    <text x="16" y="76" fill="#fbbf24" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="14" font-weight="700">• 2주 합계: 데카 1,600 + 여정 증표 24</text>
+    <text x="16" y="100" fill="#fca5a5" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="14" font-weight="700">※ NPC 에반 주간 정산 시 횟수 미인정!</text>
+  </g>
+
+  <!-- 2 -->
+  <g transform="translate(20, 472)">
+    <rect x="0" y="0" width="380" height="118" rx="12" fill="#10203a" stroke="#1e3a5f" stroke-width="1.5"/>
+    <text x="16" y="28" fill="#c4b5fd" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="16" font-weight="800">2. 운세 보고 가라냥 (누적 완주)</text>
+    <text x="16" y="52" fill="#e2e8f0" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="14">• ~1/14 05:59 · 심층 8회 + 은동전 120</text>
+    <text x="16" y="76" fill="#fbbf24" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="14" font-weight="700">• 프리즘 12 + 세공기 10 + 성별변경권 2</text>
+    <text x="16" y="100" fill="#6ee7b7" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="14" font-weight="700">★ 운세 용지 6종 판매 시 30만 골드!</text>
+  </g>
+
+  <!-- 3 -->
+  <g transform="translate(20, 604)">
+    <rect x="0" y="0" width="380" height="118" rx="12" fill="#10203a" stroke="#1e3a5f" stroke-width="1.5"/>
+    <text x="16" y="28" fill="#6ee7b7" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="16" font-weight="800">3. 신년 맞이 출석 (7일 접속)</text>
+    <text x="16" y="52" fill="#e2e8f0" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="14">• ~1/14 05:59 (매일 06:00 자동 출석)</text>
+    <text x="16" y="76" fill="#fbbf24" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="14" font-weight="700">• 6일 에픽 촉매 1 · 7일 여정 증표 3</text>
+    <text x="16" y="100" fill="#cbd5e1" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="14">• 황금 떡만둣국 6개 (캠프 궁극기 충전)</text>
+  </g>
+
+  <!-- 4 -->
+  <g transform="translate(20, 736)">
+    <rect x="0" y="0" width="380" height="122" rx="12" fill="#10203a" stroke="#f59e0b" stroke-width="1.5"/>
+    <text x="16" y="28" fill="#fcd34d" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="16" font-weight="800">4. 소원 해돋이 &amp; 온타임 (초단기!)</text>
+    <text x="16" y="52" fill="#fca5a5" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="14" font-weight="700">• 12/31 점검 후 ~ 1/3(일) 05:59 종료</text>
+    <text x="16" y="76" fill="#e2e8f0" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="14">• 우편: 에픽 촉매 2 + 5만G + 풍등 3</text>
+    <text x="16" y="100" fill="#fbbf24" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="14" font-weight="700">• 콜헨 매일 23:59 불꽃 → 00:02 해돋이</text>
+  </g>
+</svg>
