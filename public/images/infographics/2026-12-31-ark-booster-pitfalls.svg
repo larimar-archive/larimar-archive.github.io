@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" width="960" height="500" role="img" aria-label="로스트아크 2부 아크 부스터 실수 방지 핵심 체크포인트 및 최종 의뢰 위험도 비교">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a1324"/>
+      <stop offset="100%" stop-color="#13213a"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="500" rx="18" fill="url(#bg2)"/>
+  <rect x="14" y="14" width="932" height="472" rx="14" fill="none" stroke="#263f66" stroke-width="1.5"/>
+
+  <text x="44" y="54" fill="#f87171" font-size="14" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">LARIMAR ARCHIVE · MISTAKE PREVENTION CHECKLIST</text>
+  <text x="44" y="88" fill="#ffffff" font-size="24" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">아크 부스터 실수 방지 4대 주의사항 &amp; 최종 의뢰 위험도</text>
+
+  <!-- Left Panel: Danger / Mistakes -->
+  <rect x="44" y="116" width="424" height="342" rx="14" fill="#23121b" stroke="#f87171" stroke-width="2"/>
+  <rect x="64" y="136" width="184" height="28" rx="14" fill="#4c1522"/>
+  <text x="156" y="155" text-anchor="middle" fill="#fca5a5" font-size="13.5" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">주의 · 되돌릴 수 없는 실수</text>
+
+  <text x="64" y="196" fill="#fecaca" font-size="15.5" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">1. 기존 캐릭터 적용 시 클래스 변경 불가</text>
+  <text x="64" y="219" fill="#e2e8f0" font-size="13.5" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">이미 만들어 둔 기존 캐릭터는 직업 변경이 막혀요.</text>
+
+  <text x="64" y="256" fill="#fecaca" font-size="15.5" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">2. 4챕터 종료 후에는 직업 확정</text>
+  <text x="64" y="279" fill="#e2e8f0" font-size="13.5" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">마지막 챕터 완료 직전에 최종 직업을 꼭 확정하세요.</text>
+
+  <text x="64" y="316" fill="#fecaca" font-size="15.5" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">3. 캐릭터명 미설정 시 쿠폰 사용 제한</text>
+  <text x="64" y="339" fill="#e2e8f0" font-size="13.5" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">진행 중 캐릭터명 설정 전에는 쿠폰 등록이 제한돼요.</text>
+
+  <text x="64" y="376" fill="#fecaca" font-size="15.5" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">4. 플러스 1740 초과 캐릭터 지정 불가</text>
+  <text x="64" y="399" fill="#e2e8f0" font-size="13.5" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">달성 레벨 1,700~1,740 구간을 넘기면 지정할 수 없어요.</text>
+
+  <text x="64" y="438" fill="#fca5a5" font-size="13" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">※ 외형 변경은 24시간 내 조기 완료 시 생성 후 24시간까지 유지</text>
+
+  <!-- Right Panel: Safe Strategy & Risk Table -->
+  <rect x="492" y="116" width="424" height="342" rx="14" fill="#0d2336" stroke="#34d399" stroke-width="2"/>
+  <rect x="512" y="136" width="196" height="28" rx="14" fill="#0c3c31"/>
+  <text x="610" y="155" text-anchor="middle" fill="#6ee7b7" font-size="13.5" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">안전 · 효율 극대화 &amp; 위험도</text>
+
+  <text x="512" y="196" fill="#6ee7b7" font-size="15.5" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">✓ 직업을 고민 중이라면 무조건 신규 생성</text>
+  <text x="512" y="219" fill="#e2e8f0" font-size="13.5" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">트레이서 포함 여러 직업을 무료로 체험하고 결정하세요.</text>
+
+  <text x="512" y="256" fill="#6ee7b7" font-size="15.5" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">✓ 플러스는 본캐·부캐 분리 지정도 가능</text>
+  <text x="512" y="279" fill="#e2e8f0" font-size="13.5" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">부스터와 다른 1700~1740 캐릭 지정·1회 변경 OK!</text>
+
+  <!-- Risk Level Box -->
+  <rect x="512" y="302" width="384" height="136" rx="10" fill="#091829" stroke="#1e4268"/>
+  <text x="530" y="328" fill="#38bdf8" font-size="14" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">최종 의뢰 도전 위험도 (공식 기준)</text>
+
+  <rect x="530" y="340" width="84" height="24" rx="6" fill="#5c1723"/>
+  <text x="572" y="357" text-anchor="middle" fill="#fca5a5" font-size="12.5" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">매우 위험</text>
+  <text x="626" y="357" fill="#e2e8f0" font-size="13" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">입장 불가 (의뢰로 전투력 먼저 보강)</text>
+
+  <rect x="530" y="372" width="84" height="24" rx="6" fill="#4f360d"/>
+  <text x="572" y="389" text-anchor="middle" fill="#fde68a" font-size="12.5" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">위험</text>
+  <text x="626" y="389" fill="#e2e8f0" font-size="13" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">입장 가능, 부활 1회만 제한 허용</text>
+
+  <rect x="530" y="404" width="84" height="24" rx="6" fill="#0f4232"/>
+  <text x="572" y="421" text-anchor="middle" fill="#6ee7b7" font-size="12.5" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">적정 / 안전</text>
+  <text x="626" y="421" fill="#a7f3d0" font-size="13" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">제한 없이 부활 가능 (공식 권장)</text>
+</svg>
