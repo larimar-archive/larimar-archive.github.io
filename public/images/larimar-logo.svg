@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="라리마 아카이브">
+  <circle cx="32" cy="32" r="31" fill="#d9a94f"/><circle cx="32" cy="32" r="28.500" fill="#14294d"/>
+  <g transform="translate(32 32) scale(.66) translate(-32 -32)">
+    <path d="M32 3 46 17H32Z" fill="#7dd3fc"/><path d="M32 3 18 17H32Z" fill="#e0f2fe"/><path d="M18 17H32V37Z" fill="#38bdf8"/><path d="M46 17H32V37Z" fill="#0ea5e9"/>
+    <path d="M4 29C15 27 26 32 32 42V61C26 52 15 48 4 49Z" fill="#fff"/><path d="M60 29C49 27 38 32 32 42V61C38 52 49 48 60 49Z" fill="#bae6fd"/>
+  </g>
+</svg>
