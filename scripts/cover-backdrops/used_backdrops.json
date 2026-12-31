@@ -182,6 +182,13 @@
       "cover": "/images/covers/2026-12-31-part2-ark-booster-plus-mistakes-checklist.jpg",
       "game": "lostark",
       "recorded_at": "2026-12-31T05:36:58Z"
+    },
+    {
+      "sha256": "5b17e17d8e1d64277ca2fdff3ca14df804a90cf01fd257aee54abae352107ab1",
+      "source": "scripts/cover-backdrops/mabinogi-mobile/mabi-2026-sunny-picnic.jpg",
+      "cover": "/images/covers/2026-12-31-season3-life-skills-gathering-crafting-guide.jpg",
+      "game": "mabinogi-mobile",
+      "recorded_at": "2026-12-31T10:37:27Z"
     }
   ]
 }

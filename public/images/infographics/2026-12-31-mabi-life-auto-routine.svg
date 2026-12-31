@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" width="960" height="500" role="img" aria-label="마비노기 모바일 자동 채집 100회 두 가지 방식 비교 및 주간 요리 대장 납품 루틴">
+  <defs>
+    <linearGradient id="bgL2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1526"/>
+      <stop offset="100%" stop-color="#14233c"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="500" rx="18" fill="url(#bgL2)"/>
+  <rect x="14" y="14" width="932" height="472" rx="14" fill="none" stroke="#264166" stroke-width="1.5"/>
+
+  <text x="44" y="52" fill="#fbbf24" font-size="14" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">LARIMAR ARCHIVE · AUTO GATHERING &amp; WEEKLY ROUTINE</text>
+  <text x="44" y="86" fill="#ffffff" font-size="24" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">자동 채집 100회 두 가지 방식 &amp; 주간 임무 스크롤 효율</text>
+
+  <!-- Left: Auto Gathering 100 -->
+  <rect x="44" y="114" width="424" height="344" rx="14" fill="#0d2238" stroke="#38bdf8" stroke-width="2"/>
+  <rect x="64" y="132" width="214" height="28" rx="14" fill="#0c3457"/>
+  <text x="171" y="151" text-anchor="middle" fill="#7dd3fc" font-size="13.5" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">자동 채집 100회 2가지 방식</text>
+
+  <rect x="64" y="176" width="384" height="106" rx="10" fill="#09192b" stroke="#234d73"/>
+  <text x="80" y="202" fill="#38bdf8" font-size="15" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">① 생활 스킬 창 → [가까운 위치 찾기]</text>
+  <text x="80" y="228" fill="#f1f5f9" font-size="13.5" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">• 기준: 채집 성공 '100회' 완료 시 종료</text>
+  <text x="80" y="252" fill="#cbd5e1" font-size="13.5" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">• 장점: 고성능 도구 장착 시 시간당 경험치 최고</text>
+
+  <rect x="64" y="296" width="384" height="106" rx="10" fill="#09192b" stroke="#234d73"/>
+  <text x="80" y="322" fill="#34d399" font-size="15" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">② 아이템 카드 → [구하는 방법]</text>
+  <text x="80" y="348" fill="#f1f5f9" font-size="13.5" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">• 기준: 해당 아이템 '100개 획득' 시 종료</text>
+  <text x="80" y="372" fill="#cbd5e1" font-size="13.5" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">• 장점: 희귀 부산물·황금 재료 지정 시 장시간 파밍</text>
+
+  <text x="64" y="434" fill="#fde68a" font-size="13" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">✓ 여분 도구 소지 시 내구도 소진 때 자동 교체! (무게 관리 필수)</text>
+
+  <!-- Right: Weekly Scroll & Cooking/Smithing -->
+  <rect x="492" y="114" width="424" height="344" rx="14" fill="#1b1c36" stroke="#fbbf24" stroke-width="2"/>
+  <rect x="512" y="132" width="236" height="28" rx="14" fill="#42300b"/>
+  <text x="630" y="151" text-anchor="middle" fill="#fde68a" font-size="13.5" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">주 3회 임무 스크롤 &amp; 제작 루틴</text>
+
+  <text x="512" y="194" fill="#fde68a" font-size="15.5" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">1. 요리 효율 루트 (주간 스크롤 최우선)</text>
+  <text x="512" y="218" fill="#e2e8f0" font-size="13.5" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">• 티르코네일: 달걀 프라이 5개 × 3장 (총 15개)</text>
+  <text x="512" y="242" fill="#cbd5e1" font-size="13.5" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">• 이후 던바튼(사과 주스)·콜헨(조개찜)·반호르(통감자구이)</text>
+
+  <text x="512" y="284" fill="#c4b5fd" font-size="15.5" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">2. 대장 기술 절약 루트</text>
+  <text x="512" y="308" fill="#e2e8f0" font-size="13.5" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">• Lv 1 숏소드(철괴 3+목재 1)로 채광·벌목 동시 수련</text>
+  <text x="512" y="332" fill="#cbd5e1" font-size="13.5" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">• Lv 7 던바튼(크레센트)·Lv 13 반호르(론 엣지소드S) 납품</text>
+
+  <rect x="512" y="356" width="384" height="82" rx="10" fill="#121329" stroke="#52467a"/>
+  <text x="528" y="382" fill="#6ee7b7" font-size="13.5" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">★ 스크롤 핵심 규칙 (월요일 06:00 초기화)</text>
+  <text x="528" y="405" fill="#e2e8f0" font-size="13" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">• 종류별 주 3회 구매 / 인벤토리 보유 물품 즉시 납품 OK</text>
+  <text x="528" y="426" fill="#fca5a5" font-size="13" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">• 주의: 글란 우물은 자동 이동 오류 확인 중 → 직접 이동 권장</text>
+</svg>

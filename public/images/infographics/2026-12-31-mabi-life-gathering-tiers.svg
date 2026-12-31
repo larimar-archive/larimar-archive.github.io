@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" role="img" aria-label="마비노기 모바일 시즌 3 채광 및 벌목 1레벨부터 40레벨 단계별 채집 루트표">
+  <defs>
+    <linearGradient id="bgL1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#081a24"/>
+      <stop offset="100%" stop-color="#0e2638"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="520" rx="18" fill="url(#bgL1)"/>
+  <rect x="14" y="14" width="932" height="492" rx="14" fill="none" stroke="#1e4963" stroke-width="1.5"/>
+
+  <text x="44" y="52" fill="#34d399" font-size="14" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">LARIMAR ARCHIVE · MABINOGI MOBILE SEASON 3 LIFE</text>
+  <text x="44" y="86" fill="#ffffff" font-size="24" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">시즌 3 채광 · 벌목 1~40레벨 추천 채집 루트표</text>
+
+  <!-- Left Column: Lv 1~24 -->
+  <rect x="44" y="114" width="424" height="316" rx="14" fill="#0c2333" stroke="#38bdf8" stroke-width="2"/>
+  <rect x="64" y="132" width="180" height="28" rx="14" fill="#0d3852"/>
+  <text x="154" y="151" text-anchor="middle" fill="#7dd3fc" font-size="13.5" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">초·중반 구간 (Lv 1 ~ 24)</text>
+
+  <rect x="64" y="174" width="76" height="26" rx="6" fill="#123a54"/>
+  <text x="102" y="192" text-anchor="middle" fill="#38bdf8" font-size="13" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">Lv 1~4</text>
+  <text x="154" y="192" fill="#f1f5f9" font-size="14" font-weight="600" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">광맥·철 광맥  /  나무·뾰족 나무</text>
+
+  <rect x="64" y="218" width="76" height="26" rx="6" fill="#123a54"/>
+  <text x="102" y="236" text-anchor="middle" fill="#38bdf8" font-size="13" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">Lv 5~9</text>
+  <text x="154" y="236" fill="#f1f5f9" font-size="14" font-weight="600" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">석탄 광맥  /  굵은 나무</text>
+
+  <rect x="64" y="262" width="76" height="26" rx="6" fill="#123a54"/>
+  <text x="102" y="280" text-anchor="middle" fill="#38bdf8" font-size="13" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">Lv 10~19</text>
+  <text x="154" y="280" fill="#f1f5f9" font-size="14" font-weight="600" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">동 광맥  /  쓸 만한 나무</text>
+
+  <rect x="64" y="306" width="76" height="26" rx="6" fill="#123a54"/>
+  <text x="102" y="324" text-anchor="middle" fill="#38bdf8" font-size="13" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">Lv 20~24</text>
+  <text x="154" y="324" fill="#f1f5f9" font-size="14" font-weight="600" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">백동 광맥  /  갑옷 나무</text>
+
+  <rect x="64" y="352" width="384" height="58" rx="10" fill="#091a27" stroke="#1e445e"/>
+  <text x="80" y="376" fill="#7dd3fc" font-size="13" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">• 초반 철 광석: 늑대의 숲 2~7구역 / 통나무: 두갈드 아일 벌목장</text>
+  <text x="80" y="397" fill="#fde68a" font-size="13" font-weight="600" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">• 주의: 갑옷 나무 '상급 통나무+'는 기존 '상급 통나무'와 별개</text>
+
+  <!-- Right Column: Lv 25~40 -->
+  <rect x="492" y="114" width="424" height="316" rx="14" fill="#102430" stroke="#34d399" stroke-width="2"/>
+  <rect x="512" y="132" width="212" height="28" rx="14" fill="#0d3d33"/>
+  <text x="618" y="151" text-anchor="middle" fill="#6ee7b7" font-size="13.5" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">후반 · 시즌 3 확장 (Lv 25 ~ 40)</text>
+
+  <rect x="512" y="174" width="76" height="26" rx="6" fill="#123d35"/>
+  <text x="550" y="192" text-anchor="middle" fill="#34d399" font-size="13" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">Lv 25~29</text>
+  <text x="602" y="192" fill="#f1f5f9" font-size="14" font-weight="600" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">은 광맥  /  어스름 나무</text>
+
+  <rect x="512" y="218" width="76" height="26" rx="6" fill="#123d35"/>
+  <text x="550" y="236" text-anchor="middle" fill="#34d399" font-size="13" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">Lv 30~31</text>
+  <text x="602" y="236" fill="#f1f5f9" font-size="14" font-weight="600" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">운철 광맥  /  벼락 나무</text>
+
+  <rect x="512" y="262" width="76" height="26" rx="6" fill="#123d35"/>
+  <text x="550" y="280" text-anchor="middle" fill="#34d399" font-size="13" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">Lv 32~34</text>
+  <text x="602" y="280" fill="#f1f5f9" font-size="14" font-weight="600" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">백금 광맥  /  흰 껍질 나무</text>
+
+  <rect x="512" y="306" width="76" height="26" rx="6" fill="#47330d" stroke="#fbbf24"/>
+  <text x="550" y="324" text-anchor="middle" fill="#fde68a" font-size="13" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">Lv 35~40</text>
+  <text x="602" y="324" fill="#fde68a" font-size="14.5" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">흑철 광맥  /  비늘 나무 (시즌 3)</text>
+
+  <rect x="512" y="352" width="384" height="58" rx="10" fill="#0b1e24" stroke="#1f5446"/>
+  <text x="528" y="376" fill="#6ee7b7" font-size="13" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">★ 35~40 구간: 신규 사냥터 '거인의 무덤' (글란 경유)</text>
+  <text x="528" y="397" fill="#e2e8f0" font-size="13" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">• 메인 퀘스트 '일족의 수호자' 진행으로 사냥터 먼저 해금</text>
+
+  <!-- Footer -->
+  <rect x="44" y="446" width="872" height="44" rx="10" fill="#0c202e" stroke="#224b66"/>
+  <text x="480" y="473" text-anchor="middle" fill="#e0f2fe" font-size="14" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">서버 공유 혜택: 생활 스킬 레벨과 모든 생산 제작대 업그레이드는 같은 서버 내 부캐릭터와 100% 공유됩니다</text>
+</svg>
