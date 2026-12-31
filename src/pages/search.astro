@@ -1,7 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { CATEGORY_LIST, GAMES, getCategoryUrl } from '../config/site';
+import { CATEGORY_BY_TYPE, CATEGORY_LIST, GAMES, getCategoryUrl } from '../config/site';
 
 const posts = (await getCollection('posts', ({ data }) => !data.draft))
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
@@ -12,6 +12,7 @@ const posts = (await getCollection('posts', ({ data }) => !data.draft))
     game: post.data.game,
     gameName: GAMES[post.data.game].name,
     postType: post.data.postType,
+    categoryLabel: CATEGORY_BY_TYPE[post.data.postType].label,
     categoryUrl: getCategoryUrl(post.data.game, post.data.postType),
     tags: post.data.tags,
     heroImage: post.data.heroImage ?? '',
@@ -147,7 +148,7 @@ const posts = (await getCollection('posts', ({ data }) => !data.draft))
                 <div>
                   <div class="post-meta">
                     <a href="/${escapeHtml(p.game)}/" class="badge badge-${escapeHtml(p.game)}">${escapeHtml(p.gameName)}</a>
-                    <a href="${escapeHtml(p.categoryUrl)}" class="badge ${p.postType === '마감알림' ? 'badge-deadline' : 'badge-type'} badge-link">${escapeHtml(p.postType)}</a>
+                    <a href="${escapeHtml(p.categoryUrl)}" class="badge ${p.postType === '마감알림' ? 'badge-deadline' : 'badge-type'} badge-link">${escapeHtml(p.categoryLabel)}</a>
                     <span class="post-date">${escapeHtml(p.date)}</span>
                   </div>
                   <h3 class="post-card-title">
@@ -185,7 +186,7 @@ const posts = (await getCollection('posts', ({ data }) => !data.draft))
         if (activeGame !== 'all' && p.game !== activeGame) return false;
         if (activeType !== 'all' && p.postType !== activeType) return false;
         if (!q) return true;
-        const hay = `${p.title} ${p.description} ${p.gameName} ${p.postType} ${p.tags.join(' ')}`.toLowerCase();
+        const hay = `${p.title} ${p.description} ${p.gameName} ${p.postType} ${p.categoryLabel} ${p.tags.join(' ')}`.toLowerCase();
         return hay.includes(q);
       });
       render(filtered);

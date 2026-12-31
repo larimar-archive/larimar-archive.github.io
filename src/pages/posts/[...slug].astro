@@ -101,7 +101,7 @@ const shareOgImage =
               post.data.postType === '마감알림' ? 'badge-deadline' : 'badge-type',
             ]}
           >
-            {post.data.postType}
+            {category.label}
           </a>
           <time class="post-date" datetime={post.data.pubDate.toISOString()}>
             {formattedPub}

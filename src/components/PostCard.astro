@@ -1,6 +1,6 @@
 ---
 import type { CollectionEntry } from 'astro:content';
-import { GAMES, getCategoryUrl } from '../config/site';
+import { CATEGORY_BY_TYPE, GAMES, getCategoryUrl } from '../config/site';
 
 interface Props {
   post: CollectionEntry<'posts'>;
@@ -48,7 +48,7 @@ const formattedDate = post.data.pubDate.toLocaleDateString('ko-KR', {
             post.data.postType === '마감알림' ? 'badge-deadline' : 'badge-type',
           ]}
         >
-          {post.data.postType}
+          {CATEGORY_BY_TYPE[post.data.postType].label}
         </a>
         <time class="post-date" datetime={post.data.pubDate.toISOString()}>
           {formattedDate}

@@ -153,8 +153,8 @@ export const CATEGORY_LIST: CategoryMeta[] = [
   {
     slug: 'deadline',
     postType: '마감알림',
-    label: '마감알림',
-    description: '정기점검 전날 종료되는 이벤트 보상, 교환 상점, 기간제 삭제 아이템을 놓치지 않게 미리 알려드려요.',
+    label: '종료·마감',
+    description: '곧 끝나는 이벤트와 보상 안내예요. 정기점검과 함께 종료되는 교환 상점과 기간제 삭제 아이템까지 놓치지 않게 정리해 드려요.',
     noteByGame: {
       'mabinogi-mobile':
         '매주 목요일 정기점검과 함께 끝나거나 삭제되는 이벤트·교환 상점·기간제 보상을 전날(수요일) 한눈에 점검해 드려요.',
