@@ -168,6 +168,13 @@
       "cover": "/images/covers/2026-12-30-mabi-2027-new-year-events-guide.jpg",
       "game": "mabinogi-mobile",
       "recorded_at": "2026-12-30T12:29:13Z"
+    },
+    {
+      "sha256": "52d832e1b4ed1749752fca293384616430b8c280f1740256996fe9d7d943e604",
+      "source": "scripts/cover-backdrops/mabinogi-mobile/mabi-molly-study-room.jpg",
+      "cover": "/images/covers/2026-12-31-mabi-server-transfer-molly-free-checklist.jpg",
+      "game": "mabinogi-mobile",
+      "recorded_at": "2026-12-31T00:36:55Z"
     }
   ]
 }

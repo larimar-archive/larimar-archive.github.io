@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="마비노기 모바일 서버 이전 시 데이터 합산·덮어쓰기·초기화 구분 및 중복 닉네임 규칙">
+  <defs>
+    <linearGradient id="stBg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1526"/>
+      <stop offset="100%" stop-color="#172440"/>
+    </linearGradient>
+    <linearGradient id="stAcc2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="560" rx="18" fill="url(#stBg2)"/>
+  <rect x="0" y="0" width="960" height="6" rx="3" fill="url(#stAcc2)"/>
+
+  <!-- Header -->
+  <rect x="32" y="24" width="154" height="28" rx="14" fill="#163352" stroke="#38bdf8" stroke-width="1"/>
+  <text x="109" y="43" text-anchor="middle" fill="#7dd3fc" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13" font-weight="700">DATA MATRIX</text>
+  <text x="202" y="44" fill="#94a3b8" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13">출발 서버 → 도착 서버 이동 시 항목별 처리 기준</text>
+  <text x="32" y="84" fill="#f8fafc" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="25" font-weight="800">이전 데이터 3대 구분 &amp; 중복 닉네임 처리 규칙</text>
+  <text x="928" y="82" text-anchor="end" fill="#64748b" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="12" font-weight="600">라리마 아카이브 · 루카 기록관</text>
+
+  <!-- 3 Columns -->
+  <!-- Col 1: 합산 (Merge) -->
+  <g transform="translate(32, 108)">
+    <rect x="0" y="0" width="286" height="304" rx="14" fill="#102925" stroke="#34d399" stroke-width="1.5"/>
+    <rect x="16" y="16" width="112" height="26" rx="13" fill="#059669"/>
+    <text x="72" y="34" text-anchor="middle" fill="#ecfdf5" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13" font-weight="800">출발+도착 합산</text>
+    <text x="16" y="70" fill="#a7f3d0" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="16" font-weight="800">기존 잔여분 합산 유지</text>
+    <text x="16" y="102" fill="#ffffff" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="14" font-weight="700">• M캐시</text>
+    <text x="28" y="124" fill="#cbd5e1" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="12">도착 서버 잔여 M캐시와 합산</text>
+    <text x="16" y="158" fill="#ffffff" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="14" font-weight="700">• 멤버십 남은 기간</text>
+    <text x="28" y="180" fill="#cbd5e1" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="12">양쪽 서버 잔여 일수 합산</text>
+    <rect x="16" y="206" width="254" height="80" rx="8" fill="#153832"/>
+    <text x="28" y="230" fill="#6ee7b7" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="12" font-weight="700">참고: 도착 서버 캐릭 삭제 이력</text>
+    <text x="28" y="252" fill="#d1fae5" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="12">캐릭터를 지웠어도 서버에 남은</text>
+    <text x="28" y="272" fill="#d1fae5" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="12">M캐시·멤버십 일수는 합산됨</text>
+  </g>
+
+  <!-- Col 2: 그대로 이동 / 덮어쓰기 -->
+  <g transform="translate(336, 108)">
+    <rect x="0" y="0" width="288" height="304" rx="14" fill="#10203a" stroke="#38bdf8" stroke-width="1.5"/>
+    <rect x="16" y="16" width="128" height="26" rx="13" fill="#0284c7"/>
+    <text x="80" y="34" text-anchor="middle" fill="#e0f2fe" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13" font-weight="800">출발 기준 덮어쓰기</text>
+    <text x="16" y="70" fill="#7dd3fc" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="16" font-weight="800">대부분 재화·성장 유지</text>
+    <text x="16" y="102" fill="#f8fafc" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13">• 데카·웨카·골드·은동전·공물</text>
+    <text x="16" y="128" fill="#f8fafc" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13">• 소울스트림·룬·도감·업적</text>
+    <text x="16" y="154" fill="#f8fafc" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13">• 가방·공용 보관함·펫 원정대</text>
+    <text x="16" y="180" fill="#f8fafc" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13">• 우편함 전체·출석·이벤트 기록</text>
+    <text x="16" y="206" fill="#fde68a" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13" font-weight="700">• 거래소 등록·예약 취소 없이 이동</text>
+    <text x="16" y="232" fill="#f8fafc" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13">• 친구·연인·자신의 마이홈 데코</text>
+    <rect x="16" y="248" width="256" height="40" rx="8" fill="#172c4e"/>
+    <text x="28" y="273" fill="#93c5fd" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="12">※ 도착 서버에 있던 동항목은 삭제됨</text>
+  </g>
+
+  <!-- Col 3: 해제 · 탈퇴 · 초기화 -->
+  <g transform="translate(642, 108)">
+    <rect x="0" y="0" width="286" height="304" rx="14" fill="#231822" stroke="#f59e0b" stroke-width="1.5"/>
+    <rect x="16" y="16" width="128" height="26" rx="13" fill="#b45309"/>
+    <text x="80" y="34" text-anchor="middle" fill="#fef3c7" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13" font-weight="800">해제·초기화·미이동</text>
+    <text x="16" y="70" fill="#fcd34d" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="16" font-weight="800">사전 확인 필수 항목</text>
+    <text x="16" y="102" fill="#fde68a" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13" font-weight="700">• 길드 자동 탈퇴 (재가입 쿨 초기화)</text>
+    <text x="28" y="122" fill="#cbd5e1" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="12">길마는 자동 위임 / 1인 길드 해산</text>
+    <text x="16" y="152" fill="#fde68a" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13" font-weight="700">• 마이홈 공동 소유 전부 해제</text>
+    <text x="28" y="172" fill="#cbd5e1" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="12">내 집 공동 소유자·타인 집 권한 해제</text>
+    <text x="16" y="202" fill="#f8fafc" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13">• 랭킹 마크 삭제 후 재평가</text>
+    <text x="16" y="228" fill="#f8fafc" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13">• 지난 시즌 나이트메어 드릴 랭킹 X</text>
+    <text x="16" y="254" fill="#f8fafc" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13">• 스텔라픽 후보 · 월간 픽 횟수 X</text>
+    <text x="16" y="280" fill="#cbd5e1" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="12">• 종료 시즌 점수·기수령 보상 출발서버 잔류</text>
+  </g>
+
+  <!-- Bottom Banner: Duplicate Name Rule -->
+  <rect x="32" y="430" width="896" height="104" rx="14" fill="#132238" stroke="#a78bfa" stroke-width="1.5"/>
+  <rect x="52" y="446" width="152" height="26" rx="13" fill="#6d28d9"/>
+  <text x="128" y="464" text-anchor="middle" fill="#ede9fe" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13" font-weight="800">중복 캐릭터명 규칙</text>
+  <text x="220" y="465" fill="#ddd6fe" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="16" font-weight="800">동시 이전 시 '구매 순서'가 아닌 '사용 순서' 우선!</text>
+  <text x="52" y="496" fill="#e2e8f0" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13">• 도착 서버에 동일 닉네임이 있거나 동시 이전 후순위일 경우 → '캐릭터이름+숫자'로 변경되며 우편함으로 이름 변경권 지급</text>
+  <text x="52" y="518" fill="#fde68a" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13" font-weight="700">• 캐릭터 이름 변경권 우편은 서버 이전 시점부터 30일 이내 수령해야 하니 이전 직후 우편함을 확인하세요.</text>
+</svg>

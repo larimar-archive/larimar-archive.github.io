@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="마비노기 모바일 12/31 서버 이전 1·2차 일정 및 가격·신청 절차 요약">
+  <defs>
+    <linearGradient id="stBg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1526"/>
+      <stop offset="100%" stop-color="#142642"/>
+    </linearGradient>
+    <linearGradient id="stAcc1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="560" rx="18" fill="url(#stBg1)"/>
+  <rect x="0" y="0" width="960" height="6" rx="3" fill="url(#stAcc1)"/>
+
+  <!-- Header -->
+  <rect x="32" y="24" width="168" height="28" rx="14" fill="#163352" stroke="#38bdf8" stroke-width="1"/>
+  <text x="116" y="43" text-anchor="middle" fill="#7dd3fc" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13" font-weight="700">SERVER TRANSFER</text>
+  <text x="216" y="44" fill="#94a3b8" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13">마비노기 모바일 · 12/31(목) 낮 12:00 1차 판매 시작</text>
+  <text x="32" y="84" fill="#f8fafc" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="25" font-weight="800">서버 이전 1·2차 일정표 &amp; 서버별 가격·수량</text>
+  <text x="928" y="82" text-anchor="end" fill="#64748b" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="12" font-weight="600">라리마 아카이브 · 루카 기록관</text>
+
+  <!-- Row 1: Schedule (Left) + Pricing (Right) -->
+  <!-- Left: Schedule Box -->
+  <rect x="32" y="108" width="440" height="210" rx="14" fill="#10203a" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="52" y="138" fill="#7dd3fc" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="16" font-weight="800">1. 차수별 판매 기간 &amp; 실제 데이터 이전일</text>
+
+  <!-- Wave 1 -->
+  <rect x="52" y="156" width="400" height="68" rx="10" fill="#162d4d" stroke="#38bdf8" stroke-width="1.2"/>
+  <rect x="64" y="168" width="58" height="24" rx="12" fill="#0284c7"/>
+  <text x="93" y="185" text-anchor="middle" fill="#ffffff" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="12" font-weight="800">1차</text>
+  <text x="134" y="185" fill="#f8fafc" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="14" font-weight="700">12/31(목) 12:00 ~ 1/7(목) 05:59</text>
+  <text x="64" y="212" fill="#fde68a" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13" font-weight="700">→ 실제 이전: 2027년 1월 7일(목) 정기점검 중</text>
+
+  <!-- Wave 2 -->
+  <rect x="52" y="236" width="400" height="68" rx="10" fill="#162d4d" stroke="#64748b" stroke-width="1.2"/>
+  <rect x="64" y="248" width="58" height="24" rx="12" fill="#475569"/>
+  <text x="93" y="265" text-anchor="middle" fill="#ffffff" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="12" font-weight="800">2차</text>
+  <text x="134" y="265" fill="#f8fafc" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="14" font-weight="700">1/7(목) 12:00 ~ 1/14(목) 05:59</text>
+  <text x="64" y="292" fill="#93c5fd" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13" font-weight="700">→ 실제 이전: 2027년 1월 14일(목) 정기점검 중</text>
+
+  <!-- Right: Pricing Box -->
+  <rect x="488" y="108" width="440" height="210" rx="14" fill="#10203a" stroke="#34d399" stroke-width="1.5"/>
+  <text x="508" y="138" fill="#6ee7b7" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="16" font-weight="800">2. 도착 서버별 신청권 가격 &amp; 수량</text>
+
+  <!-- Molly Free Card -->
+  <rect x="508" y="156" width="400" height="68" rx="10" fill="#123029" stroke="#34d399" stroke-width="1.5"/>
+  <rect x="520" y="168" width="76" height="24" rx="12" fill="#059669"/>
+  <text x="558" y="185" text-anchor="middle" fill="#ecfdf5" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="12" font-weight="800">무료 구매</text>
+  <text x="608" y="186" fill="#ffffff" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="15" font-weight="800">몰리행 서버 이전 신청권</text>
+  <text x="520" y="212" fill="#a7f3d0" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13">0 M캐시 · 수량 1,000개 (주차별 계정당 1회)</text>
+
+  <!-- Other 7 Servers Card -->
+  <rect x="508" y="236" width="400" height="68" rx="10" fill="#162d4d" stroke="#64748b" stroke-width="1.2"/>
+  <rect x="520" y="248" width="96" height="24" rx="12" fill="#334155"/>
+  <text x="568" y="265" text-anchor="middle" fill="#fde68a" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="12" font-weight="800">1,980 M캐시</text>
+  <text x="628" y="266" fill="#f8fafc" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="14" font-weight="700">던컨·데이안·아이라·알리사 등 7서버</text>
+  <text x="520" y="292" fill="#cbd5e1" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="12">라사·메이븐·칼릭스 포함 각 1,000개 (전 유저 수량 공유)</text>
+
+  <!-- Row 2: 4-Step Flow -->
+  <rect x="32" y="338" width="896" height="192" rx="14" fill="#10203a" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="52" y="368" fill="#fcd34d" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="16" font-weight="800">3. 실수 없이 끝내는 서버 이전 4단계 절차</text>
+
+  <!-- Step 1 -->
+  <rect x="52" y="388" width="194" height="122" rx="10" fill="#162d4d" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="66" y="413" fill="#38bdf8" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="14" font-weight="800">STEP 1 · 사전 확인</text>
+  <text x="66" y="439" fill="#f8fafc" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13">도착 서버 캐릭터 0개</text>
+  <text x="66" y="461" fill="#cbd5e1" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="12">삭제 대기 중도 불가</text>
+  <text x="66" y="483" fill="#fde68a" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="11">대표 캐릭은 타서버 변경 후 삭제</text>
+
+  <!-- Arrow 1 -->
+  <line x1="252" y1="449" x2="270" y2="449" stroke="#fbbf24" stroke-width="2.5"/>
+  <polygon points="270,443 280,449 270,455" fill="#fbbf24"/>
+
+  <!-- Step 2 -->
+  <rect x="284" y="388" width="194" height="122" rx="10" fill="#162d4d" stroke="#34d399" stroke-width="1.2"/>
+  <text x="298" y="413" fill="#34d399" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="14" font-weight="800">STEP 2 · 신청권 구매</text>
+  <text x="298" y="439" fill="#f8fafc" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13">캐시샵 → 아이템샵</text>
+  <text x="298" y="461" fill="#cbd5e1" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="12">[서버 이전] 탭 구매</text>
+  <text x="298" y="483" fill="#94a3b8" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="11">공용 보관함 이동 불가</text>
+
+  <!-- Arrow 2 -->
+  <line x1="484" y1="449" x2="502" y2="449" stroke="#fbbf24" stroke-width="2.5"/>
+  <polygon points="502,443 512,449 502,455" fill="#fbbf24"/>
+
+  <!-- Step 3 -->
+  <rect x="516" y="388" width="194" height="122" rx="10" fill="#162d4d" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="530" y="413" fill="#fbbf24" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="14" font-weight="800">STEP 3 · 가방에서 사용</text>
+  <text x="530" y="439" fill="#f8fafc" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13">[가방 → 소모품] 사용</text>
+  <text x="530" y="461" fill="#fde68a" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="12">동의 문구 입력 완료!</text>
+  <text x="530" y="483" fill="#fca5a5" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="11">사용 후 취소 불가 · 미사용 환급</text>
+
+  <!-- Arrow 3 -->
+  <line x1="716" y1="449" x2="734" y2="449" stroke="#fbbf24" stroke-width="2.5"/>
+  <polygon points="734,443 744,449 734,455" fill="#fbbf24"/>
+
+  <!-- Step 4 -->
+  <rect x="748" y="388" width="160" height="122" rx="10" fill="#162d4d" stroke="#a78bfa" stroke-width="1.2"/>
+  <text x="762" y="413" fill="#c4b5fd" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="14" font-weight="800">STEP 4 · 일괄 이전</text>
+  <text x="762" y="439" fill="#f8fafc" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="13">차수 점검 중 이전</text>
+  <text x="762" y="461" fill="#cbd5e1" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="12">서버 내 전 캐릭 이동</text>
+  <text x="762" y="483" fill="#94a3b8" font-family="'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif" font-size="11">개별 캐릭 이동 불가</text>
+</svg>
