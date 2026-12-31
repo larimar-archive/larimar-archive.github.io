@@ -175,6 +175,13 @@
       "cover": "/images/covers/2026-12-31-mabi-server-transfer-molly-free-checklist.jpg",
       "game": "mabinogi-mobile",
       "recorded_at": "2026-12-31T00:36:55Z"
+    },
+    {
+      "sha256": "a48d816a5b4eb17d270c985b91a4d82c4ca057b6882716fe9ff7b8f8f7173a1b",
+      "source": "scripts/cover-backdrops/lostark/loa-2026-season3-world-artwork.jpg",
+      "cover": "/images/covers/2026-12-31-part2-ark-booster-plus-mistakes-checklist.jpg",
+      "game": "lostark",
+      "recorded_at": "2026-12-31T05:36:58Z"
     }
   ]
 }
