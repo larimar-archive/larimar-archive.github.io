@@ -131,13 +131,10 @@ main {
   letter-spacing: -0.02em;
 }
 
-.brand-avatar {
+.brand-logo {
   width: 46px;
   height: 46px;
-  border-radius: 50%;
-  object-fit: cover;
-  border: 2px solid var(--brand-bright);
-  box-shadow: 0 0 0 3px var(--brand-soft);
+  flex-shrink: 0;
 }
 
 .brand-text {
@@ -1048,10 +1045,9 @@ main {
     min-height: 54px;
     flex-direction: row;
     align-items: center;
-    padding: 0;
   }
 
-  .brand-avatar {
+  .brand-logo {
     width: 40px;
     height: 40px;
   }

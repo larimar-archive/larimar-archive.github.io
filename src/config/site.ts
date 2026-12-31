@@ -38,6 +38,7 @@ export const SITE = {
   lang: 'ko',
   locale: 'ko_KR',
   ogImage: '/images/og-larimar-wide.jpg',
+  logo: '/images/larimar-logo.svg',
   author: {
     name: '루리카와 루카',
     shortName: '루카 기록관',
