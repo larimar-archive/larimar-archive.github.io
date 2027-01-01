@@ -203,6 +203,13 @@
       "cover": "/images/covers/2027-01-01-ilios-island-new-year-lucky-pouch-guide.jpg",
       "game": "lostark",
       "recorded_at": "2027-01-01T02:30:02Z"
+    },
+    {
+      "sha256": "8a2c81001200bf918524d6044420d954e55cf12acc72ad9010c0b8a3af12abbe",
+      "source": "scripts/cover-backdrops/lostark/loa-light-of-fate-ark.jpg",
+      "cover": "/images/covers/2027-01-01-part2-paradise-heaven-proof-hell-abyss-guide.jpg",
+      "game": "lostark",
+      "recorded_at": "2027-01-01T11:24:48Z"
     }
   ]
 }

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" width="960" height="500" role="img" aria-label="로스트아크 낙원 천상 증명 지옥 나락 순환 구조와 입장 조건">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#091529"/><stop offset="100%" stop-color="#112240"/></linearGradient></defs>
+<rect width="960" height="500" rx="18" fill="url(#bg)"/>
+<rect x="10" y="10" width="940" height="480" rx="13" fill="none" stroke="#24426b" stroke-width="1.5"/>
+<text x="36" y="50" text-anchor="start" fill="#38bdf8" font-size="14" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">LARIMAR ARCHIVE · LOST ARK PARADISE</text>
+<text x="36" y="86" text-anchor="start" fill="#ffffff" font-size="25" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">낙원 4개 던전의 순환 구조</text>
+<rect x="30" y="112" width="213" height="240" rx="12" fill="#0e2442" stroke="#38bdf8" stroke-width="2"/>
+<text x="46" y="150" text-anchor="start" fill="#38bdf8" font-size="23" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">1. 천상</text>
+<text x="46" y="190" text-anchor="start" fill="#ffffff" font-size="18" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">주 5회 도전</text>
+<text x="46" y="216" text-anchor="start" fill="#cbd5e1" font-size="13.5" font-weight="500" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">캐릭터 단위, 매주 초기화</text>
+<line x1="46" y1="236" x2="227" y2="236" stroke="#38bdf8" stroke-opacity="0.5"/>
+<text x="46" y="268" text-anchor="start" fill="#e2e8f0" font-size="13.5" font-weight="500" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">얻는 것: 낙원의 유산</text>
+<text x="46" y="300" text-anchor="start" fill="#e2e8f0" font-size="13.5" font-weight="500" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">얻는 것: 증명 도전권</text>
+<polygon points="245,224 257,232 245,240" fill="#38bdf8"/>
+<rect x="259" y="112" width="213" height="240" rx="12" fill="#0e2442" stroke="#fbbf24" stroke-width="2"/>
+<text x="275" y="150" text-anchor="start" fill="#fbbf24" font-size="23" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">2. 증명</text>
+<text x="275" y="190" text-anchor="start" fill="#ffffff" font-size="18" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">도전권 소모</text>
+<text x="275" y="216" text-anchor="start" fill="#cbd5e1" font-size="13.5" font-weight="500" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">별도의 횟수 제한 없음</text>
+<line x1="275" y1="236" x2="456" y2="236" stroke="#fbbf24" stroke-opacity="0.5"/>
+<text x="275" y="268" text-anchor="start" fill="#e2e8f0" font-size="13.5" font-weight="500" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">얻는 것: 지옥 열쇠(주간)</text>
+<text x="275" y="300" text-anchor="start" fill="#e2e8f0" font-size="13.5" font-weight="500" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">얻는 것: 보주 선택 상자</text>
+<polygon points="474,224 486,232 474,240" fill="#fbbf24"/>
+<rect x="488" y="112" width="213" height="240" rx="12" fill="#0e2442" stroke="#f87171" stroke-width="2"/>
+<text x="504" y="150" text-anchor="start" fill="#f87171" font-size="23" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">3. 지옥</text>
+<text x="504" y="190" text-anchor="start" fill="#ffffff" font-size="18" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">지옥 열쇠 소모</text>
+<text x="504" y="216" text-anchor="start" fill="#cbd5e1" font-size="13.5" font-weight="500" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">지하 1층에서 100층</text>
+<line x1="504" y1="236" x2="685" y2="236" stroke="#f87171" stroke-opacity="0.5"/>
+<text x="504" y="268" text-anchor="start" fill="#e2e8f0" font-size="13.5" font-weight="500" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">한 번에 1층에서 20층 강하</text>
+<text x="504" y="300" text-anchor="start" fill="#e2e8f0" font-size="13.5" font-weight="500" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">깊을수록 보상 증가</text>
+<polygon points="703,224 715,232 703,240" fill="#f87171"/>
+<rect x="717" y="112" width="213" height="240" rx="12" fill="#0e2442" stroke="#a78bfa" stroke-width="2"/>
+<text x="733" y="150" text-anchor="start" fill="#a78bfa" font-size="23" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">4. 나락</text>
+<text x="733" y="190" text-anchor="start" fill="#ffffff" font-size="18" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">나락 열쇠 소모</text>
+<text x="733" y="216" text-anchor="start" fill="#cbd5e1" font-size="13.5" font-weight="500" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">지하 1층에서 100층</text>
+<line x1="733" y1="236" x2="914" y2="236" stroke="#a78bfa" stroke-opacity="0.5"/>
+<text x="733" y="268" text-anchor="start" fill="#e2e8f0" font-size="13.5" font-weight="500" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">홀짝 층으로 생존 판정</text>
+<text x="733" y="300" text-anchor="start" fill="#e2e8f0" font-size="13.5" font-weight="500" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">부활 소진 후 사망 시 보상 소멸</text>
+<rect x="30" y="372" width="443" height="56" rx="10" fill="#0c2f2a" stroke="#34d399" stroke-width="2"/>
+<text x="251" y="406" text-anchor="middle" fill="#d1fae5" font-size="16" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">증명 단계를 올리면 더 높은 천상 단계가 열립니다</text>
+<rect x="487" y="372" width="443" height="56" rx="10" fill="#21183f" stroke="#a78bfa" stroke-width="2"/>
+<text x="708" y="406" text-anchor="middle" fill="#ede9fe" font-size="16" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">운명의 지옥 열쇠를 연성하면 나락 열쇠가 나옵니다</text>
+<text x="480" y="464" text-anchor="middle" fill="#cbd5e1" font-size="14" font-weight="500" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">입장 조건: 아이템 레벨 1700 이상, 쿠르잔 북부 퀘스트 「나아가야할 길」 완료 · 1인 콘텐츠</text>
+</svg>

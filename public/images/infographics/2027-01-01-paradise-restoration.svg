@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" width="960" height="500" role="img" aria-label="로스트아크 낙원 복원석 등급별 도전 가능한 유산 복원 단계">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#091529"/><stop offset="100%" stop-color="#112240"/></linearGradient></defs>
+<rect width="960" height="500" rx="18" fill="url(#bg)"/>
+<rect x="10" y="10" width="940" height="480" rx="13" fill="none" stroke="#24426b" stroke-width="1.5"/>
+<text x="36" y="50" text-anchor="start" fill="#38bdf8" font-size="14" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">LARIMAR ARCHIVE · RELIC RESTORATION</text>
+<text x="36" y="86" text-anchor="start" fill="#ffffff" font-size="25" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">복원석 등급별 도전 가능한 최대 단계</text>
+<text x="110" y="138" text-anchor="end" fill="#94a3b8" font-size="18" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">일반</text>
+<rect x="128" y="120" width="80" height="26" rx="5" fill="#94a3b8"/>
+<text x="198" y="139" text-anchor="end" fill="#0b1a30" font-size="16" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">2단계</text>
+<text x="110" y="180" text-anchor="end" fill="#34d399" font-size="18" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">고급</text>
+<rect x="128" y="162" width="160" height="26" rx="5" fill="#34d399"/>
+<text x="278" y="181" text-anchor="end" fill="#0b1a30" font-size="16" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">4단계</text>
+<text x="110" y="222" text-anchor="end" fill="#38bdf8" font-size="18" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">희귀</text>
+<rect x="128" y="204" width="240" height="26" rx="5" fill="#38bdf8"/>
+<text x="358" y="223" text-anchor="end" fill="#0b1a30" font-size="16" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">6단계</text>
+<text x="110" y="264" text-anchor="end" fill="#a78bfa" font-size="18" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">영웅</text>
+<rect x="128" y="246" width="320" height="26" rx="5" fill="#a78bfa"/>
+<text x="438" y="265" text-anchor="end" fill="#0b1a30" font-size="16" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">8단계</text>
+<text x="110" y="306" text-anchor="end" fill="#fbbf24" font-size="18" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">전설</text>
+<rect x="128" y="288" width="480" height="26" rx="5" fill="#fbbf24"/>
+<text x="598" y="307" text-anchor="end" fill="#0b1a30" font-size="16" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">12단계</text>
+<text x="110" y="348" text-anchor="end" fill="#fb923c" font-size="18" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">유물</text>
+<rect x="128" y="330" width="640" height="26" rx="5" fill="#fb923c"/>
+<text x="758" y="349" text-anchor="end" fill="#0b1a30" font-size="16" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">16단계</text>
+<text x="110" y="390" text-anchor="end" fill="#e2c48d" font-size="18" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">고대</text>
+<rect x="128" y="372" width="720" height="26" rx="5" fill="#e2c48d"/>
+<text x="838" y="391" text-anchor="end" fill="#0b1a30" font-size="16" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">18단계</text>
+<line x1="488" y1="112" x2="488" y2="412" stroke="#ffffff" stroke-width="1.5" stroke-dasharray="5 5" stroke-opacity="0.75"/>
+<rect x="36" y="426" width="888" height="48" rx="10" fill="#0c2f2a" stroke="#34d399" stroke-width="2"/>
+<text x="480" y="456" text-anchor="middle" fill="#d1fae5" font-size="16" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">점선: 공명이 열리는 9단계 기준 · 전설 등급 이상의 복원석이 필요합니다</text>
+</svg>
