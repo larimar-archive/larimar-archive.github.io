@@ -8,7 +8,7 @@ import TableOfContents from '../../components/TableOfContents.astro';
 import AdSlot from '../../components/AdSlot.astro';
 import PostCard from '../../components/PostCard.astro';
 import PostReactions from '../../components/PostReactions.astro';
-import { CATEGORY_BY_TYPE, GAMES, getCategoryUrl } from '../../config/site';
+import { CATEGORY_BY_TYPE, GAMES, getCategoryUrl, getPostArchivist } from '../../config/site';
 
 export async function getStaticPaths() {
   const posts = await getCollection('posts', ({ data }) => !data.draft);
@@ -21,6 +21,7 @@ export async function getStaticPaths() {
 const { post } = Astro.props;
 const { Content, headings } = await render(post);
 const game = GAMES[post.data.game];
+const archivist = getPostArchivist(post.data);
 const category = CATEGORY_BY_TYPE[post.data.postType];
 const categoryUrl = getCategoryUrl(post.data.game, post.data.postType);
 
@@ -77,6 +78,7 @@ const shareOgImage =
   pubDate={post.data.pubDate}
   updatedDate={post.data.updatedDate}
   breadcrumbs={breadcrumbs}
+  author={archivist}
 >
   <div class="article-layout">
     <article class="article-card">
@@ -132,7 +134,11 @@ const shareOgImage =
       </header>
 
       {post.data.larimarNote && (
-        <LarimarNote label="루카의 핵심 요약" text={post.data.larimarNote} />
+        <LarimarNote
+          label={`${archivist.givenName}의 핵심 요약`}
+          text={post.data.larimarNote}
+          archivist={archivist}
+        />
       )}
 
       <AdSlot slotKey="inArticle" />
@@ -170,8 +176,9 @@ const shareOgImage =
       <AdSlot slotKey="bottom" />
 
       <LarimarNote
-        label="루카의 한마디"
-        text="오늘 기록이 에린과 아크라시아 모험에 도움이 되었으면 좋겠어요. 다음 패치 때도 핵심만 빠르게 정리해서 남겨둘게요!"
+        label={`${archivist.givenName}의 한마디`}
+        text={archivist.closing}
+        archivist={archivist}
       />
 
       <section class="share-bar" aria-label="글 공유하기">

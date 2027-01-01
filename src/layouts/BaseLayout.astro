@@ -1,6 +1,6 @@
 ---
 import '../styles/global.css';
-import { SITE } from '../config/site';
+import { ARCHIVISTS, SITE, type ArchivistMeta } from '../config/site';
 
 interface BreadcrumbItem {
   name: string;
@@ -16,6 +16,7 @@ interface Props {
   updatedDate?: Date;
   canonicalPath?: string;
   breadcrumbs?: BreadcrumbItem[];
+  author?: ArchivistMeta;
 }
 
 const {
@@ -27,6 +28,7 @@ const {
   updatedDate,
   canonicalPath,
   breadcrumbs = [],
+  author = ARCHIVISTS.luka,
 } = Astro.props;
 
 const pageTitle = title ? `${title} | ${SITE.title}` : `${SITE.title} — ${SITE.englishTitle}`;
@@ -41,7 +43,7 @@ const navItems = [
   { href: '/mabinogi-mobile/', label: '마비노기 모바일', mobileLabel: '마비노기', icon: '❄' },
   { href: '/lostark/', label: '로스트아크', mobileLabel: '로아', icon: '✦' },
   { href: '/search/', label: '검색', mobileLabel: '검색', icon: '⌕' },
-  { href: '/about/', label: '루카 기록관', mobileLabel: '루카', icon: '◆' },
+  { href: '/about/', label: '기록관', mobileLabel: '기록관', icon: '◆' },
 ];
 
 const jsonLd =
@@ -56,8 +58,8 @@ const jsonLd =
         dateModified: (updatedDate ?? pubDate)?.toISOString(),
         author: {
           '@type': 'Person',
-          name: SITE.author.name,
-          alternateName: [SITE.author.shortName, SITE.author.englishName, SITE.author.japaneseName],
+          name: author.name,
+          alternateName: [author.shortName, author.englishName, author.japaneseName],
         },
         publisher: {
           '@type': 'Organization',
@@ -291,7 +293,7 @@ const breadcrumbJsonLd =
           <strong>{SITE.title}</strong> ({SITE.englishTitle}) · 공식 1차 출처 기반 게임 아카이브
         </div>
         <div class="footer-links">
-          <a href="/about/">루카 기록관 소개</a>
+          <a href="/about/">기록관 소개</a>
           <a href={SITE.social.x} target="_blank" rel="noopener noreferrer">X (@larimar_archive)</a>
           <a href={SITE.social.pixiv} target="_blank" rel="noopener noreferrer">Pixiv</a>
           <a href="/privacy/">개인정보처리방침</a>

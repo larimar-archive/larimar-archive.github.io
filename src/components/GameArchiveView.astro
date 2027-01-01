@@ -5,6 +5,7 @@ import PostCard from './PostCard.astro';
 import LarimarNote from './LarimarNote.astro';
 import CategoryTabs from './CategoryTabs.astro';
 import {
+  ARCHIVIST_BY_GAME,
   CATEGORY_LIST,
   GAMES,
   type CategoryMeta,
@@ -20,6 +21,7 @@ interface Props {
 
 const { gameId, allGamePosts, category } = Astro.props;
 const game = GAMES[gameId];
+const archivist = ARCHIVIST_BY_GAME[gameId];
 
 const counts = Object.fromEntries(
   CATEGORY_LIST.map((cat) => [
@@ -41,19 +43,13 @@ const pageDescription = category
   : game.description;
 
 const noteLabel =
-  gameId === 'mabinogi-mobile'
-    ? category
-      ? `루카 기록관의 에린 ${category.label}`
-      : '루카 기록관의 에린 안내'
-    : category
-      ? `루카 기록관의 아크라시아 ${category.label}`
-      : '루카 기록관의 아크라시아 안내';
+  `${archivist.shortName}의 ${gameId === 'mabinogi-mobile' ? '에린' : '아크라시아'} ${category ? category.label : '안내'}`;
 
 const noteText = category
   ? category.noteByGame[gameId]
   : gameId === 'mabinogi-mobile'
     ? '시즌 업데이트 요약, 신규 지역·레이드 공략, 복귀 모험가를 위한 육성·체크리스트를 공식 공지 기준으로 깔끔하게 모아두고 있어요.'
-    : '정기 업데이트 핵심 요약, 신규 레이드·클래스 공략, 놓치기 쉬운 쿠폰과 이벤트 일정을 공식 출처 기준으로 정리해 드려요.';
+    : '정기 업데이트 핵심 요약, 신규 레이드·클래스 공략, 놓치기 쉬운 쿠폰과 이벤트 일정을 공식 출처 기준으로 정리합니다.';
 
 const breadcrumbs = category
   ? [
@@ -104,11 +100,11 @@ const breadcrumbs = category
     totalCount={allGamePosts.length}
   />
 
-  <LarimarNote label={noteLabel} text={noteText} />
+  <LarimarNote label={noteLabel} text={noteText} archivist={archivist} />
 
   {visiblePosts.length === 0 ? (
     <div class="empty-archive-box">
-      <p>아직 이 카테고리에 등록된 기록이 없어요. 곧 루카 기록관이 알찬 정리 글로 채워둘게요!</p>
+      <p>아직 이 카테고리에 등록된 기록이 없어요. 곧 {archivist.shortName}이 알찬 정리 글로 채워둘게요!</p>
       <a href={`/${game.id}/`} class="load-more-btn" style="margin-top: 12px;">
         {game.name} 전체 글 보기 →
       </a>

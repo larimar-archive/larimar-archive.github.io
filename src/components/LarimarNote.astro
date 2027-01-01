@@ -1,18 +1,20 @@
 ---
-import { SITE } from '../config/site';
+import { ARCHIVISTS, type ArchivistMeta } from '../config/site';
 
 interface Props {
   label?: string;
   text?: string;
+  archivist?: ArchivistMeta;
 }
 
-const { label = '루카 기록관의 아카이브 노트', text } = Astro.props;
+const { archivist = ARCHIVISTS.luka, text } = Astro.props;
+const { label = `${archivist.shortName}의 아카이브 노트` } = Astro.props;
 ---
 
 <aside class="larimar-note" aria-label={label}>
   <img
-    src={SITE.author.avatar}
-    alt={SITE.author.name}
+    src={archivist.avatar}
+    alt={archivist.name}
     class="larimar-note-avatar"
     width="72"
     height="72"

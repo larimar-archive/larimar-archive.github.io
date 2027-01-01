@@ -10,6 +10,7 @@ const posts = defineCollection({
     updatedDate: z.coerce.date().optional(),
     game: z.enum(['mabinogi-mobile', 'lostark']),
     postType: z.enum(['패치요약', '공략·가이드', '육성·효율', '이벤트·쿠폰', '마감알림', '체크리스트']),
+    archivist: z.enum(['luka', 'ruri']).optional(),
     tags: z.array(z.string()).default([]),
     heroImage: z.string().optional(),
     heroAlt: z.string().optional(),

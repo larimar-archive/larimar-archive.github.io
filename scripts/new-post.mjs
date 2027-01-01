@@ -28,14 +28,21 @@ const official =
     ? { name: '마비노기 모바일 공식 홈페이지', url: 'https://mabinogimobile.nexon.com' }
     : { name: '로스트아크 공식 홈페이지', url: 'https://lostark.game.onstove.com' };
 
+const isRuri = game === 'lostark';
+const archivist = isRuri ? 'ruri' : 'luka';
+const note = isRuri
+  ? '이번 업데이트에서 확인해야 할 변경점을 정리했습니다.'
+  : '이번 업데이트에서 꼭 챙겨야 할 핵심 포인트를 루카가 정리했어요.';
+
 const content = `---
 title: "${title}"
 description: "핵심 변경점과 체크리스트를 3분 만에 확인하세요."
 pubDate: ${pubTimestamp}
 game: ${game}
+archivist: ${archivist}
 postType: 패치요약
 tags: ["업데이트", "패치요약"]
-larimarNote: "이번 업데이트에서 꼭 챙겨야 할 핵심 포인트를 루카가 정리했어요."
+larimarNote: "${note}"
 officialSourceName: "${official.name}"
 officialSourceUrl: "${official.url}"
 draft: true
