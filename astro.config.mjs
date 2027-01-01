@@ -3,6 +3,7 @@ import path from 'node:path';
 import { defineConfig } from 'astro/config';
 import mdx from '@astrojs/mdx';
 import sitemap from '@astrojs/sitemap';
+import remarkCjkFriendly from 'remark-cjk-friendly';
 
 const CATEGORY_SLUG_BY_TYPE = {
   '공략·가이드': 'guides',
@@ -90,6 +91,8 @@ export default defineConfig({
     }),
   ],
   markdown: {
+    // '**저스트 가드()**로'처럼 괄호·따옴표 뒤에 한글이 붙어도 굵은 글씨로 처리
+    remarkPlugins: [remarkCjkFriendly],
     shikiConfig: {
       theme: 'github-dark',
     },
