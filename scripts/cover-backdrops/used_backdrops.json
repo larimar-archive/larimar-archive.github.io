@@ -189,6 +189,13 @@
       "cover": "/images/covers/2026-12-31-season3-life-skills-gathering-crafting-guide.jpg",
       "game": "mabinogi-mobile",
       "recorded_at": "2026-12-31T10:37:27Z"
+    },
+    {
+      "sha256": "25c722b38352c569ec1da6598670a5db8d283316eea7d6ee5137abc8b007ccf7",
+      "source": "scripts/cover-backdrops/mabinogi-mobile/mabi-colhen-campfire-day.jpg",
+      "cover": "/images/covers/2027-01-01-season3-guild-missions-ship-token-guide.jpg",
+      "game": "mabinogi-mobile",
+      "recorded_at": "2027-01-01T01:19:38Z"
     }
   ]
 }
