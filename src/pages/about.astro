@@ -29,7 +29,7 @@ import { ARCHIVIST_LIST, GAMES, SITE } from '../config/site';
             {archivist.englishName} · {archivist.japaneseName}
           </p>
           <p class="archivist-intro">{archivist.intro}</p>
-          <a href={`/${archivist.game}/`} class="pill-btn">{GAMES[archivist.game].name} 기록 보기</a>
+          <a href={`/${archivist.game}/`} class="load-more-btn">{GAMES[archivist.game].name} 기록 보기</a>
         </section>
       ))}
     </div>
