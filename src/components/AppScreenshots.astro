@@ -1,0 +1,191 @@
+---
+// 앱 화면 캡처 목록. 누르면 크게 열리고 이전·다음으로 넘겨 봅니다. (720x1385 기준)
+interface Props {
+  shots: { src: string; label: string; alt: string }[];
+}
+
+const { shots } = Astro.props;
+---
+
+<ul class="shots" aria-label="앱 화면">
+  {
+    shots.map((shot) => (
+      <li>
+        <button type="button" class="shot-btn" aria-label={`${shot.label} 화면 크게 보기`}>
+          <img src={shot.src} alt={shot.alt} width="720" height="1385" loading="lazy" class="shot" />
+        </button>
+        <span class="shot-label">{shot.label}</span>
+      </li>
+    ))
+  }
+</ul>
+<p class="shots-hint">화면을 누르면 크게 볼 수 있어요.</p>
+
+<dialog class="viewer" aria-label="앱 화면 크게 보기">
+  <img src={shots[0]?.src} alt="" width="720" height="1385" class="viewer-img" />
+  <div class="viewer-bar">
+    <button type="button" class="viewer-btn" data-step="-1" aria-label="이전 화면">‹</button>
+    <span class="viewer-label" aria-live="polite"></span>
+    <button type="button" class="viewer-btn" data-step="1" aria-label="다음 화면">›</button>
+    <button type="button" class="viewer-btn viewer-close" aria-label="닫기">✕</button>
+  </div>
+</dialog>
+
+<script>
+  const viewer = document.querySelector<HTMLDialogElement>('.viewer');
+  const image = viewer?.querySelector<HTMLImageElement>('.viewer-img');
+  const label = viewer?.querySelector<HTMLElement>('.viewer-label');
+  const buttons = Array.from(document.querySelectorAll<HTMLButtonElement>('.shot-btn'));
+  let current = 0;
+
+  function show(index: number) {
+    if (!image || !label) return;
+    current = (index + buttons.length) % buttons.length;
+    const thumb = buttons[current].querySelector('img');
+    const name = buttons[current].parentElement?.querySelector('.shot-label')?.textContent ?? '';
+    image.src = thumb?.getAttribute('src') ?? '';
+    image.alt = thumb?.alt ?? '';
+    label.textContent = `${name} ${current + 1}/${buttons.length}`;
+  }
+
+  buttons.forEach((button, index) =>
+    button.addEventListener('click', () => {
+      show(index);
+      viewer?.showModal();
+    })
+  );
+
+  viewer?.addEventListener('click', (event) => {
+    const step = (event.target as HTMLElement).closest<HTMLElement>('[data-step]')?.dataset.step;
+    if (step) show(current + Number(step));
+    else viewer.close();
+  });
+
+  viewer?.addEventListener('keydown', (event) => {
+    if (event.key === 'ArrowLeft') show(current - 1);
+    if (event.key === 'ArrowRight') show(current + 1);
+  });
+</script>
+
+<style>
+  .shots {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .shot-btn {
+    display: block;
+    width: 100%;
+    padding: 0;
+    border: 0;
+    border-radius: var(--radius-md);
+    background: none;
+    cursor: zoom-in;
+  }
+
+  .shot-btn:focus-visible,
+  .viewer-btn:focus-visible {
+    outline: 3px solid var(--brand-bright);
+    outline-offset: 2px;
+  }
+
+  .shot {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+  }
+
+  .shot-label {
+    display: block;
+    margin-top: 8px;
+    text-align: center;
+    font-size: 0.86rem;
+    font-weight: 700;
+    color: var(--text-muted);
+  }
+
+  .shots-hint {
+    margin: 12px 0 0;
+    text-align: center;
+    font-size: 0.84rem;
+    color: var(--text-muted);
+  }
+
+  .viewer {
+    width: 100vw;
+    height: 100dvh;
+    max-width: none;
+    max-height: none;
+    margin: 0;
+    padding: 16px;
+    border: 0;
+    background: rgba(4, 10, 20, 0.94);
+    color: #ffffff;
+    cursor: zoom-out;
+  }
+
+  .viewer[open] {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+  }
+
+  .viewer-img {
+    flex: 0 1 auto;
+    min-height: 0;
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: calc(100dvh - 90px);
+    border-radius: 18px;
+  }
+
+  .viewer-bar {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .viewer-label {
+    min-width: 128px;
+    text-align: center;
+    font-size: 0.92rem;
+    font-weight: 700;
+  }
+
+  .viewer-btn {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border: 1px solid rgba(186, 230, 253, 0.35);
+    border-radius: 50%;
+    background: #12233d;
+    color: #ffffff;
+    font-size: 1.3rem;
+    line-height: 1;
+    cursor: pointer;
+  }
+
+  .viewer-close {
+    font-size: 1rem;
+  }
+
+  :global(html:has(.viewer[open])) {
+    overflow: hidden;
+  }
+
+  @media (max-width: 768px) {
+    .shots {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+</style>

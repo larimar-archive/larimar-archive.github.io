@@ -1,4 +1,5 @@
 ---
+import AppScreenshots from '../../components/AppScreenshots.astro';
 import AppLayout from '../../layouts/AppLayout.astro';
 import { ARAMODE } from '../../config/apps';
 
@@ -8,7 +9,7 @@ const { release } = app;
 
 const CONTACT_EMAIL = 'larimararchive@gmail.com';
 
-// src가 비어 있으면 '화면 캡처 자리'로 나옵니다. 파일은 public/images/aramode/에 둡니다.
+// 파일은 public/images/aramode/에 둡니다.
 const screenshots = [
   { src: '/images/aramode/home.webp', label: '홈', alt: '현재 배경과 오늘의 루틴이 보이는 아라모드 홈 화면' },
   { src: '/images/aramode/library.webp', label: '보관함', alt: '보관한 배경이 모여 있는 아라모드 보관함 화면' },
@@ -35,20 +36,7 @@ const screenshots = [
     </p>
   </div>
 
-  <ul class="shots" aria-label="앱 화면">
-    {
-      screenshots.map((shot) => (
-        <li>
-          {shot.src ? (
-            <img src={shot.src} alt={shot.alt} loading="lazy" class="shot" />
-          ) : (
-            <div class="shot shot-empty">화면 캡처 자리</div>
-          )}
-          <span class="shot-label">{shot.label}</span>
-        </li>
-      ))
-    }
-  </ul>
+  <AppScreenshots shots={screenshots} />
 
   <div class="prose">
     <h2>이런 걸 할 수 있어요</h2>
@@ -133,52 +121,9 @@ const screenshots = [
     color: var(--text-muted);
   }
 
-  .shots {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 14px;
-    margin: 0;
-    padding: 0;
-    list-style: none;
-  }
-
-  .shot {
-    display: block;
-    width: 100%;
-    aspect-ratio: 720 / 1385;
-    object-fit: cover;
-    border: 1px solid var(--border);
-    border-radius: var(--radius-md);
-  }
-
-  .shot-empty {
-    display: grid;
-    place-items: center;
-    padding: 8px;
-    border-style: dashed;
-    border-color: var(--border-strong);
-    background: var(--bg-subtle);
-    color: var(--text-muted);
-    font-size: 0.82rem;
-    text-align: center;
-  }
-
-  .shot-label {
-    display: block;
-    margin-top: 8px;
-    text-align: center;
-    font-size: 0.86rem;
-    font-weight: 700;
-    color: var(--text-muted);
-  }
-
   @media (max-width: 768px) {
     .download-btn {
       width: 100%;
-    }
-
-    .shots {
-      grid-template-columns: repeat(2, 1fr);
     }
   }
 </style>
