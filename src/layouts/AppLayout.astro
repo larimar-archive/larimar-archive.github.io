@@ -1,0 +1,82 @@
+---
+import BaseLayout from './BaseLayout.astro';
+import type { AppMeta } from '../config/apps';
+
+interface Props {
+  app: AppMeta;
+  title: string;
+  description: string;
+}
+
+const { app, title, description } = Astro.props;
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  breadcrumbs={[
+    { name: '홈', href: '/' },
+    { name: '앱', href: '/apps/' },
+    { name: app.name, href: `/apps/${app.slug}/` },
+  ]}
+>
+  <nav class="breadcrumb-nav app-crumb" aria-label="현재 위치">
+    <a href="/">홈</a>
+    <span class="breadcrumb-sep" aria-hidden="true">›</span>
+    <a href="/apps/">앱</a>
+    <span class="breadcrumb-sep" aria-hidden="true">›</span>
+    <span class="breadcrumb-current" aria-current="page">{app.name}</span>
+  </nav>
+
+  <article class="article-card app-page">
+    <header class="app-head">
+      <img src={app.icon} alt={`${app.name} 아이콘`} width="96" height="96" class="app-icon" />
+      <div>
+        <span class="badge badge-type">{app.kind}</span>
+        <h1 class="article-title app-title">{app.name}</h1>
+        <p class="article-lead">{app.tagline}</p>
+      </div>
+    </header>
+
+    <slot />
+  </article>
+</BaseLayout>
+
+<style>
+  .app-crumb {
+    max-width: 820px;
+    margin: 0 auto 14px;
+  }
+
+  .app-page {
+    max-width: 820px;
+    margin: 0 auto;
+  }
+
+  .app-head {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .app-icon {
+    flex: none;
+    border-radius: 22px;
+  }
+
+  .app-title {
+    margin: 6px 0 4px;
+  }
+
+  @media (max-width: 768px) {
+    .app-head {
+      gap: 14px;
+    }
+
+    .app-icon {
+      width: 72px;
+      height: 72px;
+      border-radius: 17px;
+    }
+  }
+</style>

@@ -1,0 +1,127 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { APPS } from '../../config/apps';
+---
+
+<BaseLayout
+  title="앱"
+  description="라리마 아카이브에서 만든 앱을 모아 둔 곳이에요. 앱을 누르면 소개와 설치 방법을 볼 수 있어요."
+  breadcrumbs={[
+    { name: '홈', href: '/' },
+    { name: '앱', href: '/apps/' },
+  ]}
+>
+  <nav class="breadcrumb-nav" aria-label="현재 위치">
+    <a href="/">홈</a>
+    <span class="breadcrumb-sep" aria-hidden="true">›</span>
+    <span class="breadcrumb-current" aria-current="page">앱</span>
+  </nav>
+
+  <header class="apps-head">
+    <h1 class="article-title">라리마 아카이브의 앱</h1>
+    <p class="article-lead">직접 만든 앱을 모아 두었어요. 앱을 누르면 소개와 설치 방법을 볼 수 있어요.</p>
+  </header>
+
+  <ul class="app-list">
+    {
+      APPS.map((app) => (
+        <li>
+          <a href={`/apps/${app.slug}/`} class="app-card">
+            <img src={app.icon} alt="" width="72" height="72" class="app-card-icon" />
+            <span class="app-card-body">
+              <span class="app-card-top">
+                <strong class="app-card-name">{app.name}</strong>
+                <span class="badge badge-type">{app.kind}</span>
+                {app.release && !app.release.downloadUrl && <span class="app-card-pending">준비 중</span>}
+              </span>
+              <span class="app-card-tagline">{app.tagline}</span>
+              <span class="app-card-meta">{app.platform} · {app.price}</span>
+            </span>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</BaseLayout>
+
+<style>
+  .apps-head {
+    margin: 18px 0 22px;
+  }
+
+  .app-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .app-card {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    height: 100%;
+    padding: 20px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    background: var(--bg-elevated);
+    box-shadow: var(--shadow-sm);
+    color: var(--text);
+  }
+
+  .app-card:hover {
+    border-color: var(--brand-bright);
+    color: var(--text);
+  }
+
+  .app-card-icon {
+    flex: none;
+    border-radius: 17px;
+  }
+
+  .app-card-body {
+    display: grid;
+    gap: 4px;
+    min-width: 0;
+  }
+
+  .app-card-top {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .app-card-name {
+    font-size: 1.12rem;
+    font-weight: 800;
+  }
+
+  .app-card-pending {
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--text-muted);
+  }
+
+  .app-card-tagline {
+    font-size: 0.92rem;
+    color: var(--text-muted);
+  }
+
+  .app-card-meta {
+    font-size: 0.82rem;
+    color: var(--text-muted);
+  }
+
+  @media (max-width: 768px) {
+    .app-list {
+      grid-template-columns: 1fr;
+    }
+
+    .app-card {
+      padding: 16px;
+    }
+  }
+</style>

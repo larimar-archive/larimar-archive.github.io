@@ -84,6 +84,15 @@ const INITIAL_VISIBLE = 9;
     </div>
   </section>
 
+  <a href="/apps/" class="home-apps mobile-only">
+    <img src="/icons/icon-192.png" alt="" width="44" height="44" class="home-apps-icon" />
+    <span class="home-apps-body">
+      <strong>라리마 아카이브의 앱</strong>
+      <span>홈 화면에 설치하는 방법과 직접 만든 앱</span>
+    </span>
+    <span aria-hidden="true">→</span>
+  </a>
+
   <AdSlot slotKey="top" />
 
   <section aria-labelledby="latest-heading">
@@ -187,3 +196,34 @@ const INITIAL_VISIBLE = 9;
     })();
   </script>
 </BaseLayout>
+
+<style>
+  /* display는 전역 .mobile-only가 정합니다 (PC에서는 숨김) */
+  .home-apps {
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 28px;
+    padding: 14px 16px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    background: var(--bg-elevated);
+    box-shadow: var(--shadow-sm);
+    color: var(--text);
+  }
+
+  .home-apps-icon {
+    flex: none;
+    border-radius: 11px;
+  }
+
+  .home-apps-body {
+    display: grid;
+    flex: 1;
+    min-width: 0;
+  }
+
+  .home-apps-body span {
+    font-size: 0.84rem;
+    color: var(--text-muted);
+  }
+</style>
