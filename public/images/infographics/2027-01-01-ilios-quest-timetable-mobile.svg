@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 690" width="420" height="690" role="img" aria-label="로스트아크 일리오스 섬 이벤트 퀘스트 시간표 모바일">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#091529"/><stop offset="100%" stop-color="#112240"/></linearGradient></defs>
+<rect width="420" height="690" rx="18" fill="url(#bg)"/>
+<rect x="10" y="10" width="400" height="670" rx="13" fill="none" stroke="#24426b" stroke-width="1.5"/>
+<text x="24" y="42" text-anchor="start" fill="#38bdf8" font-size="14" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">LARIMAR ARCHIVE · LOST ARK</text>
+<text x="24" y="74" text-anchor="start" fill="#ffffff" font-size="23" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">일리오스 섬 퀘스트 시간표</text>
+<rect x="24" y="94" width="372" height="200" rx="12" fill="#0e2442" stroke="#38bdf8" stroke-width="2"/>
+<text x="42" y="128" text-anchor="start" fill="#38bdf8" font-size="18" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">① 57분</text>
+<text x="378" y="128" text-anchor="end" fill="#cbd5e1" font-size="15" font-weight="500" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">최초 12/31 23:57</text>
+<text x="42" y="164" text-anchor="start" fill="#ffffff" font-size="20" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">끝과 시작의 경계에서 함께</text>
+<text x="42" y="204" text-anchor="start" fill="#38bdf8" font-size="23" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">매 홀수 시 57분</text>
+<text x="42" y="236" text-anchor="start" fill="#e2e8f0" font-size="16" font-weight="500" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">01:57 · 03:57 · 05:57 …</text>
+<text x="42" y="270" text-anchor="start" fill="#34d399" font-size="16" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">보상은 원정대 단위 1회</text>
+<rect x="24" y="310" width="372" height="200" rx="12" fill="#0e2442" stroke="#fbbf24" stroke-width="2"/>
+<text x="42" y="344" text-anchor="start" fill="#fbbf24" font-size="18" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">② 01분</text>
+<text x="378" y="344" text-anchor="end" fill="#cbd5e1" font-size="15" font-weight="500" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">최초 1/1 00:01</text>
+<text x="42" y="380" text-anchor="start" fill="#ffffff" font-size="20" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">함께 맞이하는 새해</text>
+<text x="42" y="420" text-anchor="start" fill="#fbbf24" font-size="23" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">매 짝수 시 01분</text>
+<text x="42" y="452" text-anchor="start" fill="#e2e8f0" font-size="16" font-weight="500" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">00:01 · 02:01 · 04:01 …</text>
+<text x="42" y="486" text-anchor="start" fill="#34d399" font-size="16" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">보상은 원정대 단위 1회</text>
+<rect x="24" y="530" width="372" height="82" rx="10" fill="#0c2f2a" stroke="#34d399" stroke-width="2"/>
+<text x="210" y="562" text-anchor="middle" fill="#d1fae5" font-size="17" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">홀수 시 50분쯤 입장</text>
+<text x="210" y="592" text-anchor="middle" fill="#d1fae5" font-size="17" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">57분 ① → 01분 ② 이어서 진행</text>
+<text x="210" y="650" text-anchor="middle" fill="#fbbf24" font-size="17" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">1월 13일(수) 정기 점검 전까지</text>
+</svg>

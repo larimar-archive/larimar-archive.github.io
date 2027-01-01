@@ -196,6 +196,13 @@
       "cover": "/images/covers/2027-01-01-season3-guild-missions-ship-token-guide.jpg",
       "game": "mabinogi-mobile",
       "recorded_at": "2027-01-01T01:19:38Z"
+    },
+    {
+      "sha256": "3e0b8106ba94e2f5dcba0a53566c17b012f804bda667eee31f78e6ed757dcd91",
+      "source": "scripts/cover-backdrops/lostark/loa-2026-rasamoa-official.jpg",
+      "cover": "/images/covers/2027-01-01-ilios-island-new-year-lucky-pouch-guide.jpg",
+      "game": "lostark",
+      "recorded_at": "2027-01-01T02:01:45Z"
     }
   ]
 }
