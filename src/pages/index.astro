@@ -48,6 +48,7 @@ const INITIAL_VISIBLE = 9;
           <a href="/mabinogi-mobile/" class="pill-btn primary">마비노기 모바일</a>
           <a href="/lostark/" class="pill-btn">로스트아크</a>
           <a href="/about/" class="pill-btn desktop-only-inline">기록관 소개</a>
+          <a href="/apps/" class="pill-btn mobile-only hero-apps">라리마 앱 모음</a>
         </div>
       </div>
     </div>
@@ -83,15 +84,6 @@ const INITIAL_VISIBLE = 9;
       ))}
     </div>
   </section>
-
-  <a href="/apps/" class="home-apps mobile-only">
-    <img src="/icons/icon-192.png" alt="" width="44" height="44" class="home-apps-icon" />
-    <span class="home-apps-body">
-      <strong>라리마 아카이브의 앱</strong>
-      <span>홈 화면에 설치하는 방법과 직접 만든 앱</span>
-    </span>
-    <span aria-hidden="true">→</span>
-  </a>
 
   <AdSlot slotKey="top" />
 
@@ -198,32 +190,8 @@ const INITIAL_VISIBLE = 9;
 </BaseLayout>
 
 <style>
-  /* display는 전역 .mobile-only가 정합니다 (PC에서는 숨김) */
-  .home-apps {
-    align-items: center;
-    gap: 12px;
-    margin-bottom: 28px;
-    padding: 14px 16px;
-    border: 1px solid var(--border);
-    border-radius: var(--radius-md);
-    background: var(--bg-elevated);
-    box-shadow: var(--shadow-sm);
-    color: var(--text);
-  }
-
-  .home-apps-icon {
-    flex: none;
-    border-radius: 11px;
-  }
-
-  .home-apps-body {
-    display: grid;
-    flex: 1;
-    min-width: 0;
-  }
-
-  .home-apps-body span {
-    font-size: 0.84rem;
-    color: var(--text-muted);
+  /* 폰에서만 보이는 버튼 (표시 여부는 전역 .mobile-only가 정함). 두 칸 버튼 아래 한 줄을 모두 씁니다 */
+  .hero-apps {
+    grid-column: 1 / -1;
   }
 </style>
