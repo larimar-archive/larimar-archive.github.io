@@ -34,7 +34,7 @@ export const SITE = {
   englishTitle: 'Larimar Archive',
   description:
     '루리카와 루카 기록관이 정리하는 마비노기 모바일 · 로스트아크 공식 패치노트 요약, 이벤트 체크리스트, 실전 공략 아카이브.',
-  url: 'https://larimar-archive.github.io',
+  url: 'https://larimararchive.com',
   lang: 'ko',
   locale: 'ko_KR',
   ogImage: '/images/og-larimar-wide.jpg',

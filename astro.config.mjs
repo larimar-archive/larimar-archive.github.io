@@ -73,7 +73,7 @@ function buildLastmodMap() {
 const { lastmodByPath, fallbackIso } = buildLastmodMap();
 
 export default defineConfig({
-  site: 'https://larimar-archive.github.io',
+  site: 'https://larimararchive.com',
   integrations: [
     mdx(),
     sitemap({

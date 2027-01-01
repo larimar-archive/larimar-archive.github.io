@@ -1,7 +1,7 @@
 # 라리마 아카이브 (Larimar Archive)
 
 전담 기록관 **루리카와 루카(Rurikawa Luka · 瑠璃川ルカ)**가 정리하는 **마비노기 모바일 · 로스트아크** 게임 정보 아카이브 블로그입니다.  
-Astro 정적 사이트 기반으로 구축되었으며, GitHub Pages(`https://larimar-archive.github.io`)로 자동 배포됩니다.
+Astro 정적 사이트 기반으로 구축되었으며, GitHub Pages(`https://larimararchive.com`)로 자동 배포됩니다.
 
 ## 주요 기능
 - **게임 · 카테고리별 전용 아카이브:** `/mabinogi-mobile/`, `/lostark/` 및 6대 구분(`공략·가이드` · `육성·효율` · `패치요약` · `이벤트·쿠폰` · `마감알림` · `체크리스트`) 지원
@@ -23,7 +23,8 @@ npm run new-post -- mabinogi-mobile patch-note-slug "글 제목"
 npm run new-post -- lostark winter-event-slug "글 제목"
 ```
 
-## 추후 개인 도메인 연결 방법
-1. `astro.config.mjs`와 `src/config/site.ts`, `public/robots.txt`의 `https://larimar-archive.github.io`를 새 도메인으로 변경합니다.
-2. `public/CNAME` 파일에 새 도메인(예: `larimar-archive.com`)을 한 줄로 적어 푸시합니다.
-3. 도메인 등록기관 DNS 설정 후 GitHub Repository → Settings → Pages에서 Custom domain을 저장합니다.
+## 개인 도메인
+- 주소: `https://larimararchive.com` (도메인과 DNS는 Cloudflare에서 관리)
+- DNS: `@`와 `www` 모두 `larimar-archive.github.io`를 가리키는 CNAME이며, 프록시는 끈 상태(DNS only)로 둡니다.
+- GitHub: Repository → Settings → Pages의 Custom domain에 등록되어 있습니다. Actions로 배포하므로 `public/CNAME` 파일은 필요 없습니다.
+- 주소를 바꿀 때 고칠 파일: `astro.config.mjs`, `src/config/site.ts`, `public/robots.txt`, `src/pages/posts/[...slug].astro`, `.github/workflows/deploy.yml`

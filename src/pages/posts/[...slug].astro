@@ -54,7 +54,7 @@ const breadcrumbs = [
   { name: category.label, href: categoryUrl },
   { name: post.data.title, href: `/posts/${post.id}/` },
 ];
-const canonicalShareUrl = `https://larimar-archive.github.io/posts/${post.id}/`;
+const canonicalShareUrl = `https://larimararchive.com/posts/${post.id}/`;
 const shareTextSummary = post.data.larimarNote ?? post.data.description;
 const xShareHref = `https://x.com/intent/tweet?text=${encodeURIComponent(
   `${post.data.title} | 라리마 아카이브`
