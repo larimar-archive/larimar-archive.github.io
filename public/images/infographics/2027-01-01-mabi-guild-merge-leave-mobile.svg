@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 760" width="420" height="760" role="img" aria-label="마비노기 모바일 길드 통합 유지 초기화 및 탈퇴 규칙 모바일">
+  <defs>
+    <linearGradient id="bgG2M" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1323"/>
+      <stop offset="100%" stop-color="#142138"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="420" height="760" rx="16" fill="url(#bgG2M)"/>
+  <rect x="10" y="10" width="400" height="740" rx="12" fill="none" stroke="#274066" stroke-width="1.5"/>
+
+  <text x="24" y="40" fill="#34d399" font-size="13" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">GUILD MERGE &amp; LEAVE RULES</text>
+  <text x="24" y="70" fill="#ffffff" font-size="20" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">길드 통합·탈퇴 유지 규칙</text>
+
+  <!-- Card 1: Keep vs Reset -->
+  <rect x="24" y="92" width="372" height="312" rx="12" fill="#0d2236" stroke="#34d399" stroke-width="2"/>
+  <rect x="40" y="108" width="224" height="28" rx="14" fill="#0d3d33"/>
+  <text x="152" y="127" text-anchor="middle" fill="#6ee7b7" font-size="14" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">길드 통합 시 유지 vs 초기화</text>
+
+  <rect x="40" y="148" width="340" height="106" rx="10" fill="#0a2926" stroke="#1f6356"/>
+  <text x="54" y="174" fill="#6ee7b7" font-size="15" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">✓ 유지되는 정보</text>
+  <text x="54" y="200" fill="#f1f5f9" font-size="14" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">• 보유 길드 토큰 · 미션 진행 상태</text>
+  <text x="54" y="226" fill="#f1f5f9" font-size="14" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">• 길드 상점 구매 내역</text>
+
+  <rect x="40" y="266" width="340" height="102" rx="10" fill="#26131c" stroke="#7d2b3f"/>
+  <text x="54" y="292" fill="#fca5a5" font-size="15" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">✕ 초기화(상대 기준) 정보</text>
+  <text x="54" y="318" fill="#f1f5f9" font-size="14" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">• 길드 함선 · 납품 기록 · 공헌도</text>
+  <text x="54" y="344" fill="#fde68a" font-size="13.5" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">※ 통합 후 되돌리기 불가 · 24h 제한 면제</text>
+
+  <!-- Card 2: Leave & Delegation -->
+  <rect x="24" y="420" width="372" height="318" rx="12" fill="#181c36" stroke="#60a5fa" stroke-width="2"/>
+  <rect x="40" y="436" width="224" height="28" rx="14" fill="#14325c"/>
+  <text x="152" y="455" text-anchor="middle" fill="#93c5fd" font-size="14" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">탈퇴 패널티 &amp; 마스터 위임</text>
+
+  <text x="40" y="492" fill="#93c5fd" font-size="15.5" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">1. 탈퇴·해산 후 24시간 가입 제한</text>
+  <text x="40" y="516" fill="#e2e8f0" font-size="14" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">마스터는 위임 후 탈퇴 / 1인 해산 가능</text>
+
+  <text x="40" y="556" fill="#fde68a" font-size="15.5" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">2. 통합 신청은 최대 2일 유지</text>
+  <text x="40" y="580" fill="#e2e8f0" font-size="14" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">발신 최대 10개 · 수신 최대 20개</text>
+
+  <rect x="40" y="602" width="340" height="116" rx="10" fill="#10152b" stroke="#364c78"/>
+  <text x="54" y="628" fill="#c4b5fd" font-size="14.5" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">3. 마스터 30일 미접속 위임</text>
+  <text x="54" y="656" fill="#e2e8f0" font-size="14" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">① 최근 접속 길드 부마스터</text>
+  <text x="54" y="684" fill="#cbd5e1" font-size="14" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">② 부재/30일 미접속 → 일반 길드원</text>
+</svg>

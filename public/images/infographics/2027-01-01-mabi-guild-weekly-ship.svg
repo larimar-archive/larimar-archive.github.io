@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" role="img" aria-label="마비노기 모바일 시즌 3 길드 주간 루틴과 길드 함선 건조 핵심 요약">
+  <defs>
+    <linearGradient id="bgG1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#091628"/>
+      <stop offset="100%" stop-color="#11243f"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="520" rx="18" fill="url(#bgG1)"/>
+  <rect x="14" y="14" width="932" height="492" rx="14" fill="none" stroke="#23446e" stroke-width="1.5"/>
+
+  <text x="44" y="52" fill="#38bdf8" font-size="14" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">LARIMAR ARCHIVE · MABINOGI MOBILE SEASON 3 GUILD</text>
+  <text x="44" y="86" fill="#ffffff" font-size="24" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">시즌 3 길드 주간 루틴 · 협력 미션 · 함선 건조 요약</text>
+
+  <!-- Card 1: Daily & Weekly Missions -->
+  <rect x="44" y="116" width="276" height="304" rx="14" fill="#0d233d" stroke="#38bdf8" stroke-width="2"/>
+  <rect x="64" y="136" width="154" height="28" rx="14" fill="#0c3659"/>
+  <text x="141" y="155" text-anchor="middle" fill="#7dd3fc" font-size="13.5" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">1. 주간 길드 미션</text>
+  <text x="64" y="194" fill="#ffffff" font-size="18.5" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">매주 월 06:00 초기화</text>
+  <text x="64" y="226" fill="#e2e8f0" font-size="13.5" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">• 매일 출석: 길드 경험치 + 토큰</text>
+  <text x="64" y="254" fill="#e2e8f0" font-size="13.5" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">• 주간 6개 완료 → 반복 도우미 개방</text>
+  <text x="64" y="282" fill="#e2e8f0" font-size="13.5" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">• 길드원 누적 달성 시 전원 지원품</text>
+  <text x="64" y="310" fill="#34d399" font-size="13.5" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">✓ 서버 단위 공유 (부캐 통합 소속)</text>
+  <rect x="64" y="336" width="236" height="64" rx="10" fill="#091a2e" stroke="#1e4976"/>
+  <text x="80" y="361" fill="#fde68a" font-size="12.5" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">주말 협력 미션 시간</text>
+  <text x="80" y="383" fill="#e2e8f0" font-size="12.5" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">토요일 06:00 ~ 월요일 06:00 전</text>
+
+  <!-- Card 2: Guild Ship -->
+  <rect x="342" y="116" width="276" height="304" rx="14" fill="#12233c" stroke="#fbbf24" stroke-width="2"/>
+  <rect x="362" y="136" width="154" height="28" rx="14" fill="#42300b"/>
+  <text x="439" y="155" text-anchor="middle" fill="#fde68a" font-size="13.5" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">2. 길드 함선 건조</text>
+  <text x="362" y="194" fill="#ffffff" font-size="18.5" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">길드 Lv 2+ · 3단계 확장</text>
+  <text x="362" y="226" fill="#e2e8f0" font-size="13.5" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">• 납품: 콜헨 조선소 고양이 선원</text>
+  <text x="362" y="254" fill="#e2e8f0" font-size="13.5" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">• 탑승: 선착장 고양이 선장 NPC</text>
+  <text x="362" y="282" fill="#e2e8f0" font-size="13.5" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">• 선상 캠프파이어·낚시·상점 이용</text>
+  <text x="362" y="310" fill="#fbbf24" font-size="13.5" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">★ 파티장 함선으로 레이드 출항!</text>
+  <rect x="362" y="336" width="236" height="64" rx="10" fill="#2b200a" stroke="#785312"/>
+  <text x="378" y="361" fill="#fde68a" font-size="12.5" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">개인 납품 토큰 총량 상한</text>
+  <text x="378" y="383" fill="#fef3c7" font-size="12.5" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">서버당 최대 30,000개 획득 제한</text>
+
+  <!-- Card 3: Season 3 Notice -->
+  <rect x="640" y="116" width="276" height="304" rx="14" fill="#1b1c3a" stroke="#a78bfa" stroke-width="2"/>
+  <rect x="660" y="136" width="166" height="28" rx="14" fill="#2d1f54"/>
+  <text x="743" y="155" text-anchor="middle" fill="#c4b5fd" font-size="13.5" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">3. 시즌 3 변경 &amp; 팁</text>
+  <text x="660" y="194" fill="#ffffff" font-size="18.5" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">1월 14일 재개 일정</text>
+  <text x="660" y="226" fill="#fca5a5" font-size="13.5" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">• '길드의 선봉장' 미션 일시 중단</text>
+  <text x="660" y="254" fill="#e2e8f0" font-size="13.5" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">• 사유: 나이트메어 드릴 휴식기</text>
+  <text x="660" y="282" fill="#e2e8f0" font-size="13.5" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">• 2027.01.14(목) 점검 후 재개</text>
+  <text x="660" y="310" fill="#c4b5fd" font-size="13.5" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">✓ 길드 개방: 던바튼 에반 퀘스트</text>
+  <rect x="660" y="336" width="236" height="64" rx="10" fill="#13142e" stroke="#4c3880"/>
+  <text x="676" y="361" fill="#ddd6fe" font-size="12.5" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">길드 공지 푸시 알림</text>
+  <text x="676" y="383" fill="#ede9fe" font-size="12.5" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">마스터·부마스터 12시간마다 발송</text>
+
+  <!-- Footer -->
+  <rect x="44" y="440" width="872" height="46" rx="10" fill="#0d213b" stroke="#284c7d"/>
+  <text x="480" y="468" text-anchor="middle" fill="#e0f2fe" font-size="14" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">핵심 포인트: 이미 모은 길드 토큰은 길드를 탈퇴하거나 재가입해도 사라지지 않고 그대로 유지됩니다</text>
+</svg>
