@@ -21,10 +21,10 @@
     <text x="210" y="276" text-anchor="middle" fill="#7dd3fc" font-size="18" font-weight="800">↓</text>
 
     <rect x="24" y="284" width="372" height="152" rx="14" fill="#0e2948" stroke="#22d3ee" stroke-width="1.5" />
-    <text x="40" y="312" fill="#22d3ee" font-size="13" font-weight="800">STEP 2 · 주간 누적 개편 (몰아서 OK)</text>
+    <text x="40" y="312" fill="#22d3ee" font-size="13" font-weight="800">STEP 2 · 주간 숙제 (월요일 06시 초기화)</text>
     <text x="40" y="340" fill="#ffffff" font-size="19" font-weight="800">검은 구멍 · 소환의 결계 · 의뢰</text>
-    <text x="40" y="368" fill="#d8eeff" font-size="15">• 검은 구멍: 주간 총 11회 (일일 최대 8회)</text>
-    <text x="40" y="392" fill="#d8eeff" font-size="15">• 불길한 소환의 결계: 주간 총 7회</text>
+    <text x="40" y="368" fill="#d8eeff" font-size="15">• 검은 구멍: 매일 1회 + 초과 탐험 주 7회</text>
+    <text x="40" y="392" fill="#d8eeff" font-size="15">• 불길한 소환의 결계: 전리품 주 7회</text>
     <text x="40" y="416" fill="#d8eeff" font-size="15">• 주간 모험가 정기 의뢰(보상↑) &amp; 물물교환</text>
 
     <text x="210" y="458" text-anchor="middle" fill="#7dd3fc" font-size="18" font-weight="800">↓</text>
