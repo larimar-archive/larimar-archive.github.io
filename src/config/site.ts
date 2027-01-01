@@ -65,7 +65,11 @@ export const SITE = {
   // Google Search Console / Naver Search Advisor 소유권 확인 메타태그 값
   verification: {
     google: 'QHRI8L28tr6Vi89laJ4wPUyMX43WvHO0wpko7WyVZD0',
-    naver: '364c1626d7068bc73baf9f8cadc88da9e49728e9',
+    // 네이버는 사이트 주소마다 코드가 달라 새 주소와 옛 주소의 코드를 함께 둡니다
+    naver: [
+      '8288b971281ed9e7e6fb576b595c44f92c149525', // larimararchive.com
+      '364c1626d7068bc73baf9f8cadc88da9e49728e9', // larimar-archive.github.io
+    ],
   },
   social: {
     github: 'https://github.com/larimar-archive',

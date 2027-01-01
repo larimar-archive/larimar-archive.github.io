@@ -109,9 +109,9 @@ const breadcrumbJsonLd =
     {SITE.verification.google && (
       <meta name="google-site-verification" content={SITE.verification.google} />
     )}
-    {SITE.verification.naver && (
-      <meta name="naver-site-verification" content={SITE.verification.naver} />
-    )}
+    {SITE.verification.naver.map((code) => (
+      <meta name="naver-site-verification" content={code} />
+    ))}
 
     <!-- Open Graph -->
     <meta property="og:type" content={ogType} />
