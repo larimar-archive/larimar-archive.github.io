@@ -226,18 +226,18 @@
       "recorded_at": "2027-01-02T07:13:33Z"
     },
     {
-      "sha256": "62daf23b71c7b2031e1f84c5051b65c92e0830966572c0018f49448b5b49c030",
-      "source": "scripts/cover-backdrops/lostark/loa-elgacia-sky-city.jpg",
-      "cover": "/images/covers/2027-01-02-part2-companion-first-pick-eadalin-rahart-guide.jpg",
-      "game": "lostark",
-      "recorded_at": "2027-01-02T07:45:46Z"
-    },
-    {
       "sha256": "db8fec00e63687a5863dc0bd3230ff41c3ac194ef32d4cd70ef54908921ccdeb",
       "source": "scripts/cover-backdrops/lostark/loa-2026-world-boss-eon-battle.jpg",
       "cover": "/images/covers/2027-01-02-part2-world-boss-eon-schedule-entry-guide.jpg",
       "game": "lostark",
       "recorded_at": "2027-01-02T12:31:59Z"
+    },
+    {
+      "sha256": "359054d4788939b07c8116da9d0ef8a3abd5b3bb9c8720ba11a6ff8177ac6b29",
+      "source": "scripts/cover-backdrops/lostark/loa-2026-eadalin-vs-rahart.jpg",
+      "cover": "/images/covers/2027-01-02-part2-companion-first-pick-eadalin-rahart-guide.jpg",
+      "game": "lostark",
+      "recorded_at": "2027-01-02T12:36:40Z"
     }
   ]
 }

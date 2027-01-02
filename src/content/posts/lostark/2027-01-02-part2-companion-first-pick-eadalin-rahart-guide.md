@@ -7,7 +7,7 @@ archivist: ruri
 postType: "육성·효율"
 tags: ["로스트아크", "동료", "전설동료", "에아달린", "라하르트", "모험가의뢰"]
 heroImage: "/images/covers/2027-01-02-part2-companion-first-pick-eadalin-rahart-guide.jpg"
-heroAlt: "로스트아크 2부 동료 추천 순서와 획득 방법 가이드 전용 커버 이미지"
+heroAlt: "로스트아크 첫 전설 동료 에아달린과 라하르트를 비교하는 대결 구도 커버 이미지"
 larimarNote: "전설 동료 선택 상자는 본인이 딜러라면 에아달린, 서포터라면 라하르트를 먼저 고르는 편이 좋습니다. 평판은 원정대 전체에서 하루 5회만 오르니 다음 동료 한 명에게 모으는 것을 권합니다."
 officialSourceName: "로스트아크 공식 게임 가이드 — 동료"
 officialSourceUrl: "https://lostark.game.onstove.com/GameGuide/Pages/%EB%8F%99%EB%A3%8C"
