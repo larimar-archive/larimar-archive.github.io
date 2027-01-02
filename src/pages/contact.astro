@@ -1,0 +1,110 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../config/site';
+---
+
+<BaseLayout
+  title="문의"
+  description="라리마 아카이브에 글 오류 제보, 게시물 정정·삭제 요청, 개인정보 관련 문의를 보내는 방법을 안내합니다."
+>
+  <article class="article-card" style="max-width: 820px; margin: 0 auto;">
+    <header class="article-header">
+      <h1 class="article-title">문의</h1>
+      <p class="article-lead">잘못된 내용을 발견하셨거나 요청하실 일이 있으면 메일로 알려 주세요.</p>
+    </header>
+
+    <div class="contact-box">
+      <span class="contact-label">이메일</span>
+      <a class="contact-email" href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a>
+      <div class="contact-actions">
+        <a class="load-more-btn is-main" href={`mailto:${SITE.contactEmail}`}>메일 쓰기</a>
+        <button class="load-more-btn" type="button" id="copy-email" data-email={SITE.contactEmail}>주소 복사</button>
+      </div>
+      <span class="contact-status" id="copy-status" role="status"></span>
+    </div>
+
+    <div class="prose">
+      <h2>이런 내용을 보내 주세요</h2>
+      <ul>
+        <li><strong>글 오류 제보:</strong> 날짜, 수치, 쿠폰처럼 사실과 다른 내용</li>
+        <li><strong>정정·삭제 요청:</strong> 저작권이나 권리 문제로 고치거나 내려야 하는 글과 이미지</li>
+        <li><strong>개인정보 문의:</strong> <a href="/privacy/">개인정보처리방침</a>에 관한 질문</li>
+        <li><strong>사이트·앱 문제:</strong> 화면이 깨지거나 기능이 작동하지 않는 경우</li>
+      </ul>
+
+      <h2>함께 적어 주시면 좋아요</h2>
+      <p>
+        해당 글의 주소와 어느 부분이 문제인지 적어 주시면 더 빨리 확인할 수 있어요. 화면 문제라면
+        사용하신 기기와 브라우저도 알려 주세요.
+      </p>
+
+      <h2>게임 계정이나 결제 문의</h2>
+      <p>
+        라리마 아카이브는 개인이 운영하는 정보 사이트라 게임 계정, 결제, 제재 문의는 도와드릴 수 없어요.
+        각 게임의 공식 고객센터를 이용해 주세요.
+      </p>
+    </div>
+  </article>
+</BaseLayout>
+
+<script>
+  const button = document.querySelector<HTMLButtonElement>('#copy-email');
+  const status = document.querySelector<HTMLElement>('#copy-status');
+  button?.addEventListener('click', async () => {
+    let message = '이메일 주소를 복사했어요.';
+    try {
+      await navigator.clipboard.writeText(button.dataset.email ?? '');
+    } catch {
+      message = '복사하지 못했어요. 주소를 길게 눌러 복사해 주세요.';
+    }
+    if (status) status.textContent = message;
+  });
+</script>
+
+<style>
+  .contact-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 28px;
+    padding: 24px 16px;
+    text-align: center;
+    background: var(--bg-subtle);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+  }
+
+  .contact-label,
+  .contact-status {
+    color: var(--text-muted);
+    font-size: 0.88rem;
+  }
+
+  .contact-box,
+  .article-lead,
+  .prose {
+    word-break: keep-all;
+  }
+
+  .contact-email {
+    color: var(--brand-ink);
+    font-size: clamp(1.1rem, 5vw, 1.45rem);
+    font-weight: 800;
+    overflow-wrap: anywhere;
+  }
+
+  .contact-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 8px;
+  }
+
+  .contact-actions .is-main {
+    background: var(--brand-ink);
+    border-color: var(--brand-ink);
+    color: var(--bg-elevated);
+  }
+</style>

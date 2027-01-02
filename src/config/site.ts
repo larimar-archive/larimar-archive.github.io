@@ -50,6 +50,7 @@ export const SITE = {
   description:
     '루카와 루리 기록관이 정리하는 마비노기 모바일 · 로스트아크 공식 패치노트 요약, 이벤트 체크리스트, 실전 공략 아카이브.',
   url: 'https://larimararchive.com',
+  contactEmail: 'larimararchive@gmail.com',
   lang: 'ko',
   locale: 'ko_KR',
   ogImage: '/images/og-larimar-wide.jpg',
