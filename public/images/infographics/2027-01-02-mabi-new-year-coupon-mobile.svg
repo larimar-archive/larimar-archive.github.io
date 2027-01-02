@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 800" width="420" height="800" role="img" aria-label="마비노기 모바일 2027 새해 쿠폰 번호와 보상 모바일">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#091529"/><stop offset="100%" stop-color="#112240"/></linearGradient></defs>
+<rect width="420" height="800" rx="18" fill="url(#bg)"/>
+<rect x="10" y="10" width="400" height="780" rx="13" fill="none" stroke="#24426b" stroke-width="1.5"/>
+<text x="24" y="42" text-anchor="start" fill="#38bdf8" font-size="14" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">LARIMAR ARCHIVE · MABINOGI</text>
+<text x="24" y="74" text-anchor="start" fill="#ffffff" font-size="22" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">2027 새해 쿠폰 보상 8종</text>
+<rect x="24" y="94" width="372" height="104" rx="12" fill="#2b200a" stroke="#fbbf24" stroke-width="2"/>
+<text x="210" y="142" text-anchor="middle" fill="#fbbf24" font-size="28" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">20HAPPYNEWYEAR27</text>
+<text x="210" y="176" text-anchor="middle" fill="#fef3c7" font-size="17" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">1월 14일(목) 오전 5시 59분까지</text>
+<rect x="24" y="214" width="372" height="50" rx="10" fill="#0e2442" stroke="#fbbf24" stroke-width="2"/>
+<text x="42" y="246" text-anchor="start" fill="#e2e8f0" font-size="17" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">골드</text>
+<text x="378" y="247" text-anchor="end" fill="#fbbf24" font-size="19" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">1,000,000</text>
+<rect x="24" y="274" width="372" height="50" rx="10" fill="#0e2442" stroke="#38bdf8" stroke-width="2"/>
+<text x="42" y="306" text-anchor="start" fill="#e2e8f0" font-size="17" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">룬의 파편</text>
+<text x="378" y="307" text-anchor="end" fill="#38bdf8" font-size="19" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">1,000개</text>
+<rect x="24" y="334" width="372" height="50" rx="10" fill="#0e2442" stroke="#f9a8d4" stroke-width="2"/>
+<text x="42" y="366" text-anchor="start" fill="#e2e8f0" font-size="17" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">환생석</text>
+<text x="378" y="367" text-anchor="end" fill="#f9a8d4" font-size="19" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">1개</text>
+<rect x="24" y="394" width="372" height="50" rx="10" fill="#0e2442" stroke="#a78bfa" stroke-width="2"/>
+<text x="42" y="426" text-anchor="start" fill="#e2e8f0" font-size="17" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">보석 스킬 세공기</text>
+<text x="378" y="427" text-anchor="end" fill="#a78bfa" font-size="19" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">10개</text>
+<rect x="24" y="454" width="372" height="50" rx="10" fill="#0e2442" stroke="#34d399" stroke-width="2"/>
+<text x="42" y="486" text-anchor="start" fill="#e2e8f0" font-size="17" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">강화 재연소 촉매</text>
+<text x="378" y="487" text-anchor="end" fill="#34d399" font-size="19" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">5개</text>
+<rect x="24" y="514" width="372" height="50" rx="10" fill="#0e2442" stroke="#a78bfa" stroke-width="2"/>
+<text x="42" y="546" text-anchor="start" fill="#e2e8f0" font-size="17" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">에픽 연금술 재연소 촉매</text>
+<text x="378" y="547" text-anchor="end" fill="#a78bfa" font-size="19" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">1개</text>
+<rect x="24" y="574" width="372" height="50" rx="10" fill="#0e2442" stroke="#38bdf8" stroke-width="2"/>
+<text x="42" y="606" text-anchor="start" fill="#e2e8f0" font-size="17" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">엘리트 연금술 재연소 촉매</text>
+<text x="378" y="607" text-anchor="end" fill="#38bdf8" font-size="19" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">3개</text>
+<rect x="24" y="634" width="372" height="50" rx="10" fill="#0e2442" stroke="#34d399" stroke-width="2"/>
+<text x="42" y="666" text-anchor="start" fill="#e2e8f0" font-size="17" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">레어 연금술 재연소 촉매</text>
+<text x="378" y="667" text-anchor="end" fill="#34d399" font-size="19" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">10개</text>
+<text x="210" y="724" text-anchor="middle" fill="#d1fae5" font-size="17" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">선물은 캐릭터 우편함으로 도착해요</text>
+<text x="210" y="754" text-anchor="middle" fill="#d1fae5" font-size="16" font-weight="500" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">쿠폰 사용 후 30일이 지나면 우편 삭제</text>
+</svg>

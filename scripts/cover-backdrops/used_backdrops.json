@@ -210,6 +210,13 @@
       "cover": "/images/covers/2027-01-01-part2-paradise-heaven-proof-hell-abyss-guide.jpg",
       "game": "lostark",
       "recorded_at": "2027-01-01T11:24:48Z"
+    },
+    {
+      "sha256": "802b52ded545ef8e3bd83dc3903738df9e8bd8f44409be8577886d2f887718d3",
+      "source": "scripts/cover-backdrops/mabinogi-mobile/mabi-2026-new-morning-together.jpg",
+      "cover": "/images/covers/2027-01-02-mabi-new-year-coupon-rewards-guide.jpg",
+      "game": "mabinogi-mobile",
+      "recorded_at": "2027-01-02T02:11:01Z"
     }
   ]
 }

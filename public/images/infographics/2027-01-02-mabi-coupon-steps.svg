@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 370" width="960" height="370" role="img" aria-label="마비노기 모바일 쿠폰 등록 4단계 순서와 주의점">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#091529"/><stop offset="100%" stop-color="#112240"/></linearGradient></defs>
+<rect width="960" height="370" rx="18" fill="url(#bg)"/>
+<rect x="10" y="10" width="940" height="350" rx="13" fill="none" stroke="#24426b" stroke-width="1.5"/>
+<text x="36" y="50" text-anchor="start" fill="#38bdf8" font-size="14" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">LARIMAR ARCHIVE · COUPON STEPS</text>
+<text x="36" y="86" text-anchor="start" fill="#ffffff" font-size="25" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">쿠폰 등록 4단계, 3번이 가장 중요해요</text>
+<rect x="30" y="112" width="213" height="160" rx="12" fill="#0e2442" stroke="#38bdf8" stroke-width="2"/>
+<text x="48" y="150" text-anchor="start" fill="#38bdf8" font-size="15" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">STEP 1</text>
+<text x="48" y="182" text-anchor="start" fill="#ffffff" font-size="19" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">회원코드 확인</text>
+<text x="48" y="216" text-anchor="start" fill="#e2e8f0" font-size="15" font-weight="500" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">메뉴(≡) → 환경설정</text>
+<text x="48" y="244" text-anchor="start" fill="#e2e8f0" font-size="15" font-weight="500" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">→ 계정 → 이용자 정보</text>
+<polygon points="245,184 257,192 245,200" fill="#38bdf8"/>
+<rect x="259" y="112" width="213" height="160" rx="12" fill="#0e2442" stroke="#fbbf24" stroke-width="2"/>
+<text x="277" y="150" text-anchor="start" fill="#fbbf24" font-size="15" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">STEP 2</text>
+<text x="277" y="182" text-anchor="start" fill="#ffffff" font-size="19" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">쿠폰 페이지 입력</text>
+<text x="277" y="216" text-anchor="start" fill="#e2e8f0" font-size="15" font-weight="500" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">회원코드와 쿠폰 번호를</text>
+<text x="277" y="244" text-anchor="start" fill="#e2e8f0" font-size="15" font-weight="500" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">차례로 입력해요</text>
+<polygon points="474,184 486,192 474,200" fill="#fbbf24"/>
+<rect x="488" y="112" width="213" height="160" rx="12" fill="#0e2442" stroke="#f87171" stroke-width="2"/>
+<text x="506" y="150" text-anchor="start" fill="#f87171" font-size="15" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">STEP 3</text>
+<text x="506" y="182" text-anchor="start" fill="#ffffff" font-size="19" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">서버·캐릭터 선택</text>
+<text x="506" y="216" text-anchor="start" fill="#e2e8f0" font-size="15" font-weight="500" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">잘못 고르면 복구 불가!</text>
+<text x="506" y="244" text-anchor="start" fill="#e2e8f0" font-size="15" font-weight="500" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">이름을 한 번 더 확인해요</text>
+<polygon points="703,184 715,192 703,200" fill="#f87171"/>
+<rect x="717" y="112" width="213" height="160" rx="12" fill="#0e2442" stroke="#34d399" stroke-width="2"/>
+<text x="735" y="150" text-anchor="start" fill="#34d399" font-size="15" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">STEP 4</text>
+<text x="735" y="182" text-anchor="start" fill="#ffffff" font-size="19" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">우편함에서 수령</text>
+<text x="735" y="216" text-anchor="start" fill="#e2e8f0" font-size="15" font-weight="500" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">선택한 캐릭터로 접속해</text>
+<text x="735" y="244" text-anchor="start" fill="#e2e8f0" font-size="15" font-weight="500" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">30일 안에 받아요</text>
+<rect x="30" y="290" width="900" height="48" rx="10" fill="#3a1218" stroke="#f87171" stroke-width="2"/>
+<text x="480" y="320" text-anchor="middle" fill="#fee2e2" font-size="16.5" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">회원코드·계정·서버·캐릭터를 잘못 선택해 받은 아이템은 복구할 수 없어요</text>
+</svg>
