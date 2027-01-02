@@ -25,8 +25,8 @@ export const ARAMODE = {
   platform: '안드로이드 8.0 이상',
   price: '무료, 앱 안 광고 없음',
   release: {
-    version: '1.0.37',
-    size: '약 11.7MB',
+    version: '1.0.41',
+    size: '약 12MB',
     downloadUrl: '',
   },
 } satisfies AppMeta;
