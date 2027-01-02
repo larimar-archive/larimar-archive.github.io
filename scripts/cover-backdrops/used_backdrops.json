@@ -224,6 +224,13 @@
       "cover": "/images/covers/2027-01-02-part2-ark-grid-core-gem-willpower-guide.jpg",
       "game": "lostark",
       "recorded_at": "2027-01-02T07:13:33Z"
+    },
+    {
+      "sha256": "62daf23b71c7b2031e1f84c5051b65c92e0830966572c0018f49448b5b49c030",
+      "source": "scripts/cover-backdrops/lostark/loa-elgacia-sky-city.jpg",
+      "cover": "/images/covers/2027-01-02-part2-companion-first-pick-eadalin-rahart-guide.jpg",
+      "game": "lostark",
+      "recorded_at": "2027-01-02T07:45:46Z"
     }
   ]
 }

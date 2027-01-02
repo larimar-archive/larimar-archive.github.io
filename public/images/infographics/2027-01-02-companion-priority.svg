@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="960" height="480" role="img" aria-label="로스트아크 동료 획득 추천 순서 딜러와 서포터 비교">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#091529"/><stop offset="100%" stop-color="#112240"/></linearGradient></defs>
+<rect width="960" height="480" rx="18" fill="url(#bg)"/>
+<rect x="10" y="10" width="940" height="460" rx="13" fill="none" stroke="#24426b" stroke-width="1.5"/>
+<text x="36" y="50" text-anchor="start" fill="#38bdf8" font-size="14" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">LARIMAR ARCHIVE · LOST ARK</text>
+<text x="36" y="86" text-anchor="start" fill="#ffffff" font-size="25" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">역할에 따라 첫 동료가 달라집니다</text>
+<rect x="30" y="108" width="444" height="308" rx="12" fill="#0b1c36" stroke="#38bdf8" stroke-width="2"/>
+<text x="252" y="142" text-anchor="middle" fill="#38bdf8" font-size="20" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">내 캐릭터가 딜러</text>
+<rect x="48" y="158" width="408" height="50" rx="10" fill="#0e2442" stroke="#fbbf24" stroke-width="2"/>
+<text x="66" y="191" text-anchor="start" fill="#fbbf24" font-size="16" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">1순위</text>
+<text x="126" y="191" text-anchor="start" fill="#ffffff" font-size="18" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">에아달린</text>
+<text x="440" y="190" text-anchor="end" fill="#cbd5e1" font-size="14.5" font-weight="500" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">전설 선택 상자</text>
+<rect x="48" y="218" width="408" height="50" rx="10" fill="#0e2442" stroke="#24426b" stroke-width="2"/>
+<text x="66" y="251" text-anchor="start" fill="#94a3b8" font-size="16" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">2순위</text>
+<text x="126" y="251" text-anchor="start" fill="#ffffff" font-size="18" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">라하르트</text>
+<text x="440" y="250" text-anchor="end" fill="#cbd5e1" font-size="14.5" font-weight="500" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">모험가 의뢰 평판</text>
+<rect x="48" y="278" width="408" height="50" rx="10" fill="#0e2442" stroke="#24426b" stroke-width="2"/>
+<text x="66" y="311" text-anchor="start" fill="#94a3b8" font-size="16" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">3순위</text>
+<text x="126" y="311" text-anchor="start" fill="#ffffff" font-size="18" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">니나브 또는 티엔</text>
+<text x="440" y="310" text-anchor="end" fill="#cbd5e1" font-size="14.5" font-weight="500" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">모험가 의뢰 평판</text>
+<text x="252" y="364" text-anchor="middle" fill="#94a3b8" font-size="15" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">추천 파티</text>
+<text x="252" y="394" text-anchor="middle" fill="#38bdf8" font-size="18" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">에아달린 · 라하르트 · 아델</text>
+<rect x="486" y="108" width="444" height="308" rx="12" fill="#0b1c36" stroke="#34d399" stroke-width="2"/>
+<text x="708" y="142" text-anchor="middle" fill="#34d399" font-size="20" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">내 캐릭터가 서포터</text>
+<rect x="504" y="158" width="408" height="50" rx="10" fill="#0e2442" stroke="#fbbf24" stroke-width="2"/>
+<text x="522" y="191" text-anchor="start" fill="#fbbf24" font-size="16" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">1순위</text>
+<text x="582" y="191" text-anchor="start" fill="#ffffff" font-size="18" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">라하르트</text>
+<text x="896" y="190" text-anchor="end" fill="#cbd5e1" font-size="14.5" font-weight="500" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">전설 선택 상자</text>
+<rect x="504" y="218" width="408" height="50" rx="10" fill="#0e2442" stroke="#24426b" stroke-width="2"/>
+<text x="522" y="251" text-anchor="start" fill="#94a3b8" font-size="16" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">2순위</text>
+<text x="582" y="251" text-anchor="start" fill="#ffffff" font-size="18" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">에아달린</text>
+<text x="896" y="250" text-anchor="end" fill="#cbd5e1" font-size="14.5" font-weight="500" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">부캐 딜러가 있다면 평판</text>
+<rect x="504" y="278" width="408" height="50" rx="10" fill="#0e2442" stroke="#24426b" stroke-width="2"/>
+<text x="522" y="311" text-anchor="start" fill="#94a3b8" font-size="16" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">3순위</text>
+<text x="582" y="311" text-anchor="start" fill="#ffffff" font-size="18" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">니나브 또는 티엔</text>
+<text x="896" y="310" text-anchor="end" fill="#cbd5e1" font-size="14.5" font-weight="500" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">모험가 의뢰 평판</text>
+<text x="708" y="364" text-anchor="middle" fill="#94a3b8" font-size="15" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">추천 파티</text>
+<text x="708" y="394" text-anchor="middle" fill="#34d399" font-size="18" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">라하르트 · 아델 · 아르노</text>
+<text x="480" y="450" text-anchor="middle" fill="#fef3c7" font-size="16" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">공개 공략에서 겹치는 의견을 정리한 순서이며, 출시 초반 평가입니다</text>
+</svg>
