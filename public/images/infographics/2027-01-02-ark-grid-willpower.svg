@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" width="960" height="500" role="img" aria-label="유물 코어 의지력 15가 젬 4개에 순서대로 공급되는 예시 비교">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#091529"/><stop offset="100%" stop-color="#112240"/></linearGradient></defs>
+<rect width="960" height="500" rx="18" fill="url(#bg)"/>
+<rect x="10" y="10" width="940" height="480" rx="13" fill="none" stroke="#24426b" stroke-width="1.5"/>
+<text x="36" y="50" text-anchor="start" fill="#38bdf8" font-size="14" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">LARIMAR ARCHIVE · LOST ARK</text>
+<text x="36" y="86" text-anchor="start" fill="#ffffff" font-size="25" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">의지력은 코어에서 가까운 젬부터 순서대로 공급됩니다</text>
+<rect x="30" y="108" width="900" height="172" rx="12" fill="#0b1c36" stroke="#34d399" stroke-width="2"/>
+<text x="50" y="140" text-anchor="start" fill="#34d399" font-size="17" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">공식 화면 예시</text>
+<rect x="50" y="156" width="120" height="104" rx="12" fill="#3a1218" stroke="#f87171" stroke-width="2"/>
+<text x="110" y="192" text-anchor="middle" fill="#fee2e2" font-size="16" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">유물 코어</text>
+<text x="110" y="226" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">의지력 15</text>
+<polygon points="176,201 186,208 176,215" fill="#34d399"/>
+<rect x="192" y="156" width="98" height="104" rx="12" fill="#0e2e2a" stroke="#34d399" stroke-width="2"/>
+<text x="241" y="182" text-anchor="middle" fill="#e2e8f0" font-size="14.5" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">1번 젬</text>
+<text x="241" y="212" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">필요 3</text>
+<text x="241" y="242" text-anchor="middle" fill="#a7f3d0" font-size="15" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">포인트 4</text>
+<polygon points="294,201 304,208 294,215" fill="#34d399"/>
+<rect x="310" y="156" width="98" height="104" rx="12" fill="#0e2e2a" stroke="#34d399" stroke-width="2"/>
+<text x="359" y="182" text-anchor="middle" fill="#e2e8f0" font-size="14.5" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">2번 젬</text>
+<text x="359" y="212" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">필요 3</text>
+<text x="359" y="242" text-anchor="middle" fill="#a7f3d0" font-size="15" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">포인트 4</text>
+<polygon points="412,201 422,208 412,215" fill="#34d399"/>
+<rect x="428" y="156" width="98" height="104" rx="12" fill="#0e2e2a" stroke="#34d399" stroke-width="2"/>
+<text x="477" y="182" text-anchor="middle" fill="#e2e8f0" font-size="14.5" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">3번 젬</text>
+<text x="477" y="212" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">필요 3</text>
+<text x="477" y="242" text-anchor="middle" fill="#a7f3d0" font-size="15" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">포인트 4</text>
+<polygon points="530,201 540,208 530,215" fill="#34d399"/>
+<rect x="546" y="156" width="98" height="104" rx="12" fill="#0e2e2a" stroke="#34d399" stroke-width="2"/>
+<text x="595" y="182" text-anchor="middle" fill="#e2e8f0" font-size="14.5" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">4번 젬</text>
+<text x="595" y="212" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">필요 6</text>
+<text x="595" y="242" text-anchor="middle" fill="#a7f3d0" font-size="15" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">포인트 5</text>
+<text x="790" y="200" text-anchor="middle" fill="#e2e8f0" font-size="16" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">의지력 15 모두 사용</text>
+<text x="790" y="232" text-anchor="middle" fill="#34d399" font-size="18" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">17포인트 달성</text>
+<rect x="30" y="294" width="900" height="172" rx="12" fill="#0b1c36" stroke="#f87171" stroke-width="2"/>
+<text x="50" y="326" text-anchor="start" fill="#f87171" font-size="17" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">1번 젬의 필요 의지력이 7인 경우</text>
+<rect x="50" y="342" width="120" height="104" rx="12" fill="#3a1218" stroke="#f87171" stroke-width="2"/>
+<text x="110" y="378" text-anchor="middle" fill="#fee2e2" font-size="16" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">유물 코어</text>
+<text x="110" y="412" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">의지력 15</text>
+<polygon points="176,387 186,394 176,401" fill="#34d399"/>
+<rect x="192" y="342" width="98" height="104" rx="12" fill="#0e2e2a" stroke="#34d399" stroke-width="2"/>
+<text x="241" y="368" text-anchor="middle" fill="#e2e8f0" font-size="14.5" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">1번 젬</text>
+<text x="241" y="398" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">필요 7</text>
+<text x="241" y="428" text-anchor="middle" fill="#a7f3d0" font-size="15" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">포인트 4</text>
+<polygon points="294,387 304,394 294,401" fill="#34d399"/>
+<rect x="310" y="342" width="98" height="104" rx="12" fill="#0e2e2a" stroke="#34d399" stroke-width="2"/>
+<text x="359" y="368" text-anchor="middle" fill="#e2e8f0" font-size="14.5" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">2번 젬</text>
+<text x="359" y="398" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">필요 3</text>
+<text x="359" y="428" text-anchor="middle" fill="#a7f3d0" font-size="15" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">포인트 4</text>
+<polygon points="412,387 422,394 412,401" fill="#34d399"/>
+<rect x="428" y="342" width="98" height="104" rx="12" fill="#0e2e2a" stroke="#34d399" stroke-width="2"/>
+<text x="477" y="368" text-anchor="middle" fill="#e2e8f0" font-size="14.5" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">3번 젬</text>
+<text x="477" y="398" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">필요 3</text>
+<text x="477" y="428" text-anchor="middle" fill="#a7f3d0" font-size="15" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">포인트 4</text>
+<polygon points="530,387 540,394 530,401" fill="#64748b"/>
+<rect x="546" y="342" width="98" height="104" rx="12" fill="#1a2333" stroke="#64748b" stroke-width="2"/>
+<text x="595" y="368" text-anchor="middle" fill="#94a3b8" font-size="14.5" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">4번 젬</text>
+<text x="595" y="398" text-anchor="middle" fill="#94a3b8" font-size="18" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">필요 6</text>
+<text x="595" y="428" text-anchor="middle" fill="#fca5a5" font-size="15" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">비활성</text>
+<text x="790" y="386" text-anchor="middle" fill="#e2e8f0" font-size="16" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">남은 의지력 2, 4번 비활성</text>
+<text x="790" y="418" text-anchor="middle" fill="#f87171" font-size="18" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">12포인트, 10 효과만 적용</text>
+</svg>

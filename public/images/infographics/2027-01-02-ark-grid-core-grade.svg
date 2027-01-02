@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" width="960" height="470" role="img" aria-label="로스트아크 아크 그리드 코어 등급별 공급 의지력과 코어 효과 활성화 포인트">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#091529"/><stop offset="100%" stop-color="#112240"/></linearGradient></defs>
+<rect width="960" height="470" rx="18" fill="url(#bg)"/>
+<rect x="10" y="10" width="940" height="450" rx="13" fill="none" stroke="#24426b" stroke-width="1.5"/>
+<text x="36" y="50" text-anchor="start" fill="#38bdf8" font-size="14" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">LARIMAR ARCHIVE · LOST ARK</text>
+<text x="36" y="86" text-anchor="start" fill="#ffffff" font-size="25" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">코어 등급이 정하는 의지력과 효과 구간</text>
+<text x="128" y="126" text-anchor="middle" fill="#94a3b8" font-size="15" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">코어 등급</text>
+<text x="274" y="126" text-anchor="middle" fill="#94a3b8" font-size="15" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">공급 의지력</text>
+<text x="636" y="126" text-anchor="middle" fill="#94a3b8" font-size="15" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">활성화할 수 있는 코어 포인트</text>
+<rect x="36" y="142" width="184" height="54" rx="12" fill="#0e2442" stroke="#a78bfa" stroke-width="2"/>
+<text x="128" y="177" text-anchor="middle" fill="#a78bfa" font-size="20" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">영웅</text>
+<rect x="232" y="142" width="84" height="54" rx="12" fill="#0e2442" stroke="#24426b" stroke-width="2"/>
+<text x="274" y="178" text-anchor="middle" fill="#ffffff" font-size="23" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">9</text>
+<rect x="348" y="142" width="85" height="54" rx="12" fill="#123524" stroke="#34d399" stroke-width="2"/>
+<text x="390.5" y="177" text-anchor="middle" fill="#d1fae5" font-size="19" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">10</text>
+<rect x="445" y="142" width="85" height="54" rx="12" fill="#0b1a30" stroke="#24426b" stroke-width="2"/>
+<text x="487.5" y="177" text-anchor="middle" fill="#64748b" font-size="19" font-weight="500" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">14</text>
+<rect x="542" y="142" width="85" height="54" rx="12" fill="#0b1a30" stroke="#24426b" stroke-width="2"/>
+<text x="584.5" y="177" text-anchor="middle" fill="#64748b" font-size="19" font-weight="500" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">17</text>
+<rect x="639" y="142" width="85" height="54" rx="12" fill="#0b1a30" stroke="#24426b" stroke-width="2"/>
+<text x="681.5" y="177" text-anchor="middle" fill="#64748b" font-size="19" font-weight="500" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">18</text>
+<rect x="736" y="142" width="85" height="54" rx="12" fill="#0b1a30" stroke="#24426b" stroke-width="2"/>
+<text x="778.5" y="177" text-anchor="middle" fill="#64748b" font-size="19" font-weight="500" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">19</text>
+<rect x="833" y="142" width="85" height="54" rx="12" fill="#0b1a30" stroke="#24426b" stroke-width="2"/>
+<text x="875.5" y="177" text-anchor="middle" fill="#64748b" font-size="19" font-weight="500" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">20</text>
+<rect x="36" y="208" width="184" height="54" rx="12" fill="#0e2442" stroke="#fb923c" stroke-width="2"/>
+<text x="128" y="243" text-anchor="middle" fill="#fb923c" font-size="20" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">전설</text>
+<rect x="232" y="208" width="84" height="54" rx="12" fill="#0e2442" stroke="#24426b" stroke-width="2"/>
+<text x="274" y="244" text-anchor="middle" fill="#ffffff" font-size="23" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">12</text>
+<rect x="348" y="208" width="85" height="54" rx="12" fill="#123524" stroke="#34d399" stroke-width="2"/>
+<text x="390.5" y="243" text-anchor="middle" fill="#d1fae5" font-size="19" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">10</text>
+<rect x="445" y="208" width="85" height="54" rx="12" fill="#123524" stroke="#34d399" stroke-width="2"/>
+<text x="487.5" y="243" text-anchor="middle" fill="#d1fae5" font-size="19" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">14</text>
+<rect x="542" y="208" width="85" height="54" rx="12" fill="#0b1a30" stroke="#24426b" stroke-width="2"/>
+<text x="584.5" y="243" text-anchor="middle" fill="#64748b" font-size="19" font-weight="500" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">17</text>
+<rect x="639" y="208" width="85" height="54" rx="12" fill="#0b1a30" stroke="#24426b" stroke-width="2"/>
+<text x="681.5" y="243" text-anchor="middle" fill="#64748b" font-size="19" font-weight="500" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">18</text>
+<rect x="736" y="208" width="85" height="54" rx="12" fill="#0b1a30" stroke="#24426b" stroke-width="2"/>
+<text x="778.5" y="243" text-anchor="middle" fill="#64748b" font-size="19" font-weight="500" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">19</text>
+<rect x="833" y="208" width="85" height="54" rx="12" fill="#0b1a30" stroke="#24426b" stroke-width="2"/>
+<text x="875.5" y="243" text-anchor="middle" fill="#64748b" font-size="19" font-weight="500" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">20</text>
+<rect x="36" y="274" width="184" height="54" rx="12" fill="#0e2442" stroke="#f87171" stroke-width="2"/>
+<text x="128" y="309" text-anchor="middle" fill="#f87171" font-size="20" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">유물</text>
+<rect x="232" y="274" width="84" height="54" rx="12" fill="#0e2442" stroke="#24426b" stroke-width="2"/>
+<text x="274" y="310" text-anchor="middle" fill="#ffffff" font-size="23" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">15</text>
+<rect x="348" y="274" width="85" height="54" rx="12" fill="#123524" stroke="#34d399" stroke-width="2"/>
+<text x="390.5" y="309" text-anchor="middle" fill="#d1fae5" font-size="19" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">10</text>
+<rect x="445" y="274" width="85" height="54" rx="12" fill="#123524" stroke="#34d399" stroke-width="2"/>
+<text x="487.5" y="309" text-anchor="middle" fill="#d1fae5" font-size="19" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">14</text>
+<rect x="542" y="274" width="85" height="54" rx="12" fill="#123524" stroke="#34d399" stroke-width="2"/>
+<text x="584.5" y="309" text-anchor="middle" fill="#d1fae5" font-size="19" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">17</text>
+<rect x="639" y="274" width="85" height="54" rx="12" fill="#123524" stroke="#34d399" stroke-width="2"/>
+<text x="681.5" y="309" text-anchor="middle" fill="#d1fae5" font-size="19" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">18</text>
+<rect x="736" y="274" width="85" height="54" rx="12" fill="#123524" stroke="#34d399" stroke-width="2"/>
+<text x="778.5" y="309" text-anchor="middle" fill="#d1fae5" font-size="19" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">19</text>
+<rect x="833" y="274" width="85" height="54" rx="12" fill="#123524" stroke="#34d399" stroke-width="2"/>
+<text x="875.5" y="309" text-anchor="middle" fill="#d1fae5" font-size="19" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">20</text>
+<rect x="36" y="340" width="184" height="54" rx="12" fill="#0e2442" stroke="#fbbf24" stroke-width="2"/>
+<text x="128" y="375" text-anchor="middle" fill="#fbbf24" font-size="20" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">고대</text>
+<rect x="232" y="340" width="84" height="54" rx="12" fill="#0e2442" stroke="#24426b" stroke-width="2"/>
+<text x="274" y="376" text-anchor="middle" fill="#ffffff" font-size="23" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">17</text>
+<rect x="348" y="340" width="85" height="54" rx="12" fill="#123524" stroke="#34d399" stroke-width="2"/>
+<text x="390.5" y="375" text-anchor="middle" fill="#d1fae5" font-size="19" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">10</text>
+<rect x="445" y="340" width="85" height="54" rx="12" fill="#123524" stroke="#34d399" stroke-width="2"/>
+<text x="487.5" y="375" text-anchor="middle" fill="#d1fae5" font-size="19" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">14</text>
+<rect x="542" y="340" width="85" height="54" rx="12" fill="#123524" stroke="#34d399" stroke-width="2"/>
+<text x="584.5" y="375" text-anchor="middle" fill="#d1fae5" font-size="19" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">17</text>
+<rect x="639" y="340" width="85" height="54" rx="12" fill="#123524" stroke="#34d399" stroke-width="2"/>
+<text x="681.5" y="375" text-anchor="middle" fill="#d1fae5" font-size="19" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">18</text>
+<rect x="736" y="340" width="85" height="54" rx="12" fill="#123524" stroke="#34d399" stroke-width="2"/>
+<text x="778.5" y="375" text-anchor="middle" fill="#d1fae5" font-size="19" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">19</text>
+<rect x="833" y="340" width="85" height="54" rx="12" fill="#123524" stroke="#34d399" stroke-width="2"/>
+<text x="875.5" y="375" text-anchor="middle" fill="#d1fae5" font-size="19" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">20</text>
+<text x="480" y="434" text-anchor="middle" fill="#fef3c7" font-size="16" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">같은 포인트의 효과는 등급과 관계없이 동일하며, 17포인트만 고대가 유물보다 높습니다</text>
+</svg>

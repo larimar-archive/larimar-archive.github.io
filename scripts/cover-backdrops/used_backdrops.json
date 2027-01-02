@@ -217,6 +217,13 @@
       "cover": "/images/covers/2027-01-02-mabi-new-year-coupon-rewards-guide.jpg",
       "game": "mabinogi-mobile",
       "recorded_at": "2027-01-02T02:11:01Z"
+    },
+    {
+      "sha256": "59c9bab242bc6b6d9f5c0626a02b1b82b04ba284a733a094dea0624d4e7f6e44",
+      "source": "scripts/cover-backdrops/lostark/loa-voldis-sea-city.jpg",
+      "cover": "/images/covers/2027-01-02-part2-ark-grid-core-gem-willpower-guide.jpg",
+      "game": "lostark",
+      "recorded_at": "2027-01-02T07:13:33Z"
     }
   ]
 }
