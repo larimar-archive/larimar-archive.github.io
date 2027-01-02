@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 350" width="960" height="350" role="img" aria-label="로스트아크 월드 보스 에온 요일별 등장 시간과 주간 초기화">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#091529"/><stop offset="100%" stop-color="#112240"/></linearGradient></defs>
+<rect width="960" height="350" rx="18" fill="url(#bg)"/>
+<rect x="10" y="10" width="940" height="330" rx="13" fill="none" stroke="#24426b" stroke-width="1.5"/>
+<text x="36" y="50" text-anchor="start" fill="#38bdf8" font-size="14" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">LARIMAR ARCHIVE · LOST ARK</text>
+<text x="36" y="86" text-anchor="start" fill="#ffffff" font-size="25" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">한 주에 세 번 열리고, 입장은 계정당 한 번입니다</text>
+<rect x="30.0" y="112" width="122" height="126" rx="12" fill="#0b1a30" stroke="#24426b" stroke-width="2"/>
+<text x="91.0" y="152" text-anchor="middle" fill="#64748b" font-size="24" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">수</text>
+<text x="91.0" y="188" text-anchor="middle" fill="#fbbf24" font-size="15" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">오전 6시</text>
+<text x="91.0" y="214" text-anchor="middle" fill="#fbbf24" font-size="15" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">횟수 초기화</text>
+<rect x="159.5" y="112" width="122" height="126" rx="12" fill="#0b1a30" stroke="#24426b" stroke-width="2"/>
+<text x="220.5" y="152" text-anchor="middle" fill="#64748b" font-size="24" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">목</text>
+<text x="220.5" y="200" text-anchor="middle" fill="#64748b" font-size="15" font-weight="500" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">등장 없음</text>
+<rect x="289.0" y="112" width="122" height="126" rx="12" fill="#123524" stroke="#34d399" stroke-width="2"/>
+<text x="350.0" y="152" text-anchor="middle" fill="#ffffff" font-size="24" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">금</text>
+<text x="350.0" y="188" text-anchor="middle" fill="#a7f3d0" font-size="15" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">오전 11시부터</text>
+<text x="350.0" y="214" text-anchor="middle" fill="#a7f3d0" font-size="15" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">1시간 간격</text>
+<rect x="418.5" y="112" width="122" height="126" rx="12" fill="#0b1a30" stroke="#24426b" stroke-width="2"/>
+<text x="479.5" y="152" text-anchor="middle" fill="#64748b" font-size="24" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">토</text>
+<text x="479.5" y="200" text-anchor="middle" fill="#64748b" font-size="15" font-weight="500" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">등장 없음</text>
+<rect x="548.0" y="112" width="122" height="126" rx="12" fill="#123524" stroke="#34d399" stroke-width="2"/>
+<text x="609.0" y="152" text-anchor="middle" fill="#ffffff" font-size="24" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">일</text>
+<text x="609.0" y="188" text-anchor="middle" fill="#a7f3d0" font-size="15" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">오전 11시부터</text>
+<text x="609.0" y="214" text-anchor="middle" fill="#a7f3d0" font-size="15" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">1시간 간격</text>
+<rect x="677.5" y="112" width="122" height="126" rx="12" fill="#0b1a30" stroke="#24426b" stroke-width="2"/>
+<text x="738.5" y="152" text-anchor="middle" fill="#64748b" font-size="24" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">월</text>
+<text x="738.5" y="200" text-anchor="middle" fill="#64748b" font-size="15" font-weight="500" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">등장 없음</text>
+<rect x="807.0" y="112" width="122" height="126" rx="12" fill="#123524" stroke="#34d399" stroke-width="2"/>
+<text x="868.0" y="152" text-anchor="middle" fill="#ffffff" font-size="24" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">화</text>
+<text x="868.0" y="188" text-anchor="middle" fill="#a7f3d0" font-size="15" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">오전 11시부터</text>
+<text x="868.0" y="214" text-anchor="middle" fill="#a7f3d0" font-size="15" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">1시간 간격</text>
+<rect x="30" y="258" width="900" height="58" rx="12" fill="#2b200a" stroke="#fbbf24" stroke-width="2"/>
+<text x="480" y="294" text-anchor="middle" fill="#fef3c7" font-size="17" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">등장은 다음 날 오전 2시까지 이어지며, 이번 주의 마지막 기회는 화요일입니다</text>
+</svg>

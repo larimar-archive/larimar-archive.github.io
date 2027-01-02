@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 570" width="420" height="570" role="img" aria-label="로스트아크 월드 보스 에온 요일별 등장 시간 모바일">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#091529"/><stop offset="100%" stop-color="#112240"/></linearGradient></defs>
+<rect width="420" height="570" rx="18" fill="url(#bg)"/>
+<rect x="10" y="10" width="400" height="550" rx="13" fill="none" stroke="#24426b" stroke-width="1.5"/>
+<text x="24" y="42" text-anchor="start" fill="#38bdf8" font-size="14" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">LARIMAR ARCHIVE · LOST ARK</text>
+<text x="24" y="74" text-anchor="start" fill="#ffffff" font-size="21" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">월드 보스 등장 요일</text>
+<rect x="24" y="94" width="372" height="74" rx="12" fill="#0e2442" stroke="#fbbf24" stroke-width="2"/>
+<text x="42" y="139" text-anchor="start" fill="#fbbf24" font-size="20" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">수요일</text>
+<text x="378" y="139" text-anchor="end" fill="#ffffff" font-size="17" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">오전 6시 입장 횟수 초기화</text>
+<rect x="24" y="180" width="372" height="74" rx="12" fill="#0e2442" stroke="#34d399" stroke-width="2"/>
+<text x="42" y="225" text-anchor="start" fill="#34d399" font-size="20" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">금요일</text>
+<text x="378" y="225" text-anchor="end" fill="#ffffff" font-size="17" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">오전 11시부터 등장</text>
+<rect x="24" y="266" width="372" height="74" rx="12" fill="#0e2442" stroke="#34d399" stroke-width="2"/>
+<text x="42" y="311" text-anchor="start" fill="#34d399" font-size="20" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">일요일</text>
+<text x="378" y="311" text-anchor="end" fill="#ffffff" font-size="17" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">오전 11시부터 등장</text>
+<rect x="24" y="352" width="372" height="74" rx="12" fill="#0e2442" stroke="#f87171" stroke-width="2"/>
+<text x="42" y="397" text-anchor="start" fill="#f87171" font-size="20" font-weight="800" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">화요일</text>
+<text x="378" y="397" text-anchor="end" fill="#ffffff" font-size="17" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">이번 주 마지막 기회</text>
+<rect x="24" y="442" width="372" height="98" rx="12" fill="#2b200a" stroke="#fbbf24" stroke-width="2"/>
+<text x="210" y="482" text-anchor="middle" fill="#fef3c7" font-size="17" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">1시간 간격으로 다음 날 오전 2시까지</text>
+<text x="210" y="514" text-anchor="middle" fill="#fef3c7" font-size="17" font-weight="700" font-family="'Noto Sans CJK KR', 'Pretendard', sans-serif">입장은 계정당 주 1회</text>
+</svg>
